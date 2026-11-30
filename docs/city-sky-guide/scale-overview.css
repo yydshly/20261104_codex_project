@@ -1,0 +1,369 @@
+.cosmic-overview {
+  margin-bottom: 18px;
+  padding: clamp(13px, 2.4vw, 25px);
+  scroll-margin-top: 97px;
+}
+
+.cosmic-overview-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 11px;
+}
+
+.cosmic-overview-head h2 {
+  color: #f7ead4;
+  font: 600 clamp(24px, 3.2vw, 38px)/1.2 var(--serif);
+}
+
+.cosmic-diagram-head button,
+.cosmic-landmark button {
+  padding: 6px 11px;
+  min-height: 40px;
+  font-size: 13px;
+}
+
+.cosmic-explainer {
+  max-width: 77ch;
+  color: #bdcddb;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.cosmic-guide {
+  margin-top: 16px;
+}
+
+.cosmic-guide h3,
+.cosmic-figure-title {
+  margin-bottom: 8px;
+  color: #f0e4ce;
+  font-size: 17px;
+}
+
+.cosmic-glossary,
+.cosmic-symbols {
+  display: grid;
+  gap: 8px;
+}
+
+.cosmic-glossary {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.cosmic-glossary-entry,
+.cosmic-symbol {
+  min-width: 0;
+  padding: 10px 11px;
+  border: 1px solid var(--edge);
+  border-radius: 7px;
+  background: #101c2d;
+}
+
+.cosmic-glossary-entry h4,
+.cosmic-band h3 {
+  color: var(--band-color);
+}
+
+.cosmic-glossary-entry h4,
+.cosmic-symbol h4 {
+  margin: 0 0 4px;
+  font-size: 14px;
+}
+
+.cosmic-glossary-entry p,
+.cosmic-symbol p {
+  color: #c6d2df;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.cosmic-key-intro {
+  margin: -3px 0 8px;
+  color: #c6d2df;
+  font-size: 13px;
+}
+
+.cosmic-symbols {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.cosmic-marker {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  flex: 0 0 auto;
+  margin-inline-end: 7px;
+  vertical-align: 1px;
+  color: var(--band-color, #9ed5ee);
+}
+
+.cosmic-marker[data-kind="width"] {
+  border: 2px solid currentColor;
+  border-radius: 50%;
+}
+
+.cosmic-marker[data-kind="distance"] {
+  width: 8px;
+  height: 8px;
+  margin-inline: 1px 8px;
+  transform: rotate(45deg);
+  background: currentColor;
+}
+
+.cosmic-marker[data-kind="tick"] {
+  width: 2px;
+  margin-inline: 4px 10px;
+  background: #b7c9d9;
+}
+
+.cosmic-symbol button {
+  min-height: 31px;
+  margin-top: 5px;
+  color: var(--gold);
+  text-align: start;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-size: 13px;
+}
+
+.cosmic-units {
+  margin: 8px 0 13px;
+  color: #c5d3df;
+  font-size: 13px;
+}
+
+.cosmic-diagram-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px 10px;
+  padding: 8px 10px;
+}
+
+.cosmic-figure-title {
+  margin-bottom: 0;
+}
+
+.cosmic-overview-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2.25fr) minmax(185px, 1fr);
+  grid-template-areas: "ruler selected";
+  gap: 12px;
+  scroll-margin-top: 95px;
+}
+
+.cosmic-overview-figure,
+.cosmic-landmark {
+  margin: 0;
+  min-width: 0;
+  border: 1px solid var(--edge);
+  border-radius: 10px;
+  background: #0a1424;
+}
+
+.cosmic-overview-canvas {
+  display: block;
+  width: 100%;
+  height: clamp(220px, 34svh, 350px);
+  border-radius: 10px 10px 0 0;
+}
+
+.cosmic-overview-figure {
+  grid-area: ruler;
+}
+
+:is(.cosmic-overview-canvas, .scale-space-canvas) {
+  touch-action: none;
+  cursor: grab;
+}
+
+:is(.cosmic-overview-canvas, .scale-space-canvas):active {
+  cursor: grabbing;
+}
+
+.cosmic-overview-caption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+  padding: 6px 10px;
+  border-top: 1px solid var(--edge);
+  color: #c1d0dd;
+  font-size: 12px;
+}
+
+.cosmic-overview-caption button {
+  min-height: 35px;
+  padding: 4px 7px;
+  color: #deebf3;
+  font-size: 12px;
+}
+
+.cosmic-landmark {
+  grid-area: selected;
+  padding: 13px;
+  scroll-margin-top: 95px;
+}
+
+.cosmic-landmark-name {
+  color: #eef3f8;
+  font: 600 clamp(19px, 2vw, 28px)/1.28 var(--serif);
+}
+
+.cosmic-landmark-metric {
+  margin-top: 7px;
+  color: #b9ccdc;
+  font-size: 13px;
+}
+
+.cosmic-landmark-distance {
+  display: block;
+  margin: 3px 0 10px;
+  color: #f3d497;
+  font-size: clamp(16px, 2vw, 24px);
+}
+
+.cosmic-landmark-description {
+  color: #c6d3df;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.cosmic-landmark-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-top: 12px;
+}
+
+.cosmic-landmark-actions [hidden] {
+  display: none;
+}
+
+.cosmic-landmark-source {
+  color: var(--gold);
+  font-size: 12px;
+  text-decoration: underline;
+}
+
+.cosmic-band-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.cosmic-band {
+  min-width: 0;
+  padding: 10px 8px 8px;
+  border-top: 1px solid #415269;
+}
+
+.cosmic-band h3 {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.cosmic-list-label {
+  display: flex;
+  align-items: center;
+  text-align: start;
+}
+
+.cosmic-landmark-button {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 3px 8px;
+  align-items: center;
+  width: 100%;
+  min-height: 39px;
+  margin-bottom: 5px;
+  padding: 6px 8px;
+  border: 1px solid var(--edge);
+  border-radius: 6px;
+  color: #dae6ef;
+  background: #111e30;
+  font-size: 13px;
+}
+
+.cosmic-landmark-button small {
+  color: #aebfd2;
+  font-size: 11px;
+}
+
+.cosmic-landmark-button:is(:hover, [aria-pressed="true"]) {
+  border-color: #a28355;
+  background: #2b2b34;
+}
+
+@media (max-width: 960px) {
+  .cosmic-band-list,
+  .cosmic-glossary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .cosmic-overview-layout {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "selected" "ruler";
+  }
+
+  .cosmic-overview-canvas {
+    height: clamp(165px, 48vw, 245px);
+  }
+
+  .cosmic-band-list,
+  .cosmic-symbols {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 410px) {
+  .cosmic-glossary {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.lesson-sky {
+  margin-top: 14px;
+  border-top: 1px solid var(--edge);
+  padding-top: 10px;
+}
+
+.lesson-sky summary {
+  min-height: 32px;
+  color: var(--gold);
+  cursor: pointer;
+}
+
+.lesson-sky-stage {
+  position: relative;
+  height: clamp(220px, 37vw, 350px);
+  overflow: hidden;
+  border-radius: 8px;
+  background: #111c2c;
+}
+
+.lesson-sky-stage canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.lesson-sky .fine {
+  margin: 7px 0;
+}
+
+:is(.lesson-sky-stage canvas:last-child, .season-chart-sky) {
+  touch-action: none;
+  cursor: grab;
+}

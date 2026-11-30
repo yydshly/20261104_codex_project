@@ -1,0 +1,110 @@
+.orion-story {
+  --orion-height: clamp(275px, 47svh, 490px);
+}
+
+.orion-voice { align-items: center; margin-top: 0; }
+.orion-voice progress { width: min(215px, 38vw); accent-color: #e4c98f; }
+.orion-status:empty { display: none; }
+.orion-stage { display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; gap: 12px; }
+.orion-story:is([data-step="chinese"], [data-step="greek"]) .orion-stage {
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+}
+.orion-stage figure { margin: 0; min-width: 0; }
+.orion-stage figcaption { margin-top: 5px; color: #bbcadc; font-size: 12px; }
+.orion-sky-frame {
+  position: relative;
+  height: var(--orion-height);
+  overflow: hidden;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  background: #0a1527;
+}
+.orion-sky-frame canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.orion-sky-frame [data-star-view] { cursor: grab; touch-action: none; }
+.orion-sky-frame [data-star-view].is-dragging { cursor: grabbing; }
+.orion-sky-frame [data-star-view]:focus-visible { outline: 2px solid #ffd794; outline-offset: -4px; }
+.orion-bearing {
+  position: absolute;
+  inset: auto auto 7px 8px;
+  padding: 3px 7px;
+  background: #0a1425eb;
+  border-radius: 5px;
+  color: #deebff;
+  font-size: 11px;
+  pointer-events: none;
+}
+.orion-tale {
+  padding: clamp(14px, 2vw, 25px);
+  background: linear-gradient(145deg, #272631, #151d2b);
+  color: #e4dfd6;
+  border-color: #a68c664f;
+}
+.orion-tale h3 { color: #f7e0b8; font: 650 24px/1.25 var(--serif); }
+.orion-tale p { margin-block: 8px; font-size: 14px; }
+.orion-tale p.fine, .orion-tale .orion-links { font-size: 12px; }
+.orion-tale blockquote {
+  margin: 10px 0;
+  padding: 4px 10px;
+  border-left: 2px solid #b79766;
+  color: #f7d8a0;
+  font-family: var(--serif);
+}
+.orion-archive { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 8px; }
+.orion-archive img { display: block; width: 100%; height: auto; border-radius: 5px; }
+.orion-archive a { display: block; }
+.orion-archive figcaption { color: #efd59d; font-size: 11px; }
+.orion-links a, .orion-sources a { color: var(--gold); }
+
+.orion-compare { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.orion-compare > p { grid-column: 1 / -1; }
+.orion-comparison-card h3 { color: #efd9b3; font-size: 16px; margin: 0 0 6px; }
+.orion-comparison-card .orion-sky-frame { height: clamp(205px, 34svh, 345px); }
+.orion-star-readings {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+  margin: 7px 0;
+  padding: 0;
+  list-style: none;
+}
+.orion-star-readings li {
+  display: grid;
+  gap: 2px;
+  border: 1px solid var(--edge);
+  border-left: 3px solid var(--star-color);
+  padding: 7px 9px;
+  border-radius: 6px;
+  background: #121d2d;
+}
+.orion-star-readings strong { color: #f2e4cc; font-size: 13px; }
+.orion-star-readings span { color: #c4d4e5; font-size: 12px; }
+.orion-note { color: #afc1d7; font-size: 13px; }
+.orion-caption { color: #eff1fb; line-height: 1.6; }
+
+.orion-lab { display: grid; gap: 10px; padding: clamp(13px, 2vw, 22px); }
+.orion-lab h3 { color: #efd8af; font: 650 clamp(18px, 2.7vw, 25px)/1.25 var(--serif); }
+.orion-presets, .orion-lab-actions { margin-top: 0; }
+.orion-lab-actions [aria-pressed="true"] { border-color: #bca77e; background: #253242; }
+.orion-lab-actions button:disabled { opacity: .53; }
+.orion-inputs { display: grid; align-items: start; grid-template-columns: minmax(125px, .58fr) repeat(2, minmax(0, 1fr)); gap: 10px; }
+.orion-inputs label { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 3px 8px; min-width: 0; font-size: 13px; }
+.orion-inputs select { width: 100%; min-width: 0; }
+.orion-inputs output { justify-self: end; color: #f6dbab; font-variant-numeric: tabular-nums; }
+.orion-inputs input { grid-column: 1 / -1; min-height: 28px; width: 100%; margin: 0; accent-color: #e7c78f; }
+.orion-result { color: #d9e8fa; font-size: 14px; }
+.orion-lab-readings { margin: 0; }
+.orion-sources summary { color: #eddbaf; cursor: pointer; }
+.orion-sources p { max-width: 78ch; margin-block: 8px; color: #b8c8dd; }
+.orion-sources ul { padding-inline-start: 20px; }
+
+@media (max-width: 900px) {
+  .orion-story { --orion-height: clamp(230px, 43svh, 395px); }
+  .orion-story:is([data-step="chinese"], [data-step="greek"]) .orion-stage { grid-template-columns: minmax(0, 1fr); }
+  .orion-tale .orion-archive { width: min(100%, 430px); }
+}
+
+@media (max-width: 650px) {
+  .orion-compare { grid-template-columns: minmax(0, 1fr); }
+  .orion-comparison-card .orion-sky-frame { height: clamp(145px, 28svh, 230px); }
+  .orion-inputs { grid-template-columns: minmax(0, 1fr); }
+}

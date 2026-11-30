@@ -1,0 +1,220 @@
+.season-concepts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0 0 14px;
+  border-block: 1px solid var(--edge);
+}
+
+.season-concepts > div {
+  padding: 10px 14px;
+}
+
+.season-concepts > div + div {
+  border-left: 1px solid var(--edge);
+}
+
+.season-concepts dt {
+  color: var(--gold);
+  font-size: 14px;
+  font-weight: 550;
+}
+
+.season-concepts dd {
+  margin: 3px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.season-intro {
+  margin: 0 0 14px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.season-picker {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.season-choice {
+  display: grid;
+  gap: 3px;
+  justify-items: start;
+  min-width: 0;
+  padding: 9px 13px;
+  background: #111e2f;
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  text-align: left;
+}
+
+.season-choice:hover {
+  border-color: #807158;
+}
+
+.season-choice[aria-pressed="true"] {
+  border-color: #b69a65;
+  background: #292833;
+}
+
+.season-choice strong {
+  color: var(--gold);
+  font-size: 17px;
+}
+
+.season-choice span {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.season-library {
+  display: grid;
+  grid-template-columns: minmax(0, 1.75fr) minmax(255px, 1fr);
+  align-items: start;
+  gap: 16px;
+}
+
+.season-chart {
+  margin: 0;
+}
+
+.season-chart-stage {
+  position: relative;
+  height: clamp(350px, 53vh, 620px);
+  background: #0b1525;
+}
+
+.season-chart-stage canvas {
+  position: absolute;
+  display: block;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.season-chart figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 3px 12px;
+  padding: 10px 14px;
+  border-top: 1px solid var(--edge);
+  color: var(--muted);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.season-details {
+  padding: clamp(16px, 2.5vw, 31px);
+}
+
+.season-details h2 {
+  margin: 0 0 11px;
+  color: #f5e8d3;
+  font: 600 clamp(25px, 3vw, 37px)/1.25 var(--serif);
+}
+
+.season-description,
+.season-help p {
+  line-height: 1.78;
+}
+
+.season-help {
+  margin-top: 18px;
+}
+
+.season-help h3 {
+  margin: 0 0 4px;
+  font-size: 15px;
+}
+
+.season-help p {
+  color: var(--muted);
+}
+
+.season-star-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 13px;
+}
+
+.season-star {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 5px 9px;
+  border: 1px solid var(--edge);
+  border-radius: 6px;
+  background: #141f31;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.season-star:hover {
+  border-color: #807158;
+}
+
+.season-star-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--season-star-color);
+  box-shadow: 0 0 8px var(--season-star-color);
+}
+
+.season-actions {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.season-source {
+  color: var(--gold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-size: 13px;
+}
+
+@media (max-width: 700px) {
+  .season-concepts > div {
+    padding: 8px 6px;
+  }
+
+  .season-concepts dt,
+  .season-concepts dd {
+    font-size: 12px;
+  }
+
+  .season-library {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .season-picker {
+    gap: 5px;
+    margin-bottom: 10px;
+  }
+
+  .season-choice {
+    padding: 7px 6px;
+  }
+
+  .season-choice span {
+    font-size: 12px;
+    line-height: 1.4;
+  }
+
+  .season-chart-stage {
+    height: clamp(245px, 46vh, 420px);
+  }
+
+  .season-star {
+    min-height: 42px;
+  }
+}

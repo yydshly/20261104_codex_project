@@ -1,0 +1,166 @@
+.tour-outer-planets-stage {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: #0b1524;
+  container-type: size;
+}
+.tour-outer-planets-stage[hidden],
+.tour-outer-planets-stage [hidden] {
+  display: none;
+}
+.tour-outer-planets-stage .tour-outer-planets-canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.tour-outer-planets-canvas:focus-visible {
+  outline: 2px solid #95e6da;
+  outline-offset: -3px;
+}
+.tour-neptune-comparison {
+  position: absolute;
+  inset: auto max(7px, 2.5%) 7px;
+  width: max-content;
+  max-width: 95%;
+  box-sizing: border-box;
+  margin-inline: auto;
+  padding: 6px 10px;
+  border: 1px solid #9dbbd345;
+  border-radius: 9px;
+  background: #0b1728f2;
+  text-align: center;
+  color: #d8e5f3;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.35;
+}
+.tour-neptune-hint {
+  color: #e7eef6;
+  font-weight: 650;
+}
+.tour-neptune-legend,
+.tour-neptune-scores {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  column-gap: 11px;
+  margin-top: 4px;
+}
+.tour-neptune-legend [data-series] {
+  white-space: nowrap;
+}
+.tour-neptune-legend [data-series]::before {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  box-sizing: border-box;
+  margin-inline-end: 4px;
+  border: 1px solid #ffc478;
+  border-radius: 50%;
+  content: "";
+}
+.tour-neptune-legend [data-series="computed"]::before {
+  border-color: #86c1ff;
+  background: #86c1ff;
+}
+.tour-neptune-scope {
+  color: #9fb1c8;
+  font-size: 10px;
+}
+.tour-neptune-scores {
+  gap: 3px 10px;
+}
+.tour-neptune-scores > div {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  white-space: nowrap;
+  color: #aabdd3;
+}
+.tour-neptune-scores strong {
+  color: #f2cf94;
+}
+.tour-neptune-scores [data-close="true"] strong {
+  color: #9be6db;
+}
+.tour-neptune-total {
+  padding-inline-start: 8px;
+  border-inline-start: 1px solid #9dbbd355;
+  white-space: nowrap;
+}
+@container (max-width: 470px) {
+  .tour-neptune-comparison {
+    padding: 5px 7px;
+    font-size: 11px;
+  }
+  .tour-neptune-scores {
+    column-gap: 6px;
+  }
+  .tour-neptune-scores > div {
+    gap: 3px;
+  }
+  .tour-neptune-total {
+    padding-inline-start: 5px;
+  }
+}
+.tour-outer-planet-record {
+  position: absolute;
+  inset: 64px max(13px, 3.5%) 14px auto;
+  width: min(42%, 560px);
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  place-items: center;
+  gap: 7px;
+  margin: 0;
+  padding: 10px;
+  border: 1px solid #b2c7da52;
+  border-radius: 10px;
+  background: #102238;
+  box-shadow: 0 8px 24px #050d18aa;
+}
+.tour-outer-planet-record img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
+.tour-outer-planet-record figcaption {
+  display: grid;
+  gap: 3px;
+  text-align: center;
+  color: #bacbdd;
+  font-size: 11px;
+  line-height: 1.25;
+}
+.tour-outer-planet-record strong {
+  color: #eed6a3;
+  font-size: 13px;
+}
+.tour-outer-planets-stage[data-record] .tour-outer-planets-canvas {
+  right: auto;
+  width: 55%;
+}
+@container (max-width: 620px) {
+  .tour-outer-planets-stage[data-record] .tour-outer-planets-canvas {
+    width: 100%;
+    opacity: 0;
+    visibility: hidden;
+  }
+  .tour-outer-planet-record {
+    inset: 60px max(9px, 4%) 7px;
+    width: auto;
+    padding: 6px;
+    gap: 5px;
+  }
+  .tour-outer-planet-record figcaption {
+    font-size: 9px;
+  }
+  .tour-outer-planet-record strong {
+    font-size: 11px;
+  }
+}

@@ -1,0 +1,2779 @@
+{
+  "date": "2026-11-30",
+  "site": "https://yydshly.github.io/20261104_codex_project/city-sky-guide/",
+  "layout": "Runnable source and public assets are stored once in docs/city-sky-guide/.",
+  "excluded": [
+    "node_modules",
+    "outputs",
+    "design-reviews",
+    "logs",
+    "environment files",
+    "Blender author files",
+    "source asset archives"
+  ],
+  "checks": {
+    "files": 554,
+    "bytes": 135324903,
+    "checkedReferences": 678,
+    "validatedNarrationClips": 201,
+    "missingReferences": [],
+    "credentialFindings": []
+  },
+  "files": [
+    {
+      "path": "ambient-captions.js",
+      "bytes": 10666,
+      "sha256": "4647d53a11c427dab2d8b005c208b46cfa60dbcf78b110861cfa5ef9afb6bab5"
+    },
+    {
+      "path": "app.js",
+      "bytes": 84685,
+      "sha256": "a13227e3845ac2e459965778b35946a358e0d471a7d7c6917e8607abf0f3fa10"
+    },
+    {
+      "path": "betelgeuse-motion-data.js",
+      "bytes": 4487,
+      "sha256": "cc966707c6a721e3634a86d58c976c6ef7140d2881af8f566af3060f88c8efd5"
+    },
+    {
+      "path": "betelgeuse-motion-scene.css",
+      "bytes": 3627,
+      "sha256": "52999fd134535947be4321a8b62a292c62f62b2caaa8ab6bdc54d083138cb1f6"
+    },
+    {
+      "path": "betelgeuse-motion-scene.js",
+      "bytes": 20918,
+      "sha256": "3294a2fa012acd75eba5b9d10d09e43e4e02266cecac7a8edc984c2730434add"
+    },
+    {
+      "path": "betelgeuse-motion.css",
+      "bytes": 4292,
+      "sha256": "beb30797790c2c1c26ef733f4b1c4b0fd327cf18f2773a6deb37c741ae39be52"
+    },
+    {
+      "path": "betelgeuse-motion.js",
+      "bytes": 16139,
+      "sha256": "f2214480efdfe4385efabe392982a52950c2d8bac30a6966e1e327879121ba10"
+    },
+    {
+      "path": "betelgeuse-observation.js",
+      "bytes": 1558,
+      "sha256": "9c49e28642de9c9c87404863c83cf5070ba986be75e126480e06bc5e4f583295"
+    },
+    {
+      "path": "calendar-dialog.js",
+      "bytes": 3589,
+      "sha256": "bfbb5f9c52a299e95714f50cdaf553523fd73af8bf62da14ef489553929e9274"
+    },
+    {
+      "path": "calendar-push-service.mjs",
+      "bytes": 8057,
+      "sha256": "3b74c434ac2bb1a8eb7918b677904ebb551e118b3693bc0ab8b455ede1a1ce1b"
+    },
+    {
+      "path": "calendar-reminder-worker.js",
+      "bytes": 2115,
+      "sha256": "dbe8d73b3ff76d5956bc0604e1fcdabc834abdee25de6113a04242ae197548f9"
+    },
+    {
+      "path": "calendar-reminders.css",
+      "bytes": 812,
+      "sha256": "a002b5c0afcbe096d2177311c66fe5bb0f656df1799daedca6e839faae4ae4f5"
+    },
+    {
+      "path": "calendar-reminders.js",
+      "bytes": 14019,
+      "sha256": "fc56986561a8ae42afda726ee787da71b795f03bb3958fb7b447fdde7e5bbf8c"
+    },
+    {
+      "path": "calendar.webmanifest",
+      "bytes": 471,
+      "sha256": "baea42c4a8bc526f74f284d3fa91df3638c6c85ed0a29927439f67cbd590f895"
+    },
+    {
+      "path": "chart.js",
+      "bytes": 3256,
+      "sha256": "9838981614612ccc84176efb9cd4bf11ce7795142ec446c4834ad006ec578f74"
+    },
+    {
+      "path": "constellation-library.css",
+      "bytes": 4553,
+      "sha256": "8808503999b29a31fa077cf0410373e7e6c29a6d25a835317ae8a5496e7b9178"
+    },
+    {
+      "path": "constellation-overview.js",
+      "bytes": 7736,
+      "sha256": "0b52277da38c325293df399dbb6ed030a04e9ea14a2897cd07e79b5d8dfaa733"
+    },
+    {
+      "path": "constellation-view.js",
+      "bytes": 6155,
+      "sha256": "7018b40f10c75b92d18dd296e6ff93f75b890238545c44bfab3549e7099a04fc"
+    },
+    {
+      "path": "cosmic-scale-view.js",
+      "bytes": 10416,
+      "sha256": "b143096ad4721e9c8541eadf030c891fcd68f6f3caa79e0f720a728c10a1e5a5"
+    },
+    {
+      "path": "cosmic-space.js",
+      "bytes": 20164,
+      "sha256": "0507f56bbb6e4a93705c1db4e0c1c9399931a65206819d2e73072056953cb1d5"
+    },
+    {
+      "path": "emu-story.css",
+      "bytes": 4648,
+      "sha256": "865ee30344a56dae6226acc48db882366f5403906edb957bece4d32521fd0065"
+    },
+    {
+      "path": "galaxy-distance-opening.js",
+      "bytes": 8308,
+      "sha256": "6a7c1f2c453e71b8002f47162ce826662849f21859994dc0e15115b57ddc16c0"
+    },
+    {
+      "path": "galaxy-distance-scene.js",
+      "bytes": 11656,
+      "sha256": "edbecfab72859823de1c4a45ff3975dc8f7bbd77556ef84c53c20a7056a64911"
+    },
+    {
+      "path": "galaxy-journey.js",
+      "bytes": 30304,
+      "sha256": "0719d9a648795ed6596d195ac79757e4572d948fe52c69b69ad844714bcbb085"
+    },
+    {
+      "path": "galaxy-library.css",
+      "bytes": 14344,
+      "sha256": "1e5ac1ee14503c80d7952951ddfd6ae45270218f0847d4f5c892390b26a479bb"
+    },
+    {
+      "path": "galaxy-milky-evidence.js",
+      "bytes": 9523,
+      "sha256": "c7139854864abbabd44bfdebc9718a299eace0842e8dc86c1d56492f5066643f"
+    },
+    {
+      "path": "galaxy-milky-parallax.js",
+      "bytes": 17041,
+      "sha256": "3644a4e10af41082cdccc65f6dd0941a7cfee340f8b88b8d1851ada021a392b4"
+    },
+    {
+      "path": "galaxy-objects.js",
+      "bytes": 17556,
+      "sha256": "f657b0f9e4711fb76e6dcdf8469bee80602f4593cd0bda51248e5beea41b832e"
+    },
+    {
+      "path": "galaxy-overview-library.css",
+      "bytes": 6156,
+      "sha256": "3ea9698152a1c0872fa2460113eefb4d277a5a08e75e6b2efa6e5f7ff87d7ebb"
+    },
+    {
+      "path": "galaxy-overview.js",
+      "bytes": 6581,
+      "sha256": "65b1868c11f7c84a68403555b263631f5543cdc8c9dfead7bc672ea21e354dbf"
+    },
+    {
+      "path": "galaxy-s2-orbit.js",
+      "bytes": 14610,
+      "sha256": "4492db9ab609fa5dba8d3b3c1ab4a413cd419d0623fb18e7136ea613f441840e"
+    },
+    {
+      "path": "galaxy-s2-spectrum.js",
+      "bytes": 7915,
+      "sha256": "e702fda55d814c3caca68550b06e666b93fc0d1bad5dd91f6d96813afdc6dc5f"
+    },
+    {
+      "path": "galaxy-type-scene.js",
+      "bytes": 9243,
+      "sha256": "9a19886d63e16590c55449b8875f3e4e9631533bdace731c1bd46d01a2234106"
+    },
+    {
+      "path": "geminids-finale.js",
+      "bytes": 3388,
+      "sha256": "ce67709d8c44df7539f2a96473199ea7438e51040bdc1d09844df25b3837eba6"
+    },
+    {
+      "path": "geminids-rehearsal.css",
+      "bytes": 2825,
+      "sha256": "f9485d90ab499859f8ca123cd346ed90d2b61cae86041e8c6613245d76a5c158"
+    },
+    {
+      "path": "geminids-rehearsal.js",
+      "bytes": 17082,
+      "sha256": "292881201a8a59f9e082deebd5e80ae00a16a9751af429650dd37ec323bf0344"
+    },
+    {
+      "path": "globe.js",
+      "bytes": 10886,
+      "sha256": "98b286d47e3f398441f98a6914b4744404622315674bc2a8bb0ed8e049ce5657"
+    },
+    {
+      "path": "index.html",
+      "bytes": 31840,
+      "sha256": "4ed28227fd28ecc8eafd5a1426b43bf8c4e05d59ebf7dcfadfa03831b9e820a0"
+    },
+    {
+      "path": "journal.js",
+      "bytes": 2352,
+      "sha256": "9f006a05a9fda548e42d5cb3779b621fd6be5bc23fdfb472b1c73da8ec347429"
+    },
+    {
+      "path": "learn-constellations.js",
+      "bytes": 8924,
+      "sha256": "392b35ddff37ca88aed24f53dff3b5ad7e7ec24ad91b4dffed162b2210db4c9b"
+    },
+    {
+      "path": "learn-galaxies.js",
+      "bytes": 15411,
+      "sha256": "5cb03bc206ac4ad692f20f8c85eca5783299edbc652240963c9f2c7862e5ac7a"
+    },
+    {
+      "path": "learn-intro-scene.js",
+      "bytes": 2281,
+      "sha256": "a565d4f36726b4071ab9ffefa4cb617d0e85ccf457fdcffcfac84109fa33be0c"
+    },
+    {
+      "path": "learn-north.js",
+      "bytes": 10814,
+      "sha256": "99af21dbbadbd0e4f0491841b9bf3b49ea3008fba3bbbacd19d601b0d3d0f8b5"
+    },
+    {
+      "path": "learn-scale.js",
+      "bytes": 13184,
+      "sha256": "32cd0f309657bff1ace98996647d01b15cb63681369fa50dd0838b3404aff93d"
+    },
+    {
+      "path": "learn-seasons.js",
+      "bytes": 7991,
+      "sha256": "fc958bee67ba2c0f6bd2c1d6ff4b6f37401e814f777848a0ee8b86f1fc9fc4c2"
+    },
+    {
+      "path": "learn-solar.js",
+      "bytes": 10202,
+      "sha256": "845acd23f0472bf39251a447105906f1cba4ac5600ad6e66d05dddd9cd91edb1"
+    },
+    {
+      "path": "learn-stars.js",
+      "bytes": 5386,
+      "sha256": "507d7dd1b63b293ac214fe1add52e40ae1c088344fa6e4a70c3253e5fe032549"
+    },
+    {
+      "path": "lesson-model-voice.js",
+      "bytes": 9248,
+      "sha256": "0cfb6f3f726867c08b0bf69c993bd811b0fbb6a0be0d32aa51c5ce2a1510e8ad"
+    },
+    {
+      "path": "lesson-sky.js",
+      "bytes": 3819,
+      "sha256": "2ff38ca4ec0fd78193e6542524d44c2c55b1ee7511856ed66e664155fe3126af"
+    },
+    {
+      "path": "lesson-voice-scenes.js",
+      "bytes": 11083,
+      "sha256": "732f7ed90ea923ea380016997239a7ad33af9a168a1813e6095776e255dc01a8"
+    },
+    {
+      "path": "lessons.js",
+      "bytes": 23101,
+      "sha256": "e43b0d3fb144170218b1cd0b38000185872245178fb431ab3a08d0b20cbd0002"
+    },
+    {
+      "path": "libai-experience.js",
+      "bytes": 1315,
+      "sha256": "4de410e71543118a56b904a693d6072909cd125d5b8d3c991146c57da4955201"
+    },
+    {
+      "path": "libai-immersive.css",
+      "bytes": 6235,
+      "sha256": "f7e18cd462535bef8a27c35e28066f371727d7576884fc890519b32f9cc0b966"
+    },
+    {
+      "path": "libai-room.js",
+      "bytes": 18851,
+      "sha256": "fd8740cd2ecac817caeb44a34f8531745ae7cda67d4ab51d6d170c58ace53b31"
+    },
+    {
+      "path": "libai-typography.css",
+      "bytes": 1491,
+      "sha256": "089b3d487e9aeb89bda57f4fd3656c1d061d6fc1257e45eec082301718692dd1"
+    },
+    {
+      "path": "libai-typography.js",
+      "bytes": 2785,
+      "sha256": "69cb62049eb95b22a85f98e61c0c32372262de6e91f6ff582c68465f664b2080"
+    },
+    {
+      "path": "look-controls.js",
+      "bytes": 5569,
+      "sha256": "c037f22394f2e695e71c7c0ca5145fcf49d2dc0d07d261855d4f1d88966ff3f2"
+    },
+    {
+      "path": "matariki-story.css",
+      "bytes": 4542,
+      "sha256": "8cd9ea8004471fad43f5517e2bdac8e1a2e0d70a9dd734d48d17b68d76f85309"
+    },
+    {
+      "path": "module-voice.css",
+      "bytes": 2659,
+      "sha256": "1ae3cd0d2b0154042335ce0c4b6a2a5454f7c2809be277da3d94a9e8b19b7a52"
+    },
+    {
+      "path": "module-voice.js",
+      "bytes": 14902,
+      "sha256": "f0fac435ad2505cba6e8af7a84485e2b0e87501f26977e0fcfaa02dc453ccf64"
+    },
+    {
+      "path": "moon-cycle.js",
+      "bytes": 1421,
+      "sha256": "6589783b2fde693a3e864dd19002cd023f1d478feaa2ad306a840bf609be5c76"
+    },
+    {
+      "path": "moon-feelings-data.js",
+      "bytes": 10641,
+      "sha256": "f9824915b2945c5b4489bc68855b5b058ad02e2c8d64971431063994977cb496"
+    },
+    {
+      "path": "moon-feelings-scene.css",
+      "bytes": 5950,
+      "sha256": "f966f0db7f7dfae828a06b52c6e685f28f25d9910cbe2ac78556dd84a7cb7126"
+    },
+    {
+      "path": "moon-feelings-scene.js",
+      "bytes": 53590,
+      "sha256": "ffc42f870228706ed9254e56a38d0d7b01fef92f64084f9ece2b95dc25e443e6"
+    },
+    {
+      "path": "moon-feelings.css",
+      "bytes": 12151,
+      "sha256": "dd5cf76c514851ebffebcb820b1e47c0abb254a23caa02f4a68f33b7e20a923a"
+    },
+    {
+      "path": "moon-feelings.js",
+      "bytes": 49424,
+      "sha256": "9aee02e05af777149d7a132fd3ff0c5a9d86388e9df4a5c5d82f2ace1ac6fe5f"
+    },
+    {
+      "path": "moon-story-narration.js",
+      "bytes": 1579,
+      "sha256": "6d2574d8be579b17c25127b64c321aa670af9a5c46746de446771b74bc0ca66e"
+    },
+    {
+      "path": "moon-story-presentation.js",
+      "bytes": 1274,
+      "sha256": "735de1fc294075426dd9c20f4f096243e854df5e1520a3b8a19f1f8a38a0210c"
+    },
+    {
+      "path": "moon-view.js",
+      "bytes": 5246,
+      "sha256": "2f12ab23666f72b739db3e171cafcf5ad84341ebb7a9742c9f394a012ae1b94e"
+    },
+    {
+      "path": "narration.js",
+      "bytes": 1249,
+      "sha256": "f3ba0f86defc8d240e0c329bc4ad537e5856da7cd8d5c9bfe09f6246b3a4d5e9"
+    },
+    {
+      "path": "north-library.css",
+      "bytes": 3354,
+      "sha256": "44f74f335d4ff76219b9cf911bc5cb770cb43eb7f1b21e3a2cae8cd69b9b75e9"
+    },
+    {
+      "path": "object-explorer.css",
+      "bytes": 3788,
+      "sha256": "df4c37aa62560b10e692f15c45bfc5357824ba8e06bef29d2cbdf6de032dc258"
+    },
+    {
+      "path": "object-explorer.js",
+      "bytes": 7782,
+      "sha256": "d88b1da84f06daedd695f29c08d5df914e90896ed5c45bdb965daecaa142200c"
+    },
+    {
+      "path": "object-stage.js",
+      "bytes": 11895,
+      "sha256": "434acf94f1ecb96a98e398f4e74036419248fd041dcc553652203062922c8ed7"
+    },
+    {
+      "path": "observation-plan.js",
+      "bytes": 3793,
+      "sha256": "1203908cd7623ca6a0b6529d547a0b1883b8ab734146b5fd88a782c6859582ea"
+    },
+    {
+      "path": "observatory.css",
+      "bytes": 11723,
+      "sha256": "f71dd4583de5298f861127f9f214d62f7969c6dc6b5c834f96ddc738d884e9a6"
+    },
+    {
+      "path": "observing-red.css",
+      "bytes": 5563,
+      "sha256": "aa32d5377ad1154423eae923d843b38cdf7c9d7c5ea86de0e326cf6def24970f"
+    },
+    {
+      "path": "observing-red.js",
+      "bytes": 1736,
+      "sha256": "9e7a11fcd53b384410328c8caccd3ad1d55d9ba0454ff6d98bdf157d1f603a8b"
+    },
+    {
+      "path": "observing-weather.js",
+      "bytes": 5086,
+      "sha256": "4fdaaaf966c762bd4d0b7f1c4e30786df002c4e5066d869a3228f290cdb95804"
+    },
+    {
+      "path": "orion-photo-match.js",
+      "bytes": 21772,
+      "sha256": "c9f64d39773f797b8fe0e3dad8821d2e8fcd10b01b5005bc941d35df7c5099bd"
+    },
+    {
+      "path": "orion-scorpius.css",
+      "bytes": 4684,
+      "sha256": "268a62f1769a34435ead0186dcb25f4f590c73fc1d163d2e44e3886a752d7eb2"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 7321,
+      "sha256": "714017e63238196943f57c27bafe52caaaf29b692dca6dab621a6a0fa424873a"
+    },
+    {
+      "path": "package.json",
+      "bytes": 216,
+      "sha256": "4a89add295da99265205dbab68abfe2fe9779995f4312af85d5cae60b403f729"
+    },
+    {
+      "path": "perspective.js",
+      "bytes": 2132,
+      "sha256": "95f7d89881d37325513e5727fe204852d1185437bde27da531857910fc93ed88"
+    },
+    {
+      "path": "phone-sky-field.js",
+      "bytes": 4178,
+      "sha256": "028b8e6861da53e7b5510bfa7414610f52f4b7d12b3103da2f95408eab5746b5"
+    },
+    {
+      "path": "phone-sky-orientation.js",
+      "bytes": 3298,
+      "sha256": "136b74c523d71ea2aadbcd1ac382a93b52e2e136ce086ae881d7a09cc7933132"
+    },
+    {
+      "path": "phone-sky-voice.js",
+      "bytes": 2850,
+      "sha256": "9db4c9dccd41737bc9dbe25a60ec74948d2573f08743d0b1acd2e86d8f37786b"
+    },
+    {
+      "path": "phone-sky.css",
+      "bytes": 6666,
+      "sha256": "4c7ac473027fd04e6406d9f754d411a5dc695f3572bfdf2104757cbb51a242dd"
+    },
+    {
+      "path": "phone-sky.js",
+      "bytes": 27554,
+      "sha256": "900dc22e7a5864cbecb52942a36fbef03447e9e0780e097f1cb36e91c2f2f8fa"
+    },
+    {
+      "path": "photo-recognition.js",
+      "bytes": 12740,
+      "sha256": "ddb8a9fd096e3710399e53f7d9c95334686327eeefd44c4ffb523c2ff7b41b25"
+    },
+    {
+      "path": "planet-objects.js",
+      "bytes": 10510,
+      "sha256": "64ba9be132c43503b4866555122dc65201bbea9b0de46ad5e56bb2929ede8f65"
+    },
+    {
+      "path": "product-overview.css",
+      "bytes": 1906,
+      "sha256": "eae43c727f7e6f558d12661962090fd6004cfdca243f6f6577f72ebb348e4d83"
+    },
+    {
+      "path": "product-overview.js",
+      "bytes": 6659,
+      "sha256": "a5f5c40f95a8507a68fc0f2e71a59314ae765b3e2d09e83fbf788596ed3b26d0"
+    },
+    {
+      "path": "qixi-space.js",
+      "bytes": 6223,
+      "sha256": "6b486779bfee534fd21ac49782ee87f5c2837273e3ed9210de67487e5317c534"
+    },
+    {
+      "path": "qixi-story.css",
+      "bytes": 4145,
+      "sha256": "8cecff8e18ed62b748e9665c7ba03f9349009174e4deaab9ae0612468691b0bd"
+    },
+    {
+      "path": "README.md",
+      "bytes": 20745,
+      "sha256": "18480f1eec53cf6e8fa65e5eb6f2e070a87be4d3afde713d79ea152fd6761e16"
+    },
+    {
+      "path": "room-experience.css",
+      "bytes": 2483,
+      "sha256": "8a5c862d4883eafda7d9b14853344b1e441f019c94b0c95746d21860e4bcf0f6"
+    },
+    {
+      "path": "room-experience.js",
+      "bytes": 10513,
+      "sha256": "c173895e6c6acdfe0a74508a4715e5f660f149e5215ead305c7d254e256d6117"
+    },
+    {
+      "path": "room-light-bridge.mjs",
+      "bytes": 3004,
+      "sha256": "e214f0e3e441837f88cb20c411a29a8091668c8db59a7fe6ee7f4b416a658d9c"
+    },
+    {
+      "path": "ROOM-LIGHTS.md",
+      "bytes": 1734,
+      "sha256": "45854c8924e826ed1a9d6e876ee45afcded4d8621beb21840eaee093b605fdf9"
+    },
+    {
+      "path": "room-stars.js",
+      "bytes": 4991,
+      "sha256": "9848858a3d97b90d19ae2c76534c510c836f8aa7c7a940d015b6511a83314a31"
+    },
+    {
+      "path": "scale-lesson.css",
+      "bytes": 5615,
+      "sha256": "deb6656df2beb64a1c0c078a0971396d83420469a54101300a9248c7384d7bc5"
+    },
+    {
+      "path": "scale-overview.css",
+      "bytes": 6264,
+      "sha256": "3b5bc0446df1eb7884d8150d6a85863f1ea2513a551d8c63d21a5b8991696c8d"
+    },
+    {
+      "path": "scale-overview.js",
+      "bytes": 7289,
+      "sha256": "b04ffa7eb2b042f8e70da3b6b8dad56aa8c9c4539cd4caae464ce7a889f0d176"
+    },
+    {
+      "path": "season-library.css",
+      "bytes": 3461,
+      "sha256": "465d46b267afa606a8710987802ba964287ac964e455a8520c3a658fbeaab979"
+    },
+    {
+      "path": "server.mjs",
+      "bytes": 2516,
+      "sha256": "08cc942dc03244a030880824d84d7cb1a481a6f16ce49ae35b6dec0f3f66a304"
+    },
+    {
+      "path": "site-welcome.css",
+      "bytes": 5014,
+      "sha256": "91c733e1d410b6890f8cda66daba346e34c24751d1e395b45222d055e973fa2e"
+    },
+    {
+      "path": "site-welcome.js",
+      "bytes": 12574,
+      "sha256": "e49e7263afc84f3da15d1e7f57b075d0df8d2c368920dc3ae3b96e783984260a"
+    },
+    {
+      "path": "sky-backdrop.js",
+      "bytes": 8504,
+      "sha256": "a1d6e9045f542a7f154e8f7235e00e8a82bdfa5614964519a974b73d2493e20c"
+    },
+    {
+      "path": "sky-calendar-data.js",
+      "bytes": 12616,
+      "sha256": "2d543103e63afc41a810fee55a75c537d08268a7b0bced03d95e17d9326b91c7"
+    },
+    {
+      "path": "sky-calendar-preview.css",
+      "bytes": 3078,
+      "sha256": "dc84587790a523c1adc28adc1690b3bc180544e6fcc49e21169cefc6d2f89490"
+    },
+    {
+      "path": "sky-calendar-preview.js",
+      "bytes": 9252,
+      "sha256": "71b1989d6054ef625171bad460eff2206c0c1439190481bfe2a800f1238b18c7"
+    },
+    {
+      "path": "sky-calendar-route.js",
+      "bytes": 1980,
+      "sha256": "a6d7bd18031b9c3b58609ca8418ee2236cc6e3c44187a7b3ccffbe7054d8affd"
+    },
+    {
+      "path": "sky-calendar.css",
+      "bytes": 7910,
+      "sha256": "6a0fc4bb8b3fc1ed2f8a5fb57d16551fcda3755332ccf54068fadc9184fe86ef"
+    },
+    {
+      "path": "sky-calendar.js",
+      "bytes": 14562,
+      "sha256": "57d59a31c955ed1ab5119b9eb70f76b54e9d029b6f6aceb1728a44deeb0317fb"
+    },
+    {
+      "path": "sky-motion-compare-data.js",
+      "bytes": 4297,
+      "sha256": "7795fbb625797e8e2b612003afc816731e5a9ef283b913752961cc2e4a3a5077"
+    },
+    {
+      "path": "sky-motion-compare-scene.css",
+      "bytes": 3470,
+      "sha256": "aa0d572efce548e8289a66b0fe07ead61d525afa8ae215e08d5b70db6ec99325"
+    },
+    {
+      "path": "sky-motion-compare-scene.js",
+      "bytes": 31323,
+      "sha256": "626242298e69af3e42ab0a65a3fdd305db87cc9d073b15f39b91982afe0c7908"
+    },
+    {
+      "path": "sky-motion-compare.css",
+      "bytes": 5287,
+      "sha256": "c1053edea2ba9f2dcdd006a303b21c87fce68b2c3e3f10da81e2a0a7dbd4e5fc"
+    },
+    {
+      "path": "sky-motion-compare.js",
+      "bytes": 35959,
+      "sha256": "de6f9f1fc37da7ce61432c0fd7af2179219bd28feb9526ab5e4c570630cfddc6"
+    },
+    {
+      "path": "sky-motion-jupiter-data.js",
+      "bytes": 6682,
+      "sha256": "a757f245651a90447e20dfa84c2f0d3eb099911bc41f501df3db80b61b35a166"
+    },
+    {
+      "path": "sky-motion-orbit-data.js",
+      "bytes": 3446,
+      "sha256": "1252d406298184f9d89d76472da6f37517b6cee76c1059dbc3f5389b07ce74c5"
+    },
+    {
+      "path": "sky-motion-orbit-scene.css",
+      "bytes": 2920,
+      "sha256": "84f972401121582e4d88aa11dc43d048b799f82641671b3b0213ff97e33de537"
+    },
+    {
+      "path": "sky-motion-orbit-scene.js",
+      "bytes": 31890,
+      "sha256": "7090280c751ba98028367847845897a2c6f641e40d075e4dd16070bd8410818c"
+    },
+    {
+      "path": "sky-values-scene.css",
+      "bytes": 1881,
+      "sha256": "bcc8a642527264d3866b735070ffd6e5a719869395b96458e0752d984356f500"
+    },
+    {
+      "path": "sky-values-scene.js",
+      "bytes": 34243,
+      "sha256": "dc2887cdbccd5648405bf55b9648d26463ef2b776618f2b99f0e922c912ea289"
+    },
+    {
+      "path": "sky-values.css",
+      "bytes": 8378,
+      "sha256": "ef9db738d72b413e7880d89b6ff2db6cc62c116b5429e388fe9e34c2f1ee18d3"
+    },
+    {
+      "path": "sky-values.js",
+      "bytes": 17030,
+      "sha256": "796bf89024a78b8f1bea695e26874a58d23bc0519d751c9d5ae01aa24c00860c"
+    },
+    {
+      "path": "sky-view.js",
+      "bytes": 15929,
+      "sha256": "e8387b791132d27e5ce526c0023575e50099d9a4373bc5e2a7f34fde27637f9b"
+    },
+    {
+      "path": "sky.js",
+      "bytes": 5469,
+      "sha256": "58246a9d2e69dca61ed074c4b9814a9617010eca87e7b72481eb6c049091edd6"
+    },
+    {
+      "path": "solar-library.css",
+      "bytes": 4778,
+      "sha256": "d8e8c96f1ac734b6dbd83ad2afb4ea0670a1aac70e54f4022d6f5eb6bf05cbda"
+    },
+    {
+      "path": "star-insight.js",
+      "bytes": 13914,
+      "sha256": "00e7bdcb2868ae5332ade71ccc05d429f8c468f5b9d922a2e5c6286192b3fa49"
+    },
+    {
+      "path": "star-library.css",
+      "bytes": 19900,
+      "sha256": "fda2427643d0daa5325b1bd0d5e14999e7e0e8beb42928d8a85e4e1328bae75f"
+    },
+    {
+      "path": "stellar-atlas-voice.js",
+      "bytes": 2167,
+      "sha256": "ce937177072348bca72106e09a5edced710d20931e04c16ad2149b82ae01133b"
+    },
+    {
+      "path": "stellar-atlas.js",
+      "bytes": 6675,
+      "sha256": "a4d112cd13e0e5b575a90693b96addf209a9d8a3045840fee924fb9f701145ed"
+    },
+    {
+      "path": "stellar-guide-object-view.js",
+      "bytes": 13443,
+      "sha256": "2c1ddedbec97ac322d8eff7a37de1ced7e0f900f0629fc38fa98bb0b93e5f9b5"
+    },
+    {
+      "path": "stellar-guide-scenes.js",
+      "bytes": 18734,
+      "sha256": "1655641a5c779198258117b33a2df04eb2dcffdecf19e5d53aca08b7a32a6863"
+    },
+    {
+      "path": "stellar-guide.js",
+      "bytes": 13337,
+      "sha256": "037e8e40a8a5c0e118e1450c6bf578d6c8b5ce1a917de7ee1a57f02e00e90fac"
+    },
+    {
+      "path": "story-crab-nebula.js",
+      "bytes": 21856,
+      "sha256": "aa16357cdb2b9d9fb87305f554710e71a32a66d4332ba4a6045e637fcfd686f2"
+    },
+    {
+      "path": "story-diorama.js",
+      "bytes": 38742,
+      "sha256": "d59b445b8e217206c2b47f5afcda6a21d3f4b4bbfb9bb4353d0c677df8b1ebfd"
+    },
+    {
+      "path": "story-dunhuang.js",
+      "bytes": 13674,
+      "sha256": "2f7b2126f41f54555ef5e8fb767e2640a9b9abc7691a33ab17cfbff4be79d53d"
+    },
+    {
+      "path": "story-emu.js",
+      "bytes": 20175,
+      "sha256": "9897732f97b517ceeee435cb5a8656e76a366a59874ad3a15d6d5b2acf906523"
+    },
+    {
+      "path": "story-library.css",
+      "bytes": 12888,
+      "sha256": "f164df96fa2dbf05fd0263a4c1f8a7ad2183b38f41bdfcd92ebd98d3ba568ecf"
+    },
+    {
+      "path": "story-matariki.js",
+      "bytes": 19472,
+      "sha256": "dc799a515c5134437ee9c93cbcb1b1b058840acab26c0c287f9eb19647d710c7"
+    },
+    {
+      "path": "story-orion-scorpius.js",
+      "bytes": 21261,
+      "sha256": "05f6f61788e4c81a2e90d3a5a3260815308f3c3ed7a47a17c81dfa3f03b272e7"
+    },
+    {
+      "path": "story-qixi.js",
+      "bytes": 21471,
+      "sha256": "23be0e9cdd64afad329309a89b8978daf36c4c2baae3e13c8c6bccc4792fa9f4"
+    },
+    {
+      "path": "story-scenarios.js",
+      "bytes": 5859,
+      "sha256": "9f70297f86a7a5b7fb0ad95cf0c8327741e28e726c604d1a5b95aed458fa39bc"
+    },
+    {
+      "path": "style.css",
+      "bytes": 18326,
+      "sha256": "d8c00a2292bbc50aeb12af6c2a6067e26c5a08ced7aadb9d2f5ba75a31f5223c"
+    },
+    {
+      "path": "tonight-panel.css",
+      "bytes": 8948,
+      "sha256": "a51546d617875207ccc80ea00124618a14b8a71f95108e08ca7cb92a581882c6"
+    },
+    {
+      "path": "tonight-panel.js",
+      "bytes": 21821,
+      "sha256": "19f49ec41414ad1fa69266bb9ef622c382318601d3d58067b8dbdb07a5fb15fb"
+    },
+    {
+      "path": "tonight.js",
+      "bytes": 8520,
+      "sha256": "aa2a4bdf2d34ed2d04e050bf0d92fc5fcb4e5b3418176ff5bbfcbb0e2a48f7ce"
+    },
+    {
+      "path": "tour-galaxy-scene.js",
+      "bytes": 9460,
+      "sha256": "6866a01f3e4c3410e831e585e5ccb16cfbba9bd96e133893ee684c8c8205e24a"
+    },
+    {
+      "path": "tour-light-scenes.js",
+      "bytes": 5844,
+      "sha256": "b8618156b235669cb79c41f3f48364bbd0485400fab275292e7bbf9d20dc0ee6"
+    },
+    {
+      "path": "tour-moon.js",
+      "bytes": 1788,
+      "sha256": "b127e136e150cebbd4cce1460f55392e4fdad8848e0660731e1a0d12194fa688"
+    },
+    {
+      "path": "tour-neptune-controls.js",
+      "bytes": 5782,
+      "sha256": "bff13c000bbf4f353c8e8c4175575ffb90f3de2ae0f3ba80899575f3b2b72616"
+    },
+    {
+      "path": "tour-observations.js",
+      "bytes": 11645,
+      "sha256": "f6fe3e1ab2bf68eb5164c3a245cd4f0386c578518233a51153f2412d1b2b8667"
+    },
+    {
+      "path": "tour-outer-planets.css",
+      "bytes": 3421,
+      "sha256": "0993eecfd43cde17d8c2e5e076a6c80a6642a37bcce098fe13f9ccc22be0618f"
+    },
+    {
+      "path": "tour-outer-planets.js",
+      "bytes": 27005,
+      "sha256": "569f997ccb293b6cc37b2ba8f039a5ee0b45de9e294442c61663bd93ff8acae8"
+    },
+    {
+      "path": "tour-saturn-controls.js",
+      "bytes": 4095,
+      "sha256": "beef8bc6ca33d9507401a1def1e3b5853ed3dbf21a307c4e9f91d07adb202e98"
+    },
+    {
+      "path": "tour-saturn-rings.css",
+      "bytes": 2704,
+      "sha256": "fa684c4a440f1b1066e08be3ce57a27a2541709aa4d7fb9737787b0ce699d74b"
+    },
+    {
+      "path": "tour-saturn-rings.js",
+      "bytes": 12896,
+      "sha256": "3172e6474c57da980fab2196ee9f915692566c2826f09fb82014bcd329deb4a6"
+    },
+    {
+      "path": "tour-saturn-system.js",
+      "bytes": 21856,
+      "sha256": "3d41244f309de80266ac2b90824532367a3d16910a197098413132c2611710fa"
+    },
+    {
+      "path": "tour-solar-system-scene.js",
+      "bytes": 12909,
+      "sha256": "88e536da377f5abbe50f8bb17c312b465cc14d97be2ef08c7cbb7c9d073d6b5d"
+    },
+    {
+      "path": "tour-stellar-distance-scene.js",
+      "bytes": 6860,
+      "sha256": "0eae38c4f75bccef27707849bb1ebeb7336e671064cf2a93e83ad8b8b7ab2741"
+    },
+    {
+      "path": "tour-visuals.js",
+      "bytes": 22512,
+      "sha256": "746d4e1c2aaaf285060ae0d907e0e870f1ffd6ccc17ee3dcdcc8b755f34e07b1"
+    },
+    {
+      "path": "tour.css",
+      "bytes": 8720,
+      "sha256": "0cb08e2adc2f4e67cd98af9d3f8363b2aaa4ddd41115c85978e81efb9756d5bb"
+    },
+    {
+      "path": "tour.js",
+      "bytes": 23078,
+      "sha256": "550a19f2f426d7a528c275d0e497c310d576d4e113f5c2a337954fe93d9a9e83"
+    },
+    {
+      "path": "voice-controls.js",
+      "bytes": 3979,
+      "sha256": "413a243e59853bcd7180a910a4c37c1dd66a47ec47bcc09166a2eef75a41789f"
+    },
+    {
+      "path": "weather-observation-plan.js",
+      "bytes": 3195,
+      "sha256": "9daa5bd7a74a198da887424e668864f4b8fe85ec0be5b657ec72b48a5a964f4f"
+    },
+    {
+      "path": "welcome-city-scene.js",
+      "bytes": 6497,
+      "sha256": "bfa57bd37af5bdae66158aeeb1a12d7e2429a5654afa983cd39fd2c77968053b"
+    },
+    {
+      "path": "welcome-model-scene.js",
+      "bytes": 2998,
+      "sha256": "52c609aa55eca56a98b8c04b5494dec783a7685b74e0012a6092a67c8df1db13"
+    },
+    {
+      "path": "assets/antares-story-credit.txt",
+      "bytes": 1323,
+      "sha256": "8ea32a5167f233470fb53205ab3dd0bf05b39f37e86728d7a3f377ca4204426a"
+    },
+    {
+      "path": "assets/antares-story-sky.webp",
+      "bytes": 253184,
+      "sha256": "a987b7a7af7d26fcd640be8b5d210bbf4b7ffde540c6378f9dfce68863fd526a"
+    },
+    {
+      "path": "assets/antares-story-surface.webp",
+      "bytes": 10016,
+      "sha256": "0636e3b32d58dcd887917c04de3488db63da313b8f123b69a857dbfd89af2b56"
+    },
+    {
+      "path": "assets/antares-story-velocity.webp",
+      "bytes": 26592,
+      "sha256": "af44bc9cd8e53878a71574ff52b8cac1195736e9c7c5bb23dad0aa895c1de3be"
+    },
+    {
+      "path": "assets/crab-nebula-1999.webp",
+      "bytes": 429868,
+      "sha256": "1d05b4c8b763ea8ed0049367997bfb86306332d97943eaaac7e9dc1c2976f51b"
+    },
+    {
+      "path": "assets/crab-nebula-2024.webp",
+      "bytes": 445968,
+      "sha256": "b97a3dc53eea12d0fa16401272aeec991757690bae9a3667af65f9a4635fbd9d"
+    },
+    {
+      "path": "assets/crab-nebula-images-credit.txt",
+      "bytes": 2151,
+      "sha256": "19015ba9ef6dd80d1086a6b6877995317f92ef82cee7779ceba31210fc2f66aa"
+    },
+    {
+      "path": "assets/crab-nebula-song-history.webp",
+      "bytes": 611728,
+      "sha256": "ae0e8fca2f3cd8612b173515e063b6d6927116cf17ba5ce780de3d93b43d1986"
+    },
+    {
+      "path": "assets/dunhuang-north-polar-credit.txt",
+      "bytes": 860,
+      "sha256": "450077b845075487af56ab222e39b50090ffe8dc7b5fa68621b3a6ee718151bf"
+    },
+    {
+      "path": "assets/dunhuang-north-polar.webp",
+      "bytes": 622788,
+      "sha256": "445cc3885d30b0ad4e59c8dd0804b3dcfb38bdf2d9e50a573802c68b2ce3ea36"
+    },
+    {
+      "path": "assets/emu-story-coalsack.webp",
+      "bytes": 663680,
+      "sha256": "39acc006c7c751f98b9362ac00f79d0867cad72a20dc7d41286628939e408ed4"
+    },
+    {
+      "path": "assets/emu-story-credit.txt",
+      "bytes": 1227,
+      "sha256": "7a3a025adc0e7d2164177d0f121d8859aa880100638d8d81bed576a965881db8"
+    },
+    {
+      "path": "assets/emu-story-wide.webp",
+      "bytes": 386930,
+      "sha256": "502f25c825d10be1bff1ca33598ab80270fe361a4ab7fdb2afe0d6ba0a153489"
+    },
+    {
+      "path": "assets/m31-hubble-panorama.webp",
+      "bytes": 109336,
+      "sha256": "7f229d65ad3b2ab5256afe3cbc6e16818ac844ad8c4ce2666837963f3dce2e76"
+    },
+    {
+      "path": "assets/m31-images-credit.txt",
+      "bytes": 958,
+      "sha256": "a4e3c80f09a12a2885c9e3b3effe17cf9dc19496f500c69622853202ac2642a7"
+    },
+    {
+      "path": "assets/m31-v1-plates.webp",
+      "bytes": 474476,
+      "sha256": "996e293953b918ef9e749c46ad1423d2a466dee65433f418987bd3627c816765"
+    },
+    {
+      "path": "assets/m51-hubble.webp",
+      "bytes": 284538,
+      "sha256": "f3ef4b35613c8d19ffb1ea1e48247a0b2d15429668b83d5055d89bd803229dd9"
+    },
+    {
+      "path": "assets/m51-rosse.webp",
+      "bytes": 220874,
+      "sha256": "98083fefdd0b1c6c3b27650582b1b8f1539c984f12cfa212a5716999ec8785c2"
+    },
+    {
+      "path": "assets/m87-eht.webp",
+      "bytes": 6186,
+      "sha256": "ef6e6539c229915d31ebef122de7188e3fed7d9f6ef4caa71c1c367161090890"
+    },
+    {
+      "path": "assets/m87-hubble.webp",
+      "bytes": 373802,
+      "sha256": "8909c011457ef09f6e4ae2797bfec3ef520332fef33ee116b6f34bab0eb9f56a"
+    },
+    {
+      "path": "assets/matariki-story-credit.txt",
+      "bytes": 529,
+      "sha256": "5456f9796477eec3983e4bd2f9c95713783bf84714a8c3d8bfed9b6a07ed4aa6"
+    },
+    {
+      "path": "assets/matariki-story-pleiades.webp",
+      "bytes": 402208,
+      "sha256": "a694a8a774d6e52e68c1bb9fa3027ef2fe379b826b65a012e0cc5f0b3ce86a5e"
+    },
+    {
+      "path": "assets/milky-way-gaia.webp",
+      "bytes": 76344,
+      "sha256": "aebc7b32ca6755faf6f8b30fbe2995b9e73a49296f705bc205b4f856e7705468"
+    },
+    {
+      "path": "assets/milkyway-j2000-source.txt",
+      "bytes": 1778,
+      "sha256": "10c1d2c32d4c56ebc9e4c30f1ee98497a8f9d7c7505fef43863b2c368175a9d5"
+    },
+    {
+      "path": "assets/milkyway-j2000.webp",
+      "bytes": 2737746,
+      "sha256": "49fe2d01f0ccdadee35b4b86c6988669cc666cf402cf210c2b7a5a6a7575c411"
+    },
+    {
+      "path": "assets/neptune-bremiker-1845.webp",
+      "bytes": 69028,
+      "sha256": "d5da89ed365e663181d0a8417737a90cf73ca6c100d0b246562f64e779485315"
+    },
+    {
+      "path": "assets/neptune-galle-1846.webp",
+      "bytes": 46702,
+      "sha256": "deb6bbbe963076997019caa3960b96ba2bc76e4d91bdf9487bfe43f0bfe43e56"
+    },
+    {
+      "path": "assets/neptune-le-verrier-1846.webp",
+      "bytes": 41548,
+      "sha256": "a6385ea96dae56f8e14ed55bc23d0168b286e7a5608d5fcc96eb3b3b1fed1736"
+    },
+    {
+      "path": "assets/orion-scorpius-credit.txt",
+      "bytes": 885,
+      "sha256": "4c917b58f57ef0d16b87811bce2bd9b7a7c8add0bd1be1a6930d30c257e65e3d"
+    },
+    {
+      "path": "assets/orion-scorpius-orion.webp",
+      "bytes": 103426,
+      "sha256": "ca0b9f01483969d5c3e62a680ef6b4a98bef5deffdadb10529505fb0ad91c5c6"
+    },
+    {
+      "path": "assets/orion-scorpius-scorpius.webp",
+      "bytes": 107536,
+      "sha256": "7f8f7657e33f78184ede284f514d326cf0248abdb3a5f1ada28299befcdf1b37"
+    },
+    {
+      "path": "assets/outer-planets-history-images-credit.txt",
+      "bytes": 2355,
+      "sha256": "e5d64871ad846eae9bfb91e8478021d148ceb84d8bff26e633a1759e30a7e685"
+    },
+    {
+      "path": "assets/photo-cassiopeia.webp",
+      "bytes": 182246,
+      "sha256": "31b741191cae2896b64fb8d657ccc09242e5740797ef0f14495949daeae06c9d"
+    },
+    {
+      "path": "assets/photo-dipper.webp",
+      "bytes": 54270,
+      "sha256": "66d013d75c6e114efb715559677de0f589bd95865c063b2dec5a7d06c181b80a"
+    },
+    {
+      "path": "assets/photo-orion-license.txt",
+      "bytes": 1190,
+      "sha256": "1fe6860638df4ed06189febe5c06093ba428d944ba84598ba23e59425b8b0783"
+    },
+    {
+      "path": "assets/photo-orion.webp",
+      "bytes": 1115618,
+      "sha256": "dfd6f86fb08c0bf83ccf4846b7fc2c5be08d140d566cd318a85670dce36f8bf0"
+    },
+    {
+      "path": "assets/photo-southern-cross.webp",
+      "bytes": 196220,
+      "sha256": "ea3a55541f293e14e81b5027330508b6815b51ad7ef89983e2e382e508c6658d"
+    },
+    {
+      "path": "assets/photo-summer-triangle.webp",
+      "bytes": 60150,
+      "sha256": "4f97ffa500db9cb4b07620014b2ce0f8835c8193842cf4d64c4db7f6d3480d02"
+    },
+    {
+      "path": "assets/product/complete-panorama-20261130-preview.jpg",
+      "bytes": 1025314,
+      "sha256": "9d16b1f748fbf542e75725f3e4bfe0f5f165ea298cf825f0a1debecc81651801"
+    },
+    {
+      "path": "assets/product/complete-panorama-20261130.png",
+      "bytes": 6474021,
+      "sha256": "593838e1b792ca71f99a5a8e7d0c48b94b52bbf92865e5485ea7bfc86d5ef5b3"
+    },
+    {
+      "path": "assets/product/three-directions-20261130-preview.jpg",
+      "bytes": 399822,
+      "sha256": "d08a3a0c5f12d2c18802c89b1dc73d52a3f0b67f492080226abef15b78f03aaa"
+    },
+    {
+      "path": "assets/product/three-directions-20261130.png",
+      "bytes": 1510907,
+      "sha256": "9c987d4d3c614ba8951206c61a8c44ea588edcaf281441908f2be720cdeb3d29"
+    },
+    {
+      "path": "assets/qixi-story-credit.txt",
+      "bytes": 1229,
+      "sha256": "561cf96eb386390655eaf1ad4af2320262e9dffff1dfcc547f0e22aa6e095b20"
+    },
+    {
+      "path": "assets/qixi-story-magpie-bridge.webp",
+      "bytes": 197688,
+      "sha256": "932fae46a8a1e549f78f948de98a0414e8912a26312b27a69e48d175a0c1e262"
+    },
+    {
+      "path": "assets/qixi-story-wenxuan.webp",
+      "bytes": 402890,
+      "sha256": "63eec0dd3d9e3b9139c2d2e32b15afda5f587dd409d05aeadc908d56ca27e9b0"
+    },
+    {
+      "path": "assets/saturn-galileo-1610-detail.webp",
+      "bytes": 42178,
+      "sha256": "b60628db82b90cee0df4097c3c3e66fbe7d35fb2b8bdebd6c5a6496e0d1b56a7"
+    },
+    {
+      "path": "assets/saturn-galileo-1610.webp",
+      "bytes": 140972,
+      "sha256": "193e7d045fec883560765c8f9d952e19a6313cf70bd6b27a96c5bf6b63020b28"
+    },
+    {
+      "path": "assets/saturn-history-images-credit.txt",
+      "bytes": 830,
+      "sha256": "94c6489ddb59c5778ea69f89630a0f26c98bc184eb8d4f6ae428c54860399c73"
+    },
+    {
+      "path": "assets/saturn-huygens-1659.webp",
+      "bytes": 66896,
+      "sha256": "767da00c67553578fd0edc5785514015a6ba591892261a8188a702307cefc3da"
+    },
+    {
+      "path": "assets/shapley-1918-star-clusters.webp",
+      "bytes": 20822,
+      "sha256": "0efa2f08386957814c61d3351f3d48ded9da28a965c2aafb281b2375ddc9ba93"
+    },
+    {
+      "path": "assets/stellar-object-m42.webp",
+      "bytes": 38424,
+      "sha256": "321c4cde41e5623e9aa07748178f9ec0d29052c1d8d28c4472e65458e0d4b790"
+    },
+    {
+      "path": "assets/stellar-object-mizar-alcor.webp",
+      "bytes": 13946,
+      "sha256": "6eb49d41aa1580d45fb557741cee7f1981e6110d3abe1f0c3c2f3a4ec46e6de3"
+    },
+    {
+      "path": "assets/stories/libai/character-provenance.md",
+      "bytes": 3162,
+      "sha256": "c31649be85ac30baec6af1a0e8a6b67aa1e231edb6ceaf4e511b9de9f3c7bffb"
+    },
+    {
+      "path": "assets/stories/libai/film-plan.json",
+      "bytes": 3433,
+      "sha256": "7bee9dd98fe7f6cb9befb9fdf60c4dcfd5b9e80e34fec77ace952de6e8c7d25d"
+    },
+    {
+      "path": "assets/stories/libai/materials/linen-source.png",
+      "bytes": 4160727,
+      "sha256": "70b269b835ae02c54ae393cbea94a54a1cefcf1288f480eef77a99131a43cf63"
+    },
+    {
+      "path": "assets/stories/libai/materials/moon-surface.jpg",
+      "bytes": 238093,
+      "sha256": "fcb0f1f5548e6e18d40063dd55c6aacd3daedf2407b181dab85b61e22bf9fe57"
+    },
+    {
+      "path": "assets/stories/libai/materials/wood-source.png",
+      "bytes": 2431900,
+      "sha256": "d50e509ce15101457809e8f3073deabe35bd61f1ef823e2723b5766668b1ed7c"
+    },
+    {
+      "path": "assets/stories/libai/traveler-review-back.png",
+      "bytes": 940289,
+      "sha256": "e9a644180c4b9edf72d6688dc17de27822186b9652b5cca0070caaa9f73f342b"
+    },
+    {
+      "path": "assets/stories/libai/traveler-review-front.png",
+      "bytes": 1074577,
+      "sha256": "e8b7aebd84a888afacf5a36771c18c3c412fdfc2368511a325d220a6688290ce"
+    },
+    {
+      "path": "assets/stories/libai/traveler-review-lookdown.png",
+      "bytes": 939932,
+      "sha256": "fc77327d94bb359af745adfe387173aab837114ab919529bdfd0b8aaa2b49845"
+    },
+    {
+      "path": "assets/stories/libai/traveler-review-lookup.png",
+      "bytes": 939333,
+      "sha256": "c4a4a494c6cb19fb47c976516051b89870e4ce37443ef7cab6dcbbaacff41efc"
+    },
+    {
+      "path": "assets/stories/libai/traveler-review-side.png",
+      "bytes": 1047429,
+      "sha256": "aa8f10a55b1e8dd840057e585728eb85264f10a7abe75ea003e2297247692aea"
+    },
+    {
+      "path": "assets/stories/libai/traveler.glb",
+      "bytes": 8397512,
+      "sha256": "a4aca10a8c59875888d911f3621a07ca27c3cc1f2d1178ab3b9fb93c10e5f010"
+    },
+    {
+      "path": "assets/tour/betelgeuse-motion-orbit.json",
+      "bytes": 542194,
+      "sha256": "d197b6858d9908c404e4f347df82c450711bbdcf577447f456c0dedee976058b"
+    },
+    {
+      "path": "assets/tour/betelgeuse-motion-rotation.json",
+      "bytes": 612082,
+      "sha256": "65c160aa46a97b3ae071482a980914cc31fc1b29d9f94955454e7e373acb553a"
+    },
+    {
+      "path": "assets/tour/betelgeuse-motion-tonight.json",
+      "bytes": 500722,
+      "sha256": "5141dcccc1893d7693799446d3a7e04ef9422f233999abe6f18a5b5fd6feeb0f"
+    },
+    {
+      "path": "assets/tour/betelgeuse-motion-visibility.json",
+      "bytes": 665074,
+      "sha256": "329ff1613b8af22a82f7e55ceec855f357215217359884781e2b419406aba9f8"
+    },
+    {
+      "path": "assets/tour/bright-stars.json",
+      "bytes": 470002,
+      "sha256": "887de84080acf4bc534319f1bdcd13873540c0ed560819120c7000f9f2b899df"
+    },
+    {
+      "path": "assets/tour/city-compare.json",
+      "bytes": 323314,
+      "sha256": "9ecfb7563230bae5d7260f5e492995df6cb41b9368e41fa481364b2819740354"
+    },
+    {
+      "path": "assets/tour/constellation-patterns.json",
+      "bytes": 433906,
+      "sha256": "4855856b758dbc7a6ddc35ef5068bde534d947548d120a5739465482348c56de"
+    },
+    {
+      "path": "assets/tour/cosmic-scale.json",
+      "bytes": 543730,
+      "sha256": "3b3f7bcfa430c678f5a6bd506b5ce5315a8e2624ebbcfbf8c90b64a2d4b546e5"
+    },
+    {
+      "path": "assets/tour/detail-bright-star-practice.json",
+      "bytes": 200434,
+      "sha256": "e97b95da47795f1c6cb9983191278659d66b3e48e7c74908c212605f40abd579"
+    },
+    {
+      "path": "assets/tour/detail-chart-practice.json",
+      "bytes": 191986,
+      "sha256": "079510656faeb009afe0c88da2cf4eaa6c31a17180c4e3c02f8ce0c0fc0c43e1"
+    },
+    {
+      "path": "assets/tour/detail-city-compare.json",
+      "bytes": 191218,
+      "sha256": "a6938fc9f98a46aa96a05c802e461c5be39c98d44ea2bcfeb5e88e8e78eb9548"
+    },
+    {
+      "path": "assets/tour/detail-constellation-practice.json",
+      "bytes": 156658,
+      "sha256": "0fa716461965b30b904ee68aa845afa6a8ad23b0504bb39c79312a3a16acc69e"
+    },
+    {
+      "path": "assets/tour/detail-earth-cutaway.json",
+      "bytes": 227314,
+      "sha256": "259bf6c9afaea39a7686ded79e69e11bc5b68573c72597a4b46b834afc963437"
+    },
+    {
+      "path": "assets/tour/detail-earth-moon.json",
+      "bytes": 237298,
+      "sha256": "d1f25a27aad46dffb21b2e3c86b6edfc0efee0a71fe2bb92cb89f0501cadba45"
+    },
+    {
+      "path": "assets/tour/detail-earth-object.json",
+      "bytes": 208114,
+      "sha256": "947e96c9f91a794311b60b93e63c827a6d7001060bedbc2d510b7f0f9de4f64a"
+    },
+    {
+      "path": "assets/tour/detail-galaxies-practice.json",
+      "bytes": 276466,
+      "sha256": "5dcb00062ee868eb923115a50e9d7a2f55d63c42e9f3d53e98b122e5763e4b5a"
+    },
+    {
+      "path": "assets/tour/detail-galaxy-m51-practice.json",
+      "bytes": 205810,
+      "sha256": "15bf46da1fad8c21529d653991cd5403e5bc1d4b8fe084abb38e752510491afa"
+    },
+    {
+      "path": "assets/tour/detail-galaxy-m87-practice.json",
+      "bytes": 236530,
+      "sha256": "70d9f96a82896efaaba711bf54ba1f3bdf348fe12a071203beed4c4f9457a12a"
+    },
+    {
+      "path": "assets/tour/detail-galaxy-milky-way-practice.json",
+      "bytes": 199666,
+      "sha256": "b3df724dcce3fd0e9668235c568b0aeda576c2d0312177e80a44a6b74ad5315e"
+    },
+    {
+      "path": "assets/tour/detail-moon-interaction.json",
+      "bytes": 291058,
+      "sha256": "bf261334084c440d23db8c5017f45c9053886aca0c93b2eb3e0357b82cd24c47"
+    },
+    {
+      "path": "assets/tour/detail-north-practice.json",
+      "bytes": 252658,
+      "sha256": "c62e0857e4cdc98cc970b33f8d1b76d23e7832b024b12a159f610aadb71ee04d"
+    },
+    {
+      "path": "assets/tour/detail-orion-practice.json",
+      "bytes": 244978,
+      "sha256": "569a8efb34e50c18e196fd9e48d60297a1e959220859360264f8f934b151108c"
+    },
+    {
+      "path": "assets/tour/detail-seasons-practice.json",
+      "bytes": 191218,
+      "sha256": "b24cec583925f07f3d3208c7053dc83a77f1aafbb055fbfceca1652b2f47255c"
+    },
+    {
+      "path": "assets/tour/detail-sky-city.json",
+      "bytes": 185842,
+      "sha256": "a19e8bd3fcbb990d5479caa47706d99efc449f3722d2dbae6253263e7a85c54d"
+    },
+    {
+      "path": "assets/tour/detail-sky-find.json",
+      "bytes": 214258,
+      "sha256": "feba1120c399f9bd361eb391067519c8c0494f967f2bb708eb45ab48cfcccc37"
+    },
+    {
+      "path": "assets/tour/detail-sky-target.json",
+      "bytes": 221170,
+      "sha256": "5a3bfc3421672c904ffa788d6bfd17ebb73540c09c280988b79b91b2cf8e286b"
+    },
+    {
+      "path": "assets/tour/detail-story-north.json",
+      "bytes": 300274,
+      "sha256": "7d0aa2ffff6d6e756b151c90cb6912a980e8a28e0ec0f5f573b19e6552070700"
+    },
+    {
+      "path": "assets/tour/galaxy-intro-distances.json",
+      "bytes": 953918,
+      "sha256": "4364245d8921eb054f95b1a6d79b40757beb0b492b5ae6e447167909bc33eb44"
+    },
+    {
+      "path": "assets/tour/galaxy-intro-types.json",
+      "bytes": 527602,
+      "sha256": "0d7d41eec2857b3d4e644a595ec9bdd27356012c5b3ac962a236e91cde784de1"
+    },
+    {
+      "path": "assets/tour/galaxy-tour-andromeda.json",
+      "bytes": 427762,
+      "sha256": "55383c143e9fdb99a8cd02ab3adab8af97ef3731d224ab1cd451c0b970a6bc42"
+    },
+    {
+      "path": "assets/tour/galaxy-tour-m51.json",
+      "bytes": 358642,
+      "sha256": "84849a31f9f6923177ba844f72f19e94977e1b40bb7cbdf4351a494b3168845b"
+    },
+    {
+      "path": "assets/tour/galaxy-tour-m87.json",
+      "bytes": 405490,
+      "sha256": "acc2b79a1fce97ca3b051236ea030b34e386ef48330d0a575ed628003a426ecd"
+    },
+    {
+      "path": "assets/tour/galaxy-tour-milky-way.json",
+      "bytes": 3438398,
+      "sha256": "e169236c7bf9b855fc9808978e8111d7aa69abeaf75995c6bfb598a73a026518"
+    },
+    {
+      "path": "assets/tour/geminids-field.json",
+      "bytes": 370162,
+      "sha256": "4e24fb4b4e9005171ff45618821d1fc16769a507551e95edc04e9510979ffeb9"
+    },
+    {
+      "path": "assets/tour/geminids-finale.json",
+      "bytes": 552946,
+      "sha256": "0c1a0e8ae1147764d192a586ce2992d1dfaa3ec1a26735f3430788d92ef1ee61"
+    },
+    {
+      "path": "assets/tour/geminids-horizon.json",
+      "bytes": 270322,
+      "sha256": "050ee424d65180082a9ffd71d34925e67da6e37795b8a98f1f91fa7f2cd7476f"
+    },
+    {
+      "path": "assets/tour/geminids-trails.json",
+      "bytes": 402418,
+      "sha256": "172efaea5abc0c6006b9d0525c436d71b6ed03a22c17a3df5e6ce0292edd4d96"
+    },
+    {
+      "path": "assets/tour/geminids-twins.json",
+      "bytes": 297970,
+      "sha256": "9f43fef75c566c11f08d692f5c7f3e2e7853c074578a10b58c095776c3d85f7e"
+    },
+    {
+      "path": "assets/tour/guide-stellar-city.json",
+      "bytes": 492274,
+      "sha256": "5bec2e7f25d809216745ef69702672f6c2dbb429826f98b563783db1ea5d557b"
+    },
+    {
+      "path": "assets/tour/guide-stellar-galaxy.json",
+      "bytes": 519922,
+      "sha256": "ae4bfe6c3b85d9f529cb4fd9b42325f9fd453091f8922300f3d61c629558ed70"
+    },
+    {
+      "path": "assets/tour/guide-stellar-m42.json",
+      "bytes": 499186,
+      "sha256": "cc858df657f9629393bbad1f6632ce9412d085f3622c2dfa54f82556cf4a30f9"
+    },
+    {
+      "path": "assets/tour/guide-stellar-m45.json",
+      "bytes": 477682,
+      "sha256": "84f446896796c0c11485850206a3e8f6e3bbf9c31bce11749505621ebd7e6a3e"
+    },
+    {
+      "path": "assets/tour/guide-stellar-mizar-alcor.json",
+      "bytes": 475378,
+      "sha256": "a150640a84652f3564b11258c7af057559e8379f6f40bd93490051316786ee76"
+    },
+    {
+      "path": "assets/tour/guide-stellar-region.json",
+      "bytes": 450802,
+      "sha256": "4da82ada279fd7e9c96908c80b895d060ea35b6b969bc292ed1a442b44789856"
+    },
+    {
+      "path": "assets/tour/horizon.json",
+      "bytes": 295666,
+      "sha256": "c81ed0b8b648981bb9bac7833013e21876b2831cd898f8f4cb301f0741496dc4"
+    },
+    {
+      "path": "assets/tour/horizon.mp3",
+      "bytes": 221748,
+      "sha256": "954c1602ad9f4bb8793978984da9137b4c209ba08b150e1212614348c3ae7f9d"
+    },
+    {
+      "path": "assets/tour/milky-way.json",
+      "bytes": 344818,
+      "sha256": "e1b616ca7f190888585ec55026685559652d34faec5c5f2a8abbc7608fc2d58e"
+    },
+    {
+      "path": "assets/tour/milky-way.mp3",
+      "bytes": 258612,
+      "sha256": "8f267cc7097a66dd99a0ffa424317b0e0f3ecd3c2b878f4d3d194c9d5b616443"
+    },
+    {
+      "path": "assets/tour/module-constellations.json",
+      "bytes": 273394,
+      "sha256": "8bf9a8ccbe8669477e9b6bd01d44700c3490e5164226bc73e5e1c9f83b110893"
+    },
+    {
+      "path": "assets/tour/module-earth.json",
+      "bytes": 278770,
+      "sha256": "a4e2b2883de72f918b6e8c05a7ec4adff4d55c7cc28cdaed9104acb823604a78"
+    },
+    {
+      "path": "assets/tour/module-galaxies.json",
+      "bytes": 324082,
+      "sha256": "726be8ae3406b95ce3bf338b2f7d1306f3c61fdbded9fc12fd5371443eca31cf"
+    },
+    {
+      "path": "assets/tour/module-galaxy-m51.json",
+      "bytes": 365554,
+      "sha256": "5b9e2352210e8ef2c0addc2bb3689774680872472a49dad6836fd639c47e6f1f"
+    },
+    {
+      "path": "assets/tour/module-galaxy-m87.json",
+      "bytes": 363250,
+      "sha256": "af3e05e05eea138fb02a79af807ddac0283f218c9c3d168e275ed4aab48ac506"
+    },
+    {
+      "path": "assets/tour/module-galaxy-milky-way.json",
+      "bytes": 392434,
+      "sha256": "05f79ff5bd21d87b29a28022cc47c7f2f4a4fa4f4ce96de24f1960c9805ef555"
+    },
+    {
+      "path": "assets/tour/module-intro.json",
+      "bytes": 301042,
+      "sha256": "74cc0b448cdb7dc0ffd1d06e709e2d5981df55b5d45c089173b722afdadff1a1"
+    },
+    {
+      "path": "assets/tour/module-journal.json",
+      "bytes": 264178,
+      "sha256": "acf1e0f21a82966328f6d77e8745edad52220918334539a14c6f75cf8677f2c2"
+    },
+    {
+      "path": "assets/tour/module-learn.json",
+      "bytes": 522994,
+      "sha256": "27e8007dfe91ebaa319c6796248f8c06c2e230290297391e7e38833771c65bc4"
+    },
+    {
+      "path": "assets/tour/module-north.json",
+      "bytes": 264946,
+      "sha256": "62f5f62137c97bea522844a2951f24cf7694de8fedfe8f5795352c5c5930d7a9"
+    },
+    {
+      "path": "assets/tour/module-photo.json",
+      "bytes": 245746,
+      "sha256": "6e2502397eaeb42903f9d88e1116e7cad2b55e7adc1e37fe8149ff79afe4827f"
+    },
+    {
+      "path": "assets/tour/module-scale.json",
+      "bytes": 331762,
+      "sha256": "4e5ac1080e76d92b15795ba6c67332f08afd47d6cc8bf66917210b86e012f4a2"
+    },
+    {
+      "path": "assets/tour/module-seasons.json",
+      "bytes": 323314,
+      "sha256": "5ba21727beaa394836c847ef0d09d6eddbf4e65cc581df6dbef4081a1dc6ef1d"
+    },
+    {
+      "path": "assets/tour/module-sky.json",
+      "bytes": 221170,
+      "sha256": "7c0d1f840ec3f1166bdbb2198100b6217f2eceef9064be00b7800d1f117a98b7"
+    },
+    {
+      "path": "assets/tour/module-solar.json",
+      "bytes": 277234,
+      "sha256": "1f7cef69a73537346dee874276512c38fd7d0109d1c9afd0955de187da673640"
+    },
+    {
+      "path": "assets/tour/module-stars.json",
+      "bytes": 312562,
+      "sha256": "a62dadbd99956dd97e2c7c1d5af4d47b184aaf2c26235e28335a9a01131768a5"
+    },
+    {
+      "path": "assets/tour/module-stories.json",
+      "bytes": 215026,
+      "sha256": "b19325ebdff145b528cc1513a9d82e7800ae78e163ae4d1a71959867d226cbfa"
+    },
+    {
+      "path": "assets/tour/module-tour.json",
+      "bytes": 222706,
+      "sha256": "36d61acfff0a21c8366f8d92552d7a1b49202656b2851818a38a9f07c74b25d8"
+    },
+    {
+      "path": "assets/tour/moon-feelings-dufu-sentence-01.json",
+      "bytes": 97522,
+      "sha256": "374af27d3b0750645243c0bc6055f0a8c3cb128f333c9b582baa3d7884df8b4a"
+    },
+    {
+      "path": "assets/tour/moon-feelings-dufu-sentence-02.json",
+      "bytes": 122866,
+      "sha256": "dbb4d031c216216d08917391b2e340fe0ae531300f8acdb98c846446b69a1d77"
+    },
+    {
+      "path": "assets/tour/moon-feelings-dufu-sentence-03.json",
+      "bytes": 109810,
+      "sha256": "abcf580d51a6dc28e2101503b99eaf9aadd24efad9ccb137683be2fddf674a1a"
+    },
+    {
+      "path": "assets/tour/moon-feelings-dufu-sentence-04.json",
+      "bytes": 105970,
+      "sha256": "6fccad705f1b19ba3848e232a92d7549c563ff8c510cae74b8253fed3b9ad057"
+    },
+    {
+      "path": "assets/tour/moon-feelings-dufu-sentence-05.json",
+      "bytes": 71410,
+      "sha256": "7fb30360cb267ef380ec4ae57d1ce11a3411e4ae33f4083e701e9f9fc6b1e554"
+    },
+    {
+      "path": "assets/tour/moon-feelings-dufu-sentence-06.json",
+      "bytes": 97522,
+      "sha256": "1efc8b7db49bf786c310dd0954f463da915374814270249522b4a7d08cd1aca5"
+    },
+    {
+      "path": "assets/tour/moon-feelings-dufu.json",
+      "bytes": 600638,
+      "sha256": "afa7605794835d5164c50123107170385ee1bbf0a9b03abcba503d6b62721f79"
+    },
+    {
+      "path": "assets/tour/moon-feelings-dufu.mp3",
+      "bytes": 450477,
+      "sha256": "af4904ef98e2c3c10503c108b834d4bb64dff98b293ca2b29cf0ab5e0eb46c13"
+    },
+    {
+      "path": "assets/tour/moon-feelings-family-intro-sentence-01.json",
+      "bytes": 59122,
+      "sha256": "ce1e76d74da70e5a4b5dae732c01c09f5f7276e5d924dae13b995951cf5b374b"
+    },
+    {
+      "path": "assets/tour/moon-feelings-family-intro-sentence-02.json",
+      "bytes": 150514,
+      "sha256": "8e3fda4a352efd3753e5543297d3c2613d688e647fe32563692727c10f8b4d7a"
+    },
+    {
+      "path": "assets/tour/moon-feelings-family-intro-sentence-03.json",
+      "bytes": 137458,
+      "sha256": "88f5bd71d34dbfe2de702fbd9e2d8dfc4719f5ee2c3482c50407bbeafa4f0085"
+    },
+    {
+      "path": "assets/tour/moon-feelings-family-intro.json",
+      "bytes": 344126,
+      "sha256": "20e2944eb4e7dd345fa0523b1e6fa5d3e6100e31368d5cb44e41580afa2fcf58"
+    },
+    {
+      "path": "assets/tour/moon-feelings-family-intro.mp3",
+      "bytes": 258093,
+      "sha256": "df4830785d51a4302305b93a99fda7f7643452451ffec9268fc30121388b1350"
+    },
+    {
+      "path": "assets/tour/moon-feelings-family-outro-sentence-01.json",
+      "bytes": 92914,
+      "sha256": "fe3cec1b6ffa51ba6c348ef32e1d6ca2bb27f9639d3464954927fa97c5a6aa17"
+    },
+    {
+      "path": "assets/tour/moon-feelings-family-outro-sentence-02.json",
+      "bytes": 90610,
+      "sha256": "22c0c523a5372cd7d9a9c599741c166bfd8034fee098539c2340f8af3a2ac176"
+    },
+    {
+      "path": "assets/tour/moon-feelings-family-outro-sentence-03.json",
+      "bytes": 78322,
+      "sha256": "7a9d0719cbef796680ebb1b75c2fe95e0f3391cdcb9214ba82ad76d625b0317d"
+    },
+    {
+      "path": "assets/tour/moon-feelings-family-outro-sentence-04.json",
+      "bytes": 127474,
+      "sha256": "4fbceabe95f418fb52cf618bb61eca60b20a164e18e65ccd14460edfd90691a5"
+    },
+    {
+      "path": "assets/tour/moon-feelings-family-outro.json",
+      "bytes": 386366,
+      "sha256": "c526e844a62cddd461c89eda8196879a0c1aa42df7a15e72438becde7064f488"
+    },
+    {
+      "path": "assets/tour/moon-feelings-family-outro.mp3",
+      "bytes": 289773,
+      "sha256": "f928965065d1ef14eab602559c57cf2535bac9103b2187b76f2d1ebc4da6dd82"
+    },
+    {
+      "path": "assets/tour/moon-feelings-home-intro-sentence-01.json",
+      "bytes": 59122,
+      "sha256": "e6fd0bea4b884c3d1729e022f81345c020c3c7ea2e4b67bbb6a4e76b33dc1fad"
+    },
+    {
+      "path": "assets/tour/moon-feelings-home-intro-sentence-02.json",
+      "bytes": 195058,
+      "sha256": "48975cc4354ba0533de85269ddfb423734c9526ee1162257a12fe0d373f43bf1"
+    },
+    {
+      "path": "assets/tour/moon-feelings-home-intro-sentence-03.json",
+      "bytes": 125170,
+      "sha256": "d49d8d8c095327808f8a0f299dea64f09919b53baa957b4932c2fbdc7b5b4bd1"
+    },
+    {
+      "path": "assets/tour/moon-feelings-home-intro.json",
+      "bytes": 376382,
+      "sha256": "8197d9a83a38afd7953971ccc3b2fa8fd5ca37d4b865337794f0b786d0f6201d"
+    },
+    {
+      "path": "assets/tour/moon-feelings-home-intro.mp3",
+      "bytes": 282285,
+      "sha256": "be453ace3415c59eae61346ed777265d33b0030beb4251aba8619d265e00cc5e"
+    },
+    {
+      "path": "assets/tour/moon-feelings-home-outro-sentence-01.json",
+      "bytes": 90610,
+      "sha256": "e5e529d927de725d232333f18cebbe8defef8cedfe49613c7ddcab76577647a4"
+    },
+    {
+      "path": "assets/tour/moon-feelings-home-outro-sentence-02.json",
+      "bytes": 79858,
+      "sha256": "da75170c93aa022925058e7947e1a71a3b523c18f3f6594d7dc735f79975b65c"
+    },
+    {
+      "path": "assets/tour/moon-feelings-home-outro-sentence-03.json",
+      "bytes": 109810,
+      "sha256": "f9c78577009705ea3d66cfda87caf5c67b28174ecf69682344187c8562730847"
+    },
+    {
+      "path": "assets/tour/moon-feelings-home-outro-sentence-04.json",
+      "bytes": 133618,
+      "sha256": "7e996a93aa1acfa87addcb1de52e445586928610a76e51b8bd62897f0dd95942"
+    },
+    {
+      "path": "assets/tour/moon-feelings-home-outro.json",
+      "bytes": 410942,
+      "sha256": "85447369df818f5aaaa8e365ff28574244b486de05ea8b1acdbd8dae6d89f4f1"
+    },
+    {
+      "path": "assets/tour/moon-feelings-home-outro.mp3",
+      "bytes": 308205,
+      "sha256": "cccdc6d8e2c07a6bcad05022f5e77ef5666d418eb2d0ec0b72a4f734d4fd0767"
+    },
+    {
+      "path": "assets/tour/moon-feelings-kaguya-sentence-01.json",
+      "bytes": 174322,
+      "sha256": "f7a668cea591b5a2f8ac9531fed17bf488c4aed31bc1ef738612fd2f6ff01323"
+    },
+    {
+      "path": "assets/tour/moon-feelings-kaguya-sentence-02.json",
+      "bytes": 76786,
+      "sha256": "a50649d4a2a029e901a84d7661f3fa64a603ba15222b20d0cc038825cfa2d577"
+    },
+    {
+      "path": "assets/tour/moon-feelings-kaguya-sentence-03.json",
+      "bytes": 155122,
+      "sha256": "032f4ad6ae4e07dc90e65b647606410a0d8d2a2f0346e7bce2dd4c3a74111737"
+    },
+    {
+      "path": "assets/tour/moon-feelings-kaguya-sentence-04.json",
+      "bytes": 148210,
+      "sha256": "431ba79ff9de98cb7c59c192d0bae9c06b5eeb7095f7f8c2ce733564173e221e"
+    },
+    {
+      "path": "assets/tour/moon-feelings-kaguya-sentence-05.json",
+      "bytes": 101362,
+      "sha256": "64a3e05e3fcd55b29871ffa7e2850f13e290e552e228adf9ba6ec37c84bf7e33"
+    },
+    {
+      "path": "assets/tour/moon-feelings-kaguya.json",
+      "bytes": 652094,
+      "sha256": "0cffa16651ce00e4ade4fd83d111a6ebe470b5406e5a5947f781c585b2073e53"
+    },
+    {
+      "path": "assets/tour/moon-feelings-kaguya.mp3",
+      "bytes": 489069,
+      "sha256": "528cd085866d3a86b538253604bb922935f636ca694bed45fedd0cd5ccd43498"
+    },
+    {
+      "path": "assets/tour/moon-feelings-letter.json",
+      "bytes": 473842,
+      "sha256": "38d9b0ebc2068e59d54283329128dadd2ebd565fe3e40aca28b88726bac9fac9"
+    },
+    {
+      "path": "assets/tour/moon-feelings-libai-line-01.json",
+      "bytes": 112114,
+      "sha256": "a214713ba1b2ab1786b11b0d2570c9220004c5463cc7492208d09d791a9c218c"
+    },
+    {
+      "path": "assets/tour/moon-feelings-libai-line-02.json",
+      "bytes": 122866,
+      "sha256": "166c4103bfef44943467204a2f760519e130c27e87a41a6f23e0be6b1549001a"
+    },
+    {
+      "path": "assets/tour/moon-feelings-libai-line-03.json",
+      "bytes": 101362,
+      "sha256": "9db7270882816b8e00eef97564343e703c150945a93b25e663941d2517f0e521"
+    },
+    {
+      "path": "assets/tour/moon-feelings-libai-line-04.json",
+      "bytes": 101362,
+      "sha256": "4480d6d8edda564eaa33d75a219f877f819c9db71aa1bb166209e92d88922cc9"
+    },
+    {
+      "path": "assets/tour/moon-feelings-libai-line-05.json",
+      "bytes": 69874,
+      "sha256": "4d8fd8a1a549a1d67010b50f3ae3820f2cd6d68165d661dbb03bc4f46923f8d9"
+    },
+    {
+      "path": "assets/tour/moon-feelings-libai-line-06.json",
+      "bytes": 135922,
+      "sha256": "6a01f01a4908b87997db8a1088f0d39fc5747d5bf2e7dbe40ecfe1f27421c94c"
+    },
+    {
+      "path": "assets/tour/moon-feelings-libai-line-07.json",
+      "bytes": 120562,
+      "sha256": "9b1a15fe4702bc8166108fb3c60772452afada06b826ad57a63af963c98eac90"
+    },
+    {
+      "path": "assets/tour/moon-feelings-libai-line-08.json",
+      "bytes": 122866,
+      "sha256": "b005418adbae749adf66e5dbe4eeff52d8fccf048d35bcd6bfd07a59e1d62787"
+    },
+    {
+      "path": "assets/tour/moon-feelings-libai.json",
+      "bytes": 881726,
+      "sha256": "94ebd1d58186d72398782744ab3a1764a4e2ec7d4bb170207bce430ec52dd174"
+    },
+    {
+      "path": "assets/tour/moon-feelings-libai.mp3",
+      "bytes": 661293,
+      "sha256": "35fb7f0fd174f91182872312b117d798f432f7db0c01e6ecf3206da6534b5db3"
+    },
+    {
+      "path": "assets/tour/moon-feelings-nakamaro-sentence-01.json",
+      "bytes": 79858,
+      "sha256": "9647427da64b0896ec6b020bf9d3885e9994b468e6e91a540b1e361673577e34"
+    },
+    {
+      "path": "assets/tour/moon-feelings-nakamaro-sentence-02.json",
+      "bytes": 131314,
+      "sha256": "17f089f4d5a26fd08bb721fbed52bcebab58c90b97a3afd07e432910ddd1a759"
+    },
+    {
+      "path": "assets/tour/moon-feelings-nakamaro-sentence-03.json",
+      "bytes": 109810,
+      "sha256": "4d9acd754993bf3f113e8edd034b7dda6cfd256cc5bb7cc005372dc09eaf68b6"
+    },
+    {
+      "path": "assets/tour/moon-feelings-nakamaro-sentence-04.json",
+      "bytes": 109810,
+      "sha256": "db3991441b684823e2cba37bbb25168e6ec29653e1feb6d0b3674fe073e04f25"
+    },
+    {
+      "path": "assets/tour/moon-feelings-nakamaro-sentence-05.json",
+      "bytes": 118258,
+      "sha256": "49b034e20a37864edbd4a8da3b5c3721afbf3daeca8ddd4ebb58bac92c8db935"
+    },
+    {
+      "path": "assets/tour/moon-feelings-nakamaro-sentence-06.json",
+      "bytes": 125170,
+      "sha256": "35556617ce5b4ba54bfc131f1d095178dfa6602880ae3f45f5f8988906f29db3"
+    },
+    {
+      "path": "assets/tour/moon-feelings-nakamaro.json",
+      "bytes": 669758,
+      "sha256": "19413df67ab98ca49ef6dd0f1e3db3727e1d2d8d0222e493020bbf30d092068b"
+    },
+    {
+      "path": "assets/tour/moon-feelings-nakamaro.mp3",
+      "bytes": 502317,
+      "sha256": "e3dc1ec265fc128da5cd93310d1dd022ada4dea323c87aa24b3c37ea876df746"
+    },
+    {
+      "path": "assets/tour/moon-feelings-parting-intro-sentence-01.json",
+      "bytes": 67570,
+      "sha256": "5356d67a8018173c5e7c1e822ca6260e1058a0eb7bc9820ae41d59ff47616f26"
+    },
+    {
+      "path": "assets/tour/moon-feelings-parting-intro-sentence-02.json",
+      "bytes": 148210,
+      "sha256": "1534ee5ca98a6539cc86cd1ef2ad70d21b47ce346d05e1661ff790a2c830baea"
+    },
+    {
+      "path": "assets/tour/moon-feelings-parting-intro-sentence-03.json",
+      "bytes": 54514,
+      "sha256": "77accadf7c12814071c065350523004d3779cc0f0d0aa809daf21667900a7c57"
+    },
+    {
+      "path": "assets/tour/moon-feelings-parting-intro-sentence-04.json",
+      "bytes": 109810,
+      "sha256": "3f4e88d52d17b241a1289e9083c593e1a363f4049e5e24a2cd7128bf6f4b7cd8"
+    },
+    {
+      "path": "assets/tour/moon-feelings-parting-intro.json",
+      "bytes": 377150,
+      "sha256": "e26314fb09a08ca98da372933a31f23628ca2778f30a9c429c5eecadb522c0fb"
+    },
+    {
+      "path": "assets/tour/moon-feelings-parting-intro.mp3",
+      "bytes": 282861,
+      "sha256": "7870ef16ca4f77a9e008fe0685bd4311e48484f165c6adf5fb65a4b3ab9a6817"
+    },
+    {
+      "path": "assets/tour/moon-feelings-parting-outro-sentence-01.json",
+      "bytes": 78322,
+      "sha256": "cd32d09f49582a65ba94e20200588552401eacf51aa652c95b70452adce5c18d"
+    },
+    {
+      "path": "assets/tour/moon-feelings-parting-outro-sentence-02.json",
+      "bytes": 82162,
+      "sha256": "62d070f059a902725ad677d717ae00946d6d3a8f13ac26233b17e22e54aaab03"
+    },
+    {
+      "path": "assets/tour/moon-feelings-parting-outro-sentence-03.json",
+      "bytes": 122866,
+      "sha256": "18f0f51a6a754a083c42fffe883caa0e0738d5b0321dec452c1f8b8ff1b11a4e"
+    },
+    {
+      "path": "assets/tour/moon-feelings-parting-outro-sentence-04.json",
+      "bytes": 109810,
+      "sha256": "385f73e6d7975771747e5f15729dac860639d289a63fbecb9b6398bc241fe5df"
+    },
+    {
+      "path": "assets/tour/moon-feelings-parting-outro.json",
+      "bytes": 390206,
+      "sha256": "ec2c4c7e4b24bb5056ee5182a54f6e861d7f96c7f6689b031a00e29667bdded6"
+    },
+    {
+      "path": "assets/tour/moon-feelings-parting-outro.mp3",
+      "bytes": 292653,
+      "sha256": "878d066b7e1ba3bb21593607b4ef12e785bbd68b3c9b9407c186b964d79cca75"
+    },
+    {
+      "path": "assets/tour/moon-feelings-phase.json",
+      "bytes": 506098,
+      "sha256": "d0da73ab2838137eed696cd726708e5740133e91cc1b1c291e6ece17a3af2d87"
+    },
+    {
+      "path": "assets/tour/moon-feelings-position.json",
+      "bytes": 516850,
+      "sha256": "ab8d8019c7d3041dc1ac447f950d2fe38301f7d16914c8054110d02361471c4f"
+    },
+    {
+      "path": "assets/tour/moon-feelings-selene-sentence-01.json",
+      "bytes": 95218,
+      "sha256": "83773fde2f390330f33bfa29406c9e47f8220a05ade2d38b0c0220b64dd22f76"
+    },
+    {
+      "path": "assets/tour/moon-feelings-selene-sentence-02.json",
+      "bytes": 188914,
+      "sha256": "d6759cf257dc0807569305f87645cdefa8b3bfea39274327a37eea3a6ed09ef5"
+    },
+    {
+      "path": "assets/tour/moon-feelings-selene-sentence-03.json",
+      "bytes": 69874,
+      "sha256": "a12d3a4e12a84799efb5361a086efeae7bc3cebe2ff1b82c3c53632789141980"
+    },
+    {
+      "path": "assets/tour/moon-feelings-selene-sentence-04.json",
+      "bytes": 293362,
+      "sha256": "589bc8ba0dbb134acd89e6b48470e475dbfa0cd29ef203506fbf10b723931d98"
+    },
+    {
+      "path": "assets/tour/moon-feelings-selene.json",
+      "bytes": 644414,
+      "sha256": "193b44b06c5f1ad849583319acd33e236187f4d5146127ea4e5203eddc7008cc"
+    },
+    {
+      "path": "assets/tour/moon-feelings-selene.mp3",
+      "bytes": 483309,
+      "sha256": "990a54405311a1fd62129e6d349c69c842da9a7e74e3711f537c12b34e30c2e4"
+    },
+    {
+      "path": "assets/tour/moon-feelings-shelley-sentence-01.json",
+      "bytes": 108274,
+      "sha256": "3df8330feea51c7a34bab99227883d2b1e6dc911b5e79feb781cbd00f58617ba"
+    },
+    {
+      "path": "assets/tour/moon-feelings-shelley-sentence-02.json",
+      "bytes": 84466,
+      "sha256": "4f2b0f5942a9a5661b55262c9282d2bcceeedb70718720be210014ea4069454d"
+    },
+    {
+      "path": "assets/tour/moon-feelings-shelley-sentence-03.json",
+      "bytes": 109810,
+      "sha256": "af9abc55256bca4bbfe236c18a5a9ccb549dae50e382b9d2bad2b587f459d7d7"
+    },
+    {
+      "path": "assets/tour/moon-feelings-shelley-sentence-04.json",
+      "bytes": 82162,
+      "sha256": "75cda06e271b476ee3a7a375225a874065aa3d9f8f5d063580fefd445a586366"
+    },
+    {
+      "path": "assets/tour/moon-feelings-shelley-sentence-05.json",
+      "bytes": 180466,
+      "sha256": "8bd8778deb31bc4c697e69ed93b027a8b057b51d5bb08ed67c600ef9d8e64536"
+    },
+    {
+      "path": "assets/tour/moon-feelings-shelley.json",
+      "bytes": 561470,
+      "sha256": "9bbd4bc6860909b0a994141b17abbf529be75bc35ff67c6aef33cadaeeecef87"
+    },
+    {
+      "path": "assets/tour/moon-feelings-shelley.mp3",
+      "bytes": 421101,
+      "sha256": "fa823a6550be8d9bc70e90eec8327add8ac9737b7cc61c1bba8f25f5952fc450"
+    },
+    {
+      "path": "assets/tour/moon-feelings-stevenson-sentence-01.json",
+      "bytes": 116722,
+      "sha256": "7ac1cd69293a1f5b8dfedd326a7272dc55238072bf2463377acfd2d06a42b7a9"
+    },
+    {
+      "path": "assets/tour/moon-feelings-stevenson-sentence-02.json",
+      "bytes": 188914,
+      "sha256": "45a2c395d7722103db6c59fafd76fb967955e2381ac95b68c36611f4b4ede716"
+    },
+    {
+      "path": "assets/tour/moon-feelings-stevenson-sentence-03.json",
+      "bytes": 86770,
+      "sha256": "430a258929944a5943e459e04df84b4a1b81bf08446cbc88ab6990ddb98b388c"
+    },
+    {
+      "path": "assets/tour/moon-feelings-stevenson-sentence-04.json",
+      "bytes": 163570,
+      "sha256": "5ae903f74a956e1bdd209ebc1fce25a32e5363f2be1227a51891285ec8e7204c"
+    },
+    {
+      "path": "assets/tour/moon-feelings-stevenson.json",
+      "bytes": 553022,
+      "sha256": "c4f8172b2efeae27d3d21f5f7c98582ffa5448437901d4de15eebaf924f97749"
+    },
+    {
+      "path": "assets/tour/moon-feelings-stevenson.mp3",
+      "bytes": 414765,
+      "sha256": "e07f9dd2ea91e82bb9d3902e2b06346185a6146f7fc21442f0f48f45d8cfc9de"
+    },
+    {
+      "path": "assets/tour/moon-feelings-sushi-complete.generation.json",
+      "bytes": 2391,
+      "sha256": "0dcccdae02cec75d9c49311bc5dd3e1efc81435b04f6b2b8caa13fd7d8c3bd84"
+    },
+    {
+      "path": "assets/tour/moon-feelings-sushi-complete.json",
+      "bytes": 1726450,
+      "sha256": "63516d3c846636d661b3869c216cc1324c5921b7ff14d3d50933e044046b6121"
+    },
+    {
+      "path": "assets/tour/moon-feelings-sushi-complete.mp3",
+      "bytes": 1294836,
+      "sha256": "10c4d99308d79aff1ed2bf19f1b94083186a79c5fb81b499f7fcb905e4fbaf5b"
+    },
+    {
+      "path": "assets/tour/moon-feelings-sushi-complete.subtitles.json",
+      "bytes": 105339,
+      "sha256": "38c848c59abe78c991305b0216e7883dd4ed96386f8a85775102fb6de70ae143"
+    },
+    {
+      "path": "assets/tour/moon-feelings-sushi-sentence-01.json",
+      "bytes": 71410,
+      "sha256": "079fb96dde66ebccfefb8d7b7ac77c6ce8862e8627108ff8eac60b00535c6751"
+    },
+    {
+      "path": "assets/tour/moon-feelings-sushi-sentence-02.json",
+      "bytes": 165874,
+      "sha256": "620fdb886dda942a7fe6bbbcd6d3b10bf5c00eecd8fd95e31db076911ca951d2"
+    },
+    {
+      "path": "assets/tour/moon-feelings-sushi-sentence-03.json",
+      "bytes": 71410,
+      "sha256": "f5506c53049943f18ac102bc2d1386fee5454981ceda41308b6e4ef6b1bf71a1"
+    },
+    {
+      "path": "assets/tour/moon-feelings-sushi-sentence-04.json",
+      "bytes": 225010,
+      "sha256": "65a7fc8b8a40b2ed94af512eac65290932e110b729695cbac25651d0b0ed3e17"
+    },
+    {
+      "path": "assets/tour/moon-feelings-sushi.json",
+      "bytes": 530750,
+      "sha256": "4d228db1e775b8d4f65430edb99358a5f93da69443880a31c9036f8230335f3f"
+    },
+    {
+      "path": "assets/tour/moon-feelings-sushi.mp3",
+      "bytes": 398061,
+      "sha256": "6094d0b47f97a13486fa8faeeeb05c023ea04da7a177e23f89a0666a2089bbe5"
+    },
+    {
+      "path": "assets/tour/moon-feelings-tonight.json",
+      "bytes": 486898,
+      "sha256": "0cd5ce25ce723d68393f4720ff339ea20934926aea1da60e20b871084a73ec62"
+    },
+    {
+      "path": "assets/tour/moon-feelings-voice-manifest.json",
+      "bytes": 32398,
+      "sha256": "8d3a6ebda93ddac51333bfd5862c1cd9445e0aba49664e2e438ff14a8dbfcc34"
+    },
+    {
+      "path": "assets/tour/moon-feelings-wish-intro-sentence-01.json",
+      "bytes": 73714,
+      "sha256": "8ddebe64ef738e6f45f301cbb4f7c79c6c5f3cee285920d0d00f8de8606de832"
+    },
+    {
+      "path": "assets/tour/moon-feelings-wish-intro-sentence-02.json",
+      "bytes": 172018,
+      "sha256": "013c49b91f843287123579131a0a80ec331a33b510a880e0a5d3f935707d34d9"
+    },
+    {
+      "path": "assets/tour/moon-feelings-wish-intro-sentence-03.json",
+      "bytes": 156658,
+      "sha256": "254123a803c88dfc29c8a5f7b03767cd2974feed6eebc75028516eb924192c71"
+    },
+    {
+      "path": "assets/tour/moon-feelings-wish-intro.json",
+      "bytes": 399422,
+      "sha256": "4bdf770a67eee863ae231e9efd9979babe58f45f572149eb7b188bc12fbd01d1"
+    },
+    {
+      "path": "assets/tour/moon-feelings-wish-intro.mp3",
+      "bytes": 299565,
+      "sha256": "5f74c2610ca8b4f2cf4dc3517e330a5266d80f4c74c25a506a5e5b7576a4e597"
+    },
+    {
+      "path": "assets/tour/moon-feelings-wish-outro-sentence-01.json",
+      "bytes": 79858,
+      "sha256": "ae3f2864da6793c004676e36863bb99d51f6fda081a226e7b9f46ec63d2d1a69"
+    },
+    {
+      "path": "assets/tour/moon-feelings-wish-outro-sentence-02.json",
+      "bytes": 89074,
+      "sha256": "747987bc67799e966d4709329507bcfe41bbe246e00c708630b4b8ee298d5688"
+    },
+    {
+      "path": "assets/tour/moon-feelings-wish-outro-sentence-03.json",
+      "bytes": 175858,
+      "sha256": "e249753f76e67cb151640335ccd3ed7817a209b279f36d1f9b0012175a0524b9"
+    },
+    {
+      "path": "assets/tour/moon-feelings-wish-outro-sentence-04.json",
+      "bytes": 67570,
+      "sha256": "b4360e774abb2a21ba3ed38d78eccbb1dec11dcb98295afb9ba5e19a893670c2"
+    },
+    {
+      "path": "assets/tour/moon-feelings-wish-outro.json",
+      "bytes": 409406,
+      "sha256": "a737d97f2c87ad8a6dc19f011b65ee30f0b52788144f80582f56d6d7ab68b26d"
+    },
+    {
+      "path": "assets/tour/moon-feelings-wish-outro.mp3",
+      "bytes": 307053,
+      "sha256": "6c210d51ea03f6471d6de350840c15af8760a476194d182c702af22d50d60776"
+    },
+    {
+      "path": "assets/tour/moon-feelings-wish-sentence-01.json",
+      "bytes": 67570,
+      "sha256": "7f26ebd25dadfc6d502218bc2471c0cb0bf9ad19a8e3d4c28359dbed6e3c143f"
+    },
+    {
+      "path": "assets/tour/moon-feelings-wish-sentence-02.json",
+      "bytes": 101362,
+      "sha256": "f50f6fed0bfca26cf96e838f5516a423e969db4f041f437748c0f9f2ee4efb13"
+    },
+    {
+      "path": "assets/tour/moon-feelings-wish-sentence-03.json",
+      "bytes": 205810,
+      "sha256": "c082a4ecdad659d465e2caa87327ee6b4ecf90ef80564ef17d0ccbbe66d1d01e"
+    },
+    {
+      "path": "assets/tour/moon-feelings-wish-sentence-04.json",
+      "bytes": 165874,
+      "sha256": "65869d77d5e2f89b0b9ed965c9100b8936ac03da6c2f2e34473b148bc597704d"
+    },
+    {
+      "path": "assets/tour/moon-feelings-wish.json",
+      "bytes": 537662,
+      "sha256": "3e03d3403f6ae5d83005d88d777d91e766a8130cbbe6c5c51aaf88971230150f"
+    },
+    {
+      "path": "assets/tour/moon-feelings-wish.mp3",
+      "bytes": 403245,
+      "sha256": "e911c035979fdef8d31b2bea51ba185c76955b0f1cb54c3fa1d167e6eb8b4549"
+    },
+    {
+      "path": "assets/tour/moon-feelings-your-words.json",
+      "bytes": 520690,
+      "sha256": "cfef3374e313b289d85987da8c2074c504a12506ee659fae532d4ebcf190feec"
+    },
+    {
+      "path": "assets/tour/moon-phases.json",
+      "bytes": 444658,
+      "sha256": "996a5d583a8069cf853ad924490147563a5329b9f8c5285dfa4519d12786633e"
+    },
+    {
+      "path": "assets/tour/night-shift.json",
+      "bytes": 635890,
+      "sha256": "4c6f781e4639de18776b4eaf863ec3e40572c8d66a117181a96e8cd9e685a1e8"
+    },
+    {
+      "path": "assets/tour/planet-discovery.json",
+      "bytes": 1465983,
+      "sha256": "95eafeac092cfbb5812fbfdf0eed1534358736dfdf3e91a4bac9fb471e78ea19"
+    },
+    {
+      "path": "assets/tour/polaris.json",
+      "bytes": 304114,
+      "sha256": "944b747e73e380565c0141d51277510492bdc5cc03943a7ebf306012ae98440a"
+    },
+    {
+      "path": "assets/tour/polaris.mp3",
+      "bytes": 228084,
+      "sha256": "d9f2a62617e817dfc245719605e1b2f399632477081ecffba3cd85893c3ff8b6"
+    },
+    {
+      "path": "assets/tour/qixi.json",
+      "bytes": 357874,
+      "sha256": "7a17bde7611b252acc3e5ebf50899f0bb31e4dd155f5e0ae93fffecb6b68afef"
+    },
+    {
+      "path": "assets/tour/qixi.mp3",
+      "bytes": 268404,
+      "sha256": "c4552906a31217e202bfa70e5b6d0e34fd131d6d185009e168b57caad83ac527"
+    },
+    {
+      "path": "assets/tour/room-betelgeuse.json",
+      "bytes": 385522,
+      "sha256": "ac2242b5628d84b2f2b43e988ac84e980318e3d646775e926204671964fde08c"
+    },
+    {
+      "path": "assets/tour/site-learning.json",
+      "bytes": 228850,
+      "sha256": "fb13deddfb73e2436e6828421c2d207449606fdf93e0b1cc7d89a154ab28b5aa"
+    },
+    {
+      "path": "assets/tour/site-observation.json",
+      "bytes": 254194,
+      "sha256": "6e7fe763f4c7f7c31f32d7b7efef4c614240ac4acafc54ad3ed153aa9ba0e561"
+    },
+    {
+      "path": "assets/tour/site-overview.json",
+      "bytes": 196594,
+      "sha256": "769d2d4aba889a651323a66ec8ae90644301b34468df63ccd300b93ff5e2e831"
+    },
+    {
+      "path": "assets/tour/sky-motion-compare-jupiter.json",
+      "bytes": 2708722,
+      "sha256": "bd0ad81233040235648c0cda5e3b9f3505071c10867c9f121f288ac9d3e3484e"
+    },
+    {
+      "path": "assets/tour/sky-motion-compare-night.json",
+      "bytes": 656626,
+      "sha256": "caa141638bac6860b260724e5059ddf670c1571acf2d50da326af05a2217f778"
+    },
+    {
+      "path": "assets/tour/sky-motion-compare-orbit.json",
+      "bytes": 1333234,
+      "sha256": "4ad79c71f8bb24e9e78ea1ae98721926be63997510d0abb105b560ec196ab50b"
+    },
+    {
+      "path": "assets/tour/sky-motion-compare-quiz.json",
+      "bytes": 480754,
+      "sha256": "da2f7ac72d167159aeef57c6ebc03fd3ab46cb7f914fb376596ddf91ca8236cd"
+    },
+    {
+      "path": "assets/tour/sky-motion-compare-relative.json",
+      "bytes": 605938,
+      "sha256": "be297ec71a5a4fed33a98f65fe93531b25bd228218a7243c11bbcb7f95ebedee"
+    },
+    {
+      "path": "assets/tour/sky-overview.json",
+      "bytes": 6521150,
+      "sha256": "73c1f8fdac222613eaf5a6c847edee44ea04f46a6507ad3017657d88de27932e"
+    },
+    {
+      "path": "assets/tour/sky-values-voice-manifest.json",
+      "bytes": 5276,
+      "sha256": "7ff94c9b8081ca6133d44e8caa5b6935efe2a8f2851049c19918c0c3bbf56315"
+    },
+    {
+      "path": "assets/tour/story-crab-nebula.json",
+      "bytes": 1388606,
+      "sha256": "4cbbb8f1cb0453acbeec4c599bc242cde186eef5841140886b93136dea3200b9"
+    },
+    {
+      "path": "assets/tour/story-dunhuang.json",
+      "bytes": 990014,
+      "sha256": "86850c592f7b67641abb302410b3dac1ef3547e8b9fc04c96bbf7ee770c1c3bc"
+    },
+    {
+      "path": "assets/tour/story-emu.json",
+      "bytes": 1432382,
+      "sha256": "fd2b97c2ca0b79ee6ba003268a4f84810a5a16ec90babeebbff277d0c04ed9c7"
+    },
+    {
+      "path": "assets/tour/story-matariki.json",
+      "bytes": 1344062,
+      "sha256": "12133f221396f35fb0629391806638ef0f4e0962d8737916e1113ceb2cf594a8"
+    },
+    {
+      "path": "assets/tour/story-orion-scorpius.json",
+      "bytes": 1477694,
+      "sha256": "afbf4808f3ede8e9ef5314c0d5c425b44bfd7162100f311e99db41ce6b6bdb82"
+    },
+    {
+      "path": "assets/tour/story-qixi.json",
+      "bytes": 1633598,
+      "sha256": "0a276fe5f6355aed6fe7d9ef32a2b7beb55562e4ed31cdc6a405afd14d1e9116"
+    },
+    {
+      "path": "assets/tour/value-culture-chart.json",
+      "bytes": 439282,
+      "sha256": "b8ea2438fbf50dbbc7298365c0a1efe3dfee4aa1851dd1f43fbe3725f0e30e5e"
+    },
+    {
+      "path": "assets/tour/value-culture-emu.json",
+      "bytes": 463090,
+      "sha256": "fcec299700231a5ad11d3e38aee5741b1d190e537964b45e027456ac08f39275"
+    },
+    {
+      "path": "assets/tour/value-culture-wayfinding.json",
+      "bytes": 471538,
+      "sha256": "04f4c1295ab1ebd2b6c3f2a83f9a7a748a11a4438b9cd16c110fde447eafe9a9"
+    },
+    {
+      "path": "assets/tour/value-exploration-distance.json",
+      "bytes": 427762,
+      "sha256": "c0d7e90825f81f041d9343c643f0b53bee52c26c685b6243d5ea1a95a7ca0785"
+    },
+    {
+      "path": "assets/tour/value-exploration-galileo.json",
+      "bytes": 440050,
+      "sha256": "3dd914eabc6de3308d056b942aa0a57c043a1fde3304465613e10d622bd2717c"
+    },
+    {
+      "path": "assets/tour/value-exploration-origin.json",
+      "bytes": 435442,
+      "sha256": "37232247a397aeb2c0352b555f6f1a4a40bc89b2cb4f2894ebc8302eb821c3ee"
+    },
+    {
+      "path": "assets/tour/value-feelings-matariki.json",
+      "bytes": 456946,
+      "sha256": "5d0a3dc11a0dbac55bd50388f16358ca2ac813b8d013b70991adab5b9b2eabdb"
+    },
+    {
+      "path": "assets/tour/value-feelings-moon.json",
+      "bytes": 478450,
+      "sha256": "c1709d57592cc46b2d8dc884248acc0662e02ee2b253845dcb373cc884a58337"
+    },
+    {
+      "path": "assets/tour/value-feelings-qixi.json",
+      "bytes": 443122,
+      "sha256": "cb89ab23aa3758fa0abcbd3879a312f4dbe8e056c2a5198b4bdabe17244f349f"
+    },
+    {
+      "path": "assets/tour/value-life-calendar.json",
+      "bytes": 436210,
+      "sha256": "05a79a0a43e79be5f20acfb16b1979d1250c69e7a62f5c8d4efa2cbb9ce76014"
+    },
+    {
+      "path": "assets/tour/value-life-moon.json",
+      "bytes": 437746,
+      "sha256": "ba37971ce4c29d37dabe4fdda7ce9bfe098cdca0e711ed33ded20a943126044f"
+    },
+    {
+      "path": "assets/tour/value-life-seasons.json",
+      "bytes": 408562,
+      "sha256": "a2667a7831f9e44a5fe82319414f0adb2667faf5b2d19cc124fbb2d66b30c1d4"
+    },
+    {
+      "path": "assets/tour/value-participation-clouds.json",
+      "bytes": 443890,
+      "sha256": "8f1b527a31dd0d4b45481afd116486c12252fe1036735d64b26052722d52f4fe"
+    },
+    {
+      "path": "assets/tour/value-participation-record.json",
+      "bytes": 415474,
+      "sha256": "cbed7a6ff304bae80407fd45d892628a5cd199c259379004ddb86490dd143d45"
+    },
+    {
+      "path": "assets/tour/value-participation-variable.json",
+      "bytes": 488434,
+      "sha256": "d8d4c61b34961dcfd5a40a624f64f89984f025971561ceda071786e1e077f347"
+    },
+    {
+      "path": "assets/tour/value-stewardship-action.json",
+      "bytes": 458482,
+      "sha256": "0122ec1b8c5e74d2fdbd1c0963c88a7830e9fb6bffc582b45d0398509d89b075"
+    },
+    {
+      "path": "assets/tour/value-stewardship-ecology.json",
+      "bytes": 404722,
+      "sha256": "adcde7a74faa85dc485f5cefc3fe6c11425193493582306cd0dd35f696888b8e"
+    },
+    {
+      "path": "assets/tour/value-stewardship-visibility.json",
+      "bytes": 455410,
+      "sha256": "fbe4c4cc0c89669c1b30bf0689d65a172f0cacfdeef4b51e33325adb41d9eb50"
+    },
+    {
+      "path": "assets/uranus-herschel-1781.webp",
+      "bytes": 23434,
+      "sha256": "8dab052bd0b3abed9a838c8f331f4c7387f8437b1bffeab253e2e45189eadca2"
+    },
+    {
+      "path": "assets/xingye-icon-192.png",
+      "bytes": 15024,
+      "sha256": "549df1a0829c691e5387cd25a20539d72fb963169622ef876954b20e22fadd18"
+    },
+    {
+      "path": "assets/xingye-icon-512.png",
+      "bytes": 37121,
+      "sha256": "ee331a428a443e3dd93cd9d53cab8b101b031b0873261781958654d76d27de7d"
+    },
+    {
+      "path": "vendor/astronomy.browser.min.js",
+      "bytes": 116424,
+      "sha256": "f41139a87941ea017ab902b954c9389fa27ea72083d7fab4971756d7769d14e6"
+    },
+    {
+      "path": "vendor/lucide-LICENSE",
+      "bytes": 880,
+      "sha256": "1e7290b35280a048667bbf0ebabac1c7fd52a75300e8b2946ac165715997f2bc"
+    },
+    {
+      "path": "vendor/lucide.min.js",
+      "bytes": 357796,
+      "sha256": "3411692820cb8d47543f69496aa25fd603a358f4498046f41c508a5a3342210e"
+    },
+    {
+      "path": "vendor/three/BufferGeometryUtils.js",
+      "bytes": 35551,
+      "sha256": "248b3e8420bd3de805ca01845c1b0cc62aa2766f3c56bdcead265e306f8e715c"
+    },
+    {
+      "path": "vendor/three/GLTFLoader.js",
+      "bytes": 114744,
+      "sha256": "2904f2823e23d5bc1d64512bf4c0d777ac44d728d47c34a9e3d48ce8ef6b761d"
+    },
+    {
+      "path": "vendor/three/LICENSE",
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    {
+      "path": "vendor/three/RoundedBoxGeometry.js",
+      "bytes": 6488,
+      "sha256": "c13ec51ca1dfa2a584e6e6898e5f45e754d7b8093314b3db89b726c044259531"
+    },
+    {
+      "path": "vendor/three/three.core.js",
+      "bytes": 1403455,
+      "sha256": "eb077d2417f61d3e6d9264c317cabc4ea35769ed6b0ab533067292a550784c20"
+    },
+    {
+      "path": "vendor/three/three.module.js",
+      "bytes": 603113,
+      "sha256": "c8211c69345d2e9949dc7a8ac969380497aa0600a5a8ac6a459c8cd02dd9cb8a"
+    },
+    {
+      "path": "data/betelgeuse-motion-voice.js",
+      "bytes": 4709,
+      "sha256": "efa2aaf7861d1bb2d0734c219eeb36a8ac83b551f76978638bcb7f9fbe4cb93f"
+    },
+    {
+      "path": "data/cities.js",
+      "bytes": 2088,
+      "sha256": "ca466768fc4bceb9dba8f4e415c16b6b80a368e5eaf0647d74e4e319ba845806"
+    },
+    {
+      "path": "data/constellation-boundaries.js",
+      "bytes": 314842,
+      "sha256": "7589a3b40b58d8fab1adedf8396a053fc9286f8bbf792515a59e106609c0ebef"
+    },
+    {
+      "path": "data/constellation-guide.js",
+      "bytes": 30437,
+      "sha256": "edfb0cadbb97867a7b37d32ad46992b40476f56043e19cc3b967a0c58af2c753"
+    },
+    {
+      "path": "data/constellations.js",
+      "bytes": 4877,
+      "sha256": "5341ec2b684ef5b14df590b8b83351812145d3345611d30d27b916d83c59d278"
+    },
+    {
+      "path": "data/cosmic-lesson.js",
+      "bytes": 7413,
+      "sha256": "549f62389a52ddd5bf33363269f8a6babd261b5c2bee07f434fe2a99d7161646"
+    },
+    {
+      "path": "data/cosmic-objects.js",
+      "bytes": 13475,
+      "sha256": "33337aac1ba33c2f066141c5ad71f2eda235eedcc9210d6fe63d962639fdd6a0"
+    },
+    {
+      "path": "data/cosmic-overview.js",
+      "bytes": 6092,
+      "sha256": "d64585e12c0277abae8ff34960d7e695ca0ec776e92616ca8c023d02af46762d"
+    },
+    {
+      "path": "data/cosmic-scale.js",
+      "bytes": 3832,
+      "sha256": "f3d55974905a499074abbeba103e2e0c9f509aa4dcea21dea231def2658b0a01"
+    },
+    {
+      "path": "data/crab-nebula-archive.js",
+      "bytes": 2614,
+      "sha256": "ae093c6331ff81c735c2e7dc15671447657db4e957db482458ab0620e6776880"
+    },
+    {
+      "path": "data/crab-nebula-tale.js",
+      "bytes": 1464,
+      "sha256": "a7a4f1fa4079de4cb42b7da2d1d63d6cc79b6cbe7eab68d266b645f807b4365b"
+    },
+    {
+      "path": "data/d3-celestial-LICENSE",
+      "bytes": 1480,
+      "sha256": "a8c79239001ad4bea243d1796b85084e1fc39309c5c5a663930a1b46320254c6"
+    },
+    {
+      "path": "data/dunhuang-archive.js",
+      "bytes": 788,
+      "sha256": "289ed945f6f0efc9937389ef21c640ae140bcd65d6e0d017043ccf004ceaa216"
+    },
+    {
+      "path": "data/dunhuang-tale.js",
+      "bytes": 1276,
+      "sha256": "5ac6191f9e06ebd9b1c56583c2eb3101b5356424999838f876b81e186dcac1b3"
+    },
+    {
+      "path": "data/earth-land.js",
+      "bytes": 77099,
+      "sha256": "daaa6fc391aa81ce1effe646211f532531c40aecfa491da5e5372d005b0d1da0"
+    },
+    {
+      "path": "data/emu-story-archive.js",
+      "bytes": 2166,
+      "sha256": "9b2dc208b7550a78d1361b7624b114b2e9daee0fc3d8bdf8c87eb2818d48d5a3"
+    },
+    {
+      "path": "data/emu-story-tale.js",
+      "bytes": 1546,
+      "sha256": "17ee96f5ddc0953643e4fa78db9e9555a2c4d3a3f1f7c94a1d75cfe6d26ef5e0"
+    },
+    {
+      "path": "data/galaxy-cases.js",
+      "bytes": 3166,
+      "sha256": "3db40edbdf8f64595c75a7f711ccbe45a06606c711b1b9a87b5249cf48621c81"
+    },
+    {
+      "path": "data/galaxy-history.js",
+      "bytes": 9248,
+      "sha256": "e39555982a9070af64d843b5639c4c0b48f0d35e8fe2c34c1e3f1124df5e3d94"
+    },
+    {
+      "path": "data/galaxy-milky-way.js",
+      "bytes": 5780,
+      "sha256": "e974c7c0cf5a905a2c7c58b90daf82807a1f634b7de07be99111e3caa2007f48"
+    },
+    {
+      "path": "data/galaxy-representatives.js",
+      "bytes": 9685,
+      "sha256": "f63fa0203d6b09e007cb27667110b07091ee66555e67e0bd32a254f1a300ab93"
+    },
+    {
+      "path": "data/galaxy-tour.js",
+      "bytes": 6870,
+      "sha256": "cc00ebcee2b448bb8cb2e61dd45b149ad56b0acfd48efd413be82f05c7d726c2"
+    },
+    {
+      "path": "data/geminids-guide.js",
+      "bytes": 1652,
+      "sha256": "5fe3816fb336cc055dd2e1b4cac0537ad32791c9a5fbf8c7b5a077f240db08bb"
+    },
+    {
+      "path": "data/libai-lines.js",
+      "bytes": 1344,
+      "sha256": "f6a17b8802da9c4a4dd09118d5fc242cf54641c2770baf60f0ae825aff1698ce"
+    },
+    {
+      "path": "data/libai-timing.generated.js",
+      "bytes": 2681,
+      "sha256": "5a984c59c8a641e2ab5ce2f26f318e70dbef3934f0f245657e25fb5bc0d028b3"
+    },
+    {
+      "path": "data/matariki-story-archive.js",
+      "bytes": 1543,
+      "sha256": "a7cf29401ca6edee5bd2dfa2a4aa3d782dd6d3d8c9fb10dda4de012ae25a8d5d"
+    },
+    {
+      "path": "data/matariki-story-tale.js",
+      "bytes": 1488,
+      "sha256": "e05e27e8946e64d151157334d8802f18e9effd51cb781b3a41cb962e73b51cbd"
+    },
+    {
+      "path": "data/milky-way-observations.js",
+      "bytes": 9486,
+      "sha256": "41fb86220bd7df364abcb47f647652381cf199e09c005218a802006abf4e1e4d"
+    },
+    {
+      "path": "data/moon-culture-stories.js",
+      "bytes": 11837,
+      "sha256": "0146bbf4571068e19dea483d00f89e2823901b7a71d60b7432559640269ea4c6"
+    },
+    {
+      "path": "data/moon-feelings-story.js",
+      "bytes": 8325,
+      "sha256": "30984786449021dc5900122ba30fda4c2b613132353574b2085f159df987b0e3"
+    },
+    {
+      "path": "data/moon-listening-paths.js",
+      "bytes": 7130,
+      "sha256": "b0b8052be202a738abb9f78c51b42a5e5a8f4d968b8a5b3c7148c98e72dd1445"
+    },
+    {
+      "path": "data/moon-story-lines.js",
+      "bytes": 1223,
+      "sha256": "3cf5f988e671969a6b1db816f655756ab029a69868a7839c6b08bd46f4f25c23"
+    },
+    {
+      "path": "data/moon-story-timing.generated.js",
+      "bytes": 31345,
+      "sha256": "2ba9b8aaa6ce53b5810b488295bcb8b57fe6ba2578535ab183d2725e64abe887"
+    },
+    {
+      "path": "data/moon-western-stories.js",
+      "bytes": 8283,
+      "sha256": "782e0bec52311387b1f964fd96b8afb95943be3a25bdccc8a35a834dcb9de096"
+    },
+    {
+      "path": "data/orion-scorpius-archive.js",
+      "bytes": 1743,
+      "sha256": "a4d0ef968a601b7a7ce72182aed18940157abeb39314a415572e7a5f89e3c4df"
+    },
+    {
+      "path": "data/orion-scorpius-tale.js",
+      "bytes": 1548,
+      "sha256": "15e1028de6ea43579abff2ba31052fa4e92db828dbf9f497758c2774a2e00248"
+    },
+    {
+      "path": "data/photo-recognition-samples.js",
+      "bytes": 1487,
+      "sha256": "92f354fbaac106d5b796d28d45f67113831123d2b595e51f140449b86e040093"
+    },
+    {
+      "path": "data/photo.js",
+      "bytes": 1320,
+      "sha256": "35318f1b8c8fad94a0fb67c3ffbfd224b8b8bd8e7e50c1148995f2a53d8c40da"
+    },
+    {
+      "path": "data/qixi-story-archive.js",
+      "bytes": 1767,
+      "sha256": "fd2a8eef1c8eedbe676984bde683aaa1a95e224fd9b80fe91e453f46da6148b4"
+    },
+    {
+      "path": "data/qixi-story-tale.js",
+      "bytes": 1926,
+      "sha256": "8fbcc43337cde7bc2f259215333743eebaf014c75a9999ffb38c1a90ff4e3ad3"
+    },
+    {
+      "path": "data/room-betelgeuse.js",
+      "bytes": 1513,
+      "sha256": "e56f589c5138407ec8f383bdfe1fb48ad13824205f693d92e49ddb9dc862ac06"
+    },
+    {
+      "path": "data/seasons.js",
+      "bytes": 3053,
+      "sha256": "63e6c4645da8e25d647b7d673369b2303e89302ca00cc8d67330df18cc14cd9d"
+    },
+    {
+      "path": "data/site-voice-guide.js",
+      "bytes": 11643,
+      "sha256": "22fc8820679088d1bfd733fd876242c785afaa0c36dbc9ecbf62656d57d44c8b"
+    },
+    {
+      "path": "data/sky-motion-compare-voice.js",
+      "bytes": 9029,
+      "sha256": "23de63869d8b0de4ad5e3ad2accdf23f3ef0eb39f60fa8b07ddd32a0fe619449"
+    },
+    {
+      "path": "data/sky-values.js",
+      "bytes": 19033,
+      "sha256": "bd30ba0088203362420e54848fca614ecfab205b1766e9b22af155d6a88e8fe0"
+    },
+    {
+      "path": "data/solar.js",
+      "bytes": 1565,
+      "sha256": "4f2ce7a0f9a3de90093827b8c651ca21ebfc4a5a580a4be1ce51d03c910f9355"
+    },
+    {
+      "path": "data/SOURCES.md",
+      "bytes": 4701,
+      "sha256": "caad5fc9bc50e60fac19fd317dca9c2481262e93c107918bb1f0aaa408c8908d"
+    },
+    {
+      "path": "data/star-photo-stories.js",
+      "bytes": 6281,
+      "sha256": "461ca11471306d0c4ea06c36260ae991b9a9b408ca59517fd6acdbe999a32c91"
+    },
+    {
+      "path": "data/star-profiles.js",
+      "bytes": 13227,
+      "sha256": "982e627e64c821ef810eb49edd36c49105fc232981527aee3ce4da48cf664488"
+    },
+    {
+      "path": "data/star-stories.js",
+      "bytes": 17668,
+      "sha256": "8972670fa4237dd1a2108edacf88aa4feb19bccf82c7124e19dad735ab6aab7f"
+    },
+    {
+      "path": "data/stars.js",
+      "bytes": 209908,
+      "sha256": "7e8c9678c77a9284316616fecc1e8ae3ef4226caab2feb1c90957eec5c5a6f0c"
+    },
+    {
+      "path": "data/stellar-guide-cues.js",
+      "bytes": 3757,
+      "sha256": "e11e433701805fdc965a22c7307b4b7183a9f81e681dfcd4bb07c2e28a3ecbdb"
+    },
+    {
+      "path": "data/stellar-guide-narration.js",
+      "bytes": 2305,
+      "sha256": "5c9cf77bacb8628c4395f79995cae7c3e90bdff979b5c395723c49febd233668"
+    },
+    {
+      "path": "data/stellar-learning-objects.js",
+      "bytes": 6258,
+      "sha256": "24c8e523600164d08e134927b6b4871aaec396a8f3cadf8b82f1e6d3d04e2383"
+    },
+    {
+      "path": "data/stellar-regions.js",
+      "bytes": 6082,
+      "sha256": "4b329547fb8a4a87d7f7176c20ee56075a292a32cb0543900a35448b2cc584ba"
+    },
+    {
+      "path": "data/sushi-story-timing.generated.js",
+      "bytes": 51187,
+      "sha256": "a0e58a67b88ed2146b0b18528d837cfd91e575d2c075417ae6b83efe1433819b"
+    },
+    {
+      "path": "data/sushi-story.js",
+      "bytes": 3260,
+      "sha256": "0b061884ef0c22b8b6c02a68356bf9df1a5272dd9c9351e38ecfb6d9cac0cf4d"
+    },
+    {
+      "path": "data/tour.js",
+      "bytes": 10455,
+      "sha256": "d5e0a5ef35f880dd12c640a46610d8f1817c02cf15ded3a03339aaa792537dba"
+    },
+    {
+      "path": "data/world-star-stories.js",
+      "bytes": 12714,
+      "sha256": "13803cdef823f8f3a841b495c9a3fb97354018ffb7feea6436cccdf409edd7fc"
+    },
+    {
+      "path": "tests/ambient-captions.test.mjs",
+      "bytes": 1786,
+      "sha256": "4c648a14e086484dece48af78198d1162b1562312be97dd8f9650ca773666eda"
+    },
+    {
+      "path": "tests/ambient-speech-rhythm.test.mjs",
+      "bytes": 6034,
+      "sha256": "b50fb638f34bd46052439841c823787d3ef73a5db37ddc730afadf07fbf74ac8"
+    },
+    {
+      "path": "tests/libai-experience.test.mjs",
+      "bytes": 1923,
+      "sha256": "1ea9635f5f397141d48f8fb743edacd244005cc8db66b9acb02a7ad6aa44a42b"
+    },
+    {
+      "path": "tests/libai-story-flow.test.mjs",
+      "bytes": 4706,
+      "sha256": "c9b00e92ba1544f5fd3e3e3407ea774d91593a84211f9b6e7753f107b5dc8f66"
+    },
+    {
+      "path": "tests/module-voice-lifecycle.test.mjs",
+      "bytes": 10571,
+      "sha256": "961f004080510d3474769c31a5f7dc73b8b5fa1a4bb6851a1166483bb06e515e"
+    },
+    {
+      "path": "tests/moon-feelings-data.test.mjs",
+      "bytes": 5197,
+      "sha256": "cff978718fe544c386ff7d2b842cb18e47c75620b9ac54745c76e11edf3ef107"
+    },
+    {
+      "path": "tests/moon-listening-paths.test.mjs",
+      "bytes": 3248,
+      "sha256": "63199f2cde9e8bdd313a48819edf1ab2d5e829fa193f8ac9ea7e5f789c22cade"
+    },
+    {
+      "path": "tests/moon-story-captions.test.mjs",
+      "bytes": 3673,
+      "sha256": "07b2d1122f469ce6b3bbb45e52a6db2ba1a887507e54c1b9ce2fb70e20071a82"
+    },
+    {
+      "path": "tests/moon-story-narration.test.mjs",
+      "bytes": 2055,
+      "sha256": "039d65781c1469fd5032f2e25f4cb9ffc42e4801f107532d35a32a468a27ebbb"
+    },
+    {
+      "path": "tests/sushi-story-flow.test.mjs",
+      "bytes": 5341,
+      "sha256": "fd93b71242223edcb760c002edbd7953d4e8e25bcef43160461ede01438c5918"
+    },
+    {
+      "path": "scripts/build-star-catalog.py",
+      "bytes": 5787,
+      "sha256": "e72e4cbb24fa6cc293176d0d2ca48d230825825a1b309fbecbfef54bf0c1cd82"
+    },
+    {
+      "path": "scripts/check-calendar-reminders.mjs",
+      "bytes": 4358,
+      "sha256": "4f32ec865be892455ca1afecbe26c1b583e05dd7b0f32407d88895ff4afbe844"
+    },
+    {
+      "path": "scripts/generate-libai-experience.mjs",
+      "bytes": 6137,
+      "sha256": "514d0a0c2bdcc59fa31136f011b248a54a6f9b88f32dee742e9afb877392e89a"
+    },
+    {
+      "path": "scripts/generate-moon-feelings-voice.mjs",
+      "bytes": 7602,
+      "sha256": "c871d219af815b62ae6faf479e6b2b7f18ac8ccdb27f1862485edde2a8aebc47"
+    },
+    {
+      "path": "scripts/generate-moon-story-audio.mjs",
+      "bytes": 10607,
+      "sha256": "3277c1321589b1eb6f645b1618c340ebe2f7f5e941160eb00d10c549b3b3a781"
+    },
+    {
+      "path": "scripts/generate-moon-voice-auditions.mjs",
+      "bytes": 4926,
+      "sha256": "b9d129dc6371149a9989af7bc29b911c03c3fcf98fb59dff59de7313cf61aa6c"
+    },
+    {
+      "path": "scripts/generate-sky-values-voice.mjs",
+      "bytes": 7265,
+      "sha256": "0537597da42862e73d91913d60a0a40dd3113e9389b63043c78ecbf65d2ca0cc"
+    },
+    {
+      "path": "scripts/generate-sushi-story-audio.mjs",
+      "bytes": 13891,
+      "sha256": "ca317e2a8018cb81a9c926edec0e633defe25eef7869e0fe77ced8b6dc10ad94"
+    },
+    {
+      "path": "scripts/generate-tour-voice.mjs",
+      "bytes": 3786,
+      "sha256": "c0853acdb23ea3b72f419fa245b80bc316a1f14e8bf375e14e21e61a1d3fd20f"
+    }
+  ]
+}

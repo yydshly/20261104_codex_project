@@ -1,0 +1,26 @@
+.calendar-reminders {
+  margin-block: 1.2rem;
+  padding: 1rem clamp(.9rem, 2.5vw, 1.45rem);
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  background: var(--panel);
+}
+.calendar-reminders h3 { margin: 0; color: var(--text); }
+.calendar-reminders p { margin: .5rem 0 0; line-height: 1.6; color: var(--muted); }
+.calendar-reminder-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem;
+  align-items: center;
+  margin-block: .9rem;
+}
+.calendar-reminder-actions label { display: flex; align-items: center; gap: .45rem; }
+.calendar-reminder-actions :is(button, select) {
+  min-height: 42px;
+  padding: .5rem .85rem;
+  border-radius: 8px;
+  border: 1px solid var(--edge);
+  color: var(--text);
+  background: var(--deep);
+}
+.calendar-reminder-actions [data-push]:enabled { border-color: var(--gold); }

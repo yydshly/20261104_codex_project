@@ -1,0 +1,15 @@
+{
+  "name": "星野手记 · 城市观星指南",
+  "short_name": "星野手记",
+  "lang": "zh-CN",
+  "display": "standalone",
+  "id": "./",
+  "scope": "./",
+  "start_url": "./",
+  "theme_color": "#0a101b",
+  "background_color": "#0a101b",
+  "icons": [
+    { "src": "./assets/xingye-icon-192.png", "type": "image/png", "sizes": "192x192", "purpose": "any" },
+    { "src": "./assets/xingye-icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any" }
+  ]
+}

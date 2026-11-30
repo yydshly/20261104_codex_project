@@ -1,0 +1,43 @@
+{
+  "clipId": "moon-feelings-sushi",
+  "assetId": "moon-feelings-sushi-complete",
+  "fingerprint": "cb30ad08339de57d87de44de4b5b677db027cdfa4a1477ed4861872173391d00",
+  "audioSha256": "10c4d99308d79aff1ed2bf19f1b94083186a79c5fb81b499f7fcb905e4fbaf5b",
+  "request": {
+    "model": "speech-2.8-hd",
+    "text": "一零七六年中秋，苏轼在密州写下水调歌头。词前的小序里有一句，兼怀子由。子由就是他的弟弟苏辙。兄弟多年没有相见。读到这几个字，月亮之外，我们也看见了一份对亲人的惦记。<#0.65#>\n词里，他问月亮，不应有恨，何事长向别时圆？人还隔着距离，月亮却这样圆。这几句追问，让人读到团圆的盼望，也读到不能相聚的不舍。<#0.75#>\n接着，词里的目光慢慢转开。人有悲欢离合，月有阴晴圆缺，此事古难全。圆缺是月亮的变化，聚散是人的经历。读到这里，或许可以给不圆满留一点位置。<#0.65#>\n最后，他把牵挂写成了祝愿。但愿人长久，千里共婵娟。相隔千里，仍愿亲人平安长久。那份想念并没有消失，只是有了一个温柔的去处。<#0.9#>\n现在，回到你选的城市，和画面标出的今晚。月亮未必正圆，窗外也未必看得见它。如果你也想起了谁，可以留一句自己的话。一声问候，一句祝愿，或者只是，今晚，我想起了你。",
+    "stream": false,
+    "language_boost": "Chinese",
+    "output_format": "hex",
+    "voice_setting": {
+      "voice_id": "Chinese (Mandarin)_Gentleman",
+      "speed": 1,
+      "vol": 1,
+      "pitch": 0
+    },
+    "audio_setting": {
+      "format": "mp3",
+      "sample_rate": 32000,
+      "bitrate": 128000,
+      "channel": 1
+    },
+    "pronunciation_dict": {
+      "tone": [
+        "水调歌头/(shui3)(diao4)(ge1)(tou2)",
+        "长向/(chang2)(xiang4)",
+        "婵娟/(chan2)(juan1)"
+      ]
+    },
+    "subtitle_enable": true,
+    "subtitle_type": "word"
+  },
+  "generatedAt": "2026-11-28T11:11:57.864Z",
+  "usageCharacters": 696,
+  "generation": "One complete TTS request; no sentence splicing; automatic emotion.",
+  "durationSeconds": 80.82,
+  "sampleRate": 32000,
+  "bytes": 1294836,
+  "subtitleGranularity": "word",
+  "subtitleSha256": "b5a70a0b7c3f0fa314b1317114281bb65d9cd3db968d107d16d7d5ffeb052294",
+  "timingGeneratedAt": "2026-11-28T11:13:09.096Z"
+}

@@ -1,0 +1,89 @@
+.emu-story { --emu-height: clamp(280px, 47svh, 478px); }
+.emu-voice { align-items: center; margin-top: 0; }
+.emu-voice progress { width: min(220px, 37vw); accent-color: #e8c991; }
+.emu-status:empty { display: none; }
+.emu-stage { display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; gap: 12px; }
+.emu-story:is([data-step="dark"], [data-step="story"]) .emu-stage { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+.emu-stage figure { margin: 0; min-width: 0; }
+.emu-stage figcaption { margin-top: 5px; color: #c0cfe0; font-size: 12px; }
+.emu-stage figcaption a, .emu-sources a { color: var(--gold); }
+.emu-field, .emu-photo-stage {
+  position: relative;
+  height: var(--emu-height);
+  overflow: hidden;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  background: #0a141f;
+}
+.emu-field canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.emu-chart { cursor: grab; touch-action: none; }
+.emu-chart.is-dragging { cursor: grabbing; }
+.emu-chart:focus-visible { outline: 2px solid #ffd794; outline-offset: -4px; }
+.emu-bearing, .emu-cloud span, .emu-photo-mark span {
+  position: absolute;
+  padding: 3px 6px;
+  border-radius: 5px;
+  background: #0b1628ee;
+  color: #e5effb;
+  white-space: nowrap;
+  font-size: 11px;
+  pointer-events: none;
+}
+.emu-bearing { inset: auto auto 8px 8px; }
+.emu-cloud, .emu-photo-mark {
+  position: absolute;
+  border: 1px solid #a5d9f0;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+.emu-cloud { width: 38px; height: 38px; border-style: dashed; }
+.emu-cloud span { inset: auto auto 80% 95%; }
+.emu-cloud-left span { inset: auto 95% 80% auto; }
+.emu-photo-stage { display: grid; place-items: center; }
+.emu-photo-frame {
+  position: relative;
+  width: min(100%, calc((var(--emu-height) - 2px) * var(--emu-photo-ratio)));
+  aspect-ratio: var(--emu-photo-ratio);
+}
+.emu-photo-frame img { display: block; width: 100%; height: 100%; }
+.emu-markers { position: absolute; inset: 0; pointer-events: none; }
+.emu-photo-mark { width: 13px; height: 13px; }
+.emu-photo-mark span { inset: auto auto 88% 92%; }
+.emu-photo-mark:is([data-mark="coalsack"], [data-mark="body"]) { width: 13%; height: auto; aspect-ratio: 1; border-style: dashed; }
+.emu-photo-mark[data-mark="body"] { width: 26%; }
+.emu-photo[data-emu-photo="wide"] .emu-photo-mark[data-mark="coalsack"] span { inset: auto 80% 88% auto; }
+.emu-photo-line { position: absolute; border-top: 1px solid #9fd8f1b5; transform-origin: 0 0; }
+.emu-photo p { margin-top: 4px; }
+.emu-photo-actions { margin-top: 0; }
+.emu-photo-actions [aria-pressed="true"], .emu-lab [aria-pressed="true"] { border-color: #bca77e; background: #253242; }
+.emu-compare { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.emu-compare h3 { margin-bottom: 6px; color: #f2dbb5; font-size: 15px; }
+.emu-compare .emu-field { height: clamp(200px, 34svh, 344px); }
+.emu-compare figure p { margin-top: 4px; color: #d8e7f8; font-size: 13px; }
+.emu-note { color: #b2c6dc; font-size: 13px; }
+.emu-caption { color: #eff3fc; line-height: 1.65; }
+.emu-lab { display: grid; justify-items: start; gap: 10px; padding: clamp(13px, 2vw, 20px); }
+.emu-lab h3 { color: #f3dbaf; font: 650 23px/1.25 var(--serif); }
+.emu-lab .actions { margin-top: 0; }
+.emu-inputs { display: grid; width: min(100%, 660px); grid-template-columns: minmax(125px, .55fr) minmax(0, 1fr); gap: 12px; }
+.emu-inputs label { display: grid; min-width: 0; grid-template-columns: auto 1fr; align-items: center; gap: 4px 7px; font-size: 13px; }
+.emu-inputs select { min-width: 0; width: 100%; }
+.emu-inputs output { justify-self: end; color: #f9dcad; }
+.emu-inputs input { grid-column: 1 / -1; width: 100%; min-height: 28px; margin: 0; accent-color: #e7c78f; }
+.emu-result { color: #d3e6fa; font-size: 14px; }
+.emu-sources summary { color: #f0dbad; cursor: pointer; }
+.emu-sources p { max-width: 78ch; margin-block: 8px; color: #b8c9de; }
+.emu-sources ul { padding-inline-start: 20px; }
+
+@media (max-width: 750px) {
+  .emu-story { --emu-height: clamp(232px, 43svh, 374px); }
+  .emu-story:is([data-step="dark"], [data-step="story"]) .emu-stage { grid-template-columns: minmax(0, 1fr); }
+  .emu-story:is([data-step="dark"], [data-step="story"]) .emu-main .emu-field { height: clamp(155px, 30svh, 240px); }
+  .emu-compare { grid-template-columns: minmax(0, 1fr); }
+  .emu-compare .emu-field { height: clamp(150px, 28svh, 230px); }
+}
+@media (max-width: 430px) {
+  .emu-inputs { grid-template-columns: minmax(0, 1fr); }
+  .emu-photo[data-emu-photo="close"] .emu-photo-mark:not([data-mark="coalsack"]) span { inset: auto 76% 88% auto; }
+}

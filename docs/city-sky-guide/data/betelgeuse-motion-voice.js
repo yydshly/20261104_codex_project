@@ -1,0 +1,62 @@
+// Cue times in seconds, aligned to the saved MiniMax narration.
+export const betelgeuseMotionVoice = [
+  {
+    id: "betelgeuse-motion-rotation",
+    step: "rotation",
+    title: "同一晚，星星怎么移",
+    narration: "先在星图上认出参宿四。它是猎户座肩膀上偏橙红的亮星。现在，让时间往前走。它从东方升高，慢慢移向这一晚的最高处。看旁边的地球，观测点跟着地球向东转，我们面朝的方向也变了。对地面上的我们来说，参宿四就在天空中向西移动。你也可以自己拖动时间，看看它每一刻在哪。",
+    advance: { at: 5.90, duration: 18.25 },
+    cues: [
+      { at: 0, focus: "star", caption: "金色圆圈标出参宿四" },
+      { at: 3.27, focus: "orion", caption: "猎户座的肩膀 · 偏橙红的参宿四" },
+      { at: 5.90, focus: "track", caption: "看青色轨迹 · 从东边往这一晚的最高处移动" },
+      { at: 12.85, focus: "spin", caption: "看地球上的蓝点 · 观测地点跟着地球向东转" },
+      { at: 19.59, focus: "track", caption: "回到星图 · 参宿四看起来向西移动" },
+      { at: 24.22, focus: "slider", caption: "拖动滑块 · 自己看每一刻的位置和仰角" },
+    ],
+  },
+  {
+    id: "betelgeuse-motion-orbit",
+    step: "orbit",
+    title: "半年后，同一钟点",
+    narration: "把当地的钟点锁住，再把日期往后推半年。看旁边，地球沿着轨道走到了太阳的另一侧。同样的钟点，我们所在的夜晚朝向了不同的天区。回到星图，参宿四这时已经在地平线下。它还在原来那片遥远的天空里，只是在这个钟点，它的方向被脚下的地球挡住了。",
+    advance: { at: 1.68, duration: 12.35 },
+    cues: [
+      { at: 0, focus: "clock", caption: "锁定同一个当地钟点" },
+      { at: 1.68, focus: "orbit", caption: "只往后拨日期 · 地球沿轨道移动" },
+      { at: 4.95, focus: "orbit", caption: "看青色轨道 · 地球向太阳的另一侧移动" },
+      { at: 8.08, focus: "night", caption: "同一钟点 · 地球夜侧朝向逐渐改变" },
+      { at: 14.03, focus: "horizon", caption: "回到星图 · 看参宿四和地平线的相对位置", recenter: true },
+      { at: 17.90, focus: "horizon", caption: "参宿四仍在原来那片遥远的天空里" },
+      { at: 22.99, focus: "blocked", caption: "看虚线 · 这个钟点的视线被脚下的地球挡住" },
+    ],
+  },
+  {
+    id: "betelgeuse-motion-visibility",
+    step: "visibility",
+    title: "星图和肉眼所见",
+    narration: "回到参宿四在地平线上方的时候。星图告诉我们它在哪儿。现在，把画面切到肉眼观感示意。地点、方向和时间都一样，较暗的星点淡下去了。暮光、月光和城市灯光都可能让背景天空变亮。云和楼房还可能挡住视线。在开阔的地方，可以先找猎户座腰带上排成一线的三颗星，再认附近偏橙红的参宿四。",
+    cues: [
+      { at: 0, focus: "star", caption: "标准星图 · 看参宿四的位置" },
+      { at: 7.08, focus: "appearance", caption: "肉眼观感示意 · 地点、方向和时间依旧相同", appearance: "clear" },
+      { at: 11.48, focus: "appearance", caption: "能看到的暗星变少了" },
+      { at: 14.45, focus: "glare", caption: "暮光、月光和城市灯光都可能让天空显得更亮", appearance: "city" },
+      { at: 19.77, focus: "cloud", caption: "厚云示意 · 星光被遮住，星位依旧可推算", appearance: "cloud" },
+      { at: 22.32, focus: "belt", caption: "换回开阔晴空 · 先找几乎排成一线的腰带三星", appearance: "clear" },
+      { at: 27.58, focus: "star", caption: "沿着腰带附近找偏橙红的参宿四" },
+    ],
+  },
+  {
+    id: "betelgeuse-motion-tonight",
+    step: "tonight",
+    title: "回到我这里的今晚",
+    narration: "现在，回到你选的地方。看画面上的当地时间、方向和角度。仰角是从地平线往上量的，伸直手臂，一个拳头大约是十度。如果今晚没有合适时段，可以先在星图里练习。准备出门时，也记得看一眼当地的云量，再找一个视野开阔的位置。",
+    cues: [
+      { at: 0, focus: "plan", caption: "回到所选观测地点" },
+      { at: 2.31, focus: "plan", caption: "看当地时间、观测方向和角度" },
+      { at: 5.45, focus: "angle", caption: "从地平线向上量仰角 · 伸直手臂一拳约 10°" },
+      { at: 12.71, focus: "plan", caption: "先查看今晚有没有合适时段" },
+      { at: 17.47, focus: "weather", caption: "出门前看云量 · 选择视野开阔的地方" },
+    ],
+  },
+];

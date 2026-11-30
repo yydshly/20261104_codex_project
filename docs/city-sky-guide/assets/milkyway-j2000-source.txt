@@ -1,0 +1,27 @@
+NASA Scientific Visualization Studio, Deep Star Maps 2020, ID 4851
+Source: https://svs.gsfc.nasa.gov/4851/
+Source image: https://svs.gsfc.nasa.gov/vis/a000000/a004800/a004851/milkyway_2020_4k.exr
+Source EXR SHA-256: 2eb802d6e68d170b410f766c7fec07f7518619f6b6708fdc81e9302d93e74fdb
+Credit: NASA/Goddard Space Flight Center Scientific Visualization Studio.
+Gaia DR2: ESA/Gaia/DPAC. Visualization: Ernie Wright.
+NASA media guidelines: https://www.nasa.gov/nasa-brand-center/images-and-media/
+
+This plate-carree ICRF/J2000 map represents the Milky Way background plotted
+from stellar catalog data, with Hipparcos and Tycho bright foreground stars omitted.
+NASA's celestial projection has right ascension 0h centered and increases to
+the left. North is up. For normalized image texture coordinates, with degrees:
+u = wrap(0.5 - RA/360), v = 0.5 - Dec/180. The current local sky requires a
+horizon-to-J2000 transform before sampling this texture.
+
+Web derivative: full 4096 x 2048 EXR, without crop or rotation. Exposure 1.7
+applied to linear Rec.709 luminance Y, followed by the fitted filmic curve
+f(x) = clamp(x*(2.51*x+0.03)/(x*(2.43*x+0.59)+0.14), 0, 1).
+Linear RGB scaled by f(1.7*Y)/Y (black kept black), then clipped, converted to
+sRGB, quantized to 8 bits and encoded with WebP quality 86. The display tone
+curve is for visibility and is not a calibrated measurement of sky brightness.
+
+Validation after decoding: 2,737,746 bytes, display luma mean 43.67 / 255,
+P25 13.0, P50 30.57, P90 104.18, P95 134.86, P99 183.50, max 253.
+Low-frequency luma correlation against NASA's same-orientation public preview
+was 0.9953, versus -0.1184 vertically flipped and 0.4690 horizontally flipped.
+Preview: https://svs.gsfc.nasa.gov/vis/a000000/a004800/a004851/milkyway_2020_4k_print.jpg

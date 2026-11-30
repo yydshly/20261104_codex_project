@@ -1,0 +1,12 @@
+dunhuang-north-polar.webp
+Tang-era Dunhuang star atlas, map 13 (north polar chart).
+British Library manuscript Or.8210/S.3326, International Dunhuang Project scan BLX273_OR8210S3326R2_8.
+https://idp.bl.uk/collection/7861395E5F814419BA05483EAB254832/
+
+The International Dunhuang Project donated this scan to Wikimedia Commons under CC0 1.0 Universal. Permission was recorded in VRT ticket 2012102610006645.
+https://commons.wikimedia.org/wiki/File:Dunhuang_Star_Chart_BLX273_OR8210S3326R2_8.jpg
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The donated scan was converted to WebP, retaining its full frame, native dimensions and orientation.
+The Beidou identification follows J.-M. Bonnet-Bidaud, F. Praderie and S. Whitfield (2009), The Dunhuang Chinese Sky, Figure 4 and Appendix 7.2. The annotation remains a UI overlay.
+https://arxiv.org/abs/0906.3034

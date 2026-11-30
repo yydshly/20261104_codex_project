@@ -1,0 +1,23 @@
+antares-story-sky.webp
+Scorpius, photographic sky field. Credit: E. Slawik/NOIRLab/NSF/AURA/M. Zamani.
+https://noirlab.edu/public/images/scorpius/
+https://noirlab.edu/public/media/archives/images/large/scorpius.jpg
+The source was resized from 5000 to 900 px square and encoded as WebP. The full photographic frame and orientation are retained. The Antares marker is kept separate from the photo and was checked against the official annotated companion.
+https://noirlab.edu/public/images/scorpius-ann/
+https://noirlab.edu/public/copyright/
+
+antares-story-surface.webp
+VLTI reconstructed view of the surface of Antares, ESO image eso1726a, 23 August 2017. Credit: ESO/K. Ohnaka.
+https://www.eso.org/public/images/eso1726a/
+https://cdn.eso.org/images/large/eso1726a.jpg
+Original frame and colors were retained at 600 x 600 px and encoded as WebP.
+
+antares-story-velocity.webp
+VLTI velocity map of the surface of Antares, ESO image eso1726c, 23 August 2017. Credit: ESO/K. Ohnaka.
+https://www.eso.org/public/images/eso1726c/
+https://cdn.eso.org/images/large/eso1726c.jpg
+Original frame and color scale were retained at 600 x 600 px and encoded as WebP.
+https://www.eso.org/public/copyright/
+
+All three image assets are licensed under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/

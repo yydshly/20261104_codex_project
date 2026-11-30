@@ -1,0 +1,73 @@
+export const seasonCityId = "beijing";
+const hour = 21 * 60;
+
+export const seasons = [
+  {
+    id: "spring",
+    name: "春夜",
+    title: "狮子座",
+    day: "2026-04-17",
+    minutes: hour,
+    description: "四月的这个时刻，狮子座高悬在南方。狮子的头和胸前有几颗星弯成一把镰刀，镰刀底端是轩辕十四。",
+    observing: "先找像反问号一样的弯钩，再沿着狮身找到尾端的五帝座一。",
+    camera: { az: 166, alt: 69, fov: 58 },
+    layers: { patterns: ["leo"], labels: [49669, 57632] },
+    target: 49669,
+    stars: [49669, 57632],
+    source: {
+      label: "NASA · 认识狮子座",
+      url: "https://science.nasa.gov/solar-system/skywatching/night-sky-network/celestial-wonders-in-leo/",
+    },
+  },
+  {
+    id: "summer",
+    name: "夏夜",
+    title: "夏季大三角",
+    day: "2026-08-12",
+    minutes: hour,
+    description: "八月的这个时刻，三颗来自不同星座的亮星在东边高空连成一个大三角。织女星属于天琴座，牛郎星属于天鹰座，天津四属于天鹅座。",
+    observing: "先找三角里最亮的织女星，再沿着两条边辨认牛郎星和天津四。到了暗一些的地方，还可以试着找穿过三角的银河。",
+    camera: { az: 108, alt: 67, fov: 69 },
+    layers: { patterns: ["summer"], labels: [91262, 97649, 102098] },
+    target: 91262,
+    stars: [91262, 97649, 102098],
+    source: {
+      label: "NASA · 夏季大三角",
+      url: "https://science.nasa.gov/solar-system/skywatching/what-are-asterisms/",
+    },
+  },
+  {
+    id: "autumn",
+    name: "秋夜",
+    title: "秋季四边形",
+    day: "2026-10-10",
+    minutes: hour,
+    description: "十月的这个时刻，东南方高空有四颗星组成一个大四边形。室宿一、室宿二和壁宿一属于飞马座，另一角的壁宿二属于仙女座。",
+    observing: "在四边形中先找壁宿二，它也是从飞马座附近认向仙女座的起点。",
+    camera: { az: 124, alt: 61, fov: 58 },
+    layers: { patterns: ["autumn-square"], labels: [113881, 677, 1067, 113963] },
+    target: 677,
+    stars: [677, 113963],
+    source: {
+      label: "NASA · 飞马大四边形",
+      url: "https://science.nasa.gov/solar-system/skywatching/night-sky-network/connecting-the-dots-with-asterisms/",
+    },
+  },
+  {
+    id: "winter",
+    name: "冬夜",
+    title: "猎户座",
+    day: "2026-01-18",
+    minutes: hour,
+    description: "一月的这个时刻，猎户座在东南方。三颗排成直线的亮星像腰带，带子上方有偏红的参宿四，下方可找偏蓝白的参宿七。",
+    observing: "沿腰带从参宿三朝参宿一的方向延伸，找一颗非常亮的星，就能找到天狼星。",
+    camera: { az: 156, alt: 38, fov: 58 },
+    layers: { patterns: ["orion"], labels: [27989, 24436, 32349] },
+    target: 27989,
+    stars: [27989, 24436, 32349],
+    source: {
+      label: "NASA · 认识猎户座",
+      url: "https://science.nasa.gov/asset/hubble/orion-constellation/",
+    },
+  },
+];

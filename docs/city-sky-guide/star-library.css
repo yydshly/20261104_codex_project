@@ -1,0 +1,1151 @@
+.star-library {
+  display: grid;
+  grid-template-columns: minmax(230px, 0.65fr) minmax(0, 1.4fr);
+  align-items: start;
+  gap: 18px;
+}
+
+.star-library-directory,
+.star-library-detail {
+  padding: clamp(16px, 2.8vw, 32px);
+}
+
+.star-library-directory h2 {
+  margin-bottom: 12px;
+}
+
+.star-library-atlas {
+  margin-bottom: 10px;
+}
+
+.stellar-atlas {
+  padding: clamp(14px, 3vw, 34px);
+}
+
+.stellar-atlas > h2 {
+  color: #f5e8d3;
+  font: 650 clamp(28px, 4vw, 43px)/1.2 var(--serif);
+}
+
+.stellar-atlas > p {
+  max-width: 65ch;
+  margin: 8px 0 14px;
+  color: var(--muted);
+}
+
+.stellar-atlas-skip {
+  margin-bottom: 14px;
+}
+
+#learn {
+  scroll-margin-top: 110px;
+}
+
+.learn-heading {
+  flex-direction: row;
+  align-items: center;
+}
+
+.learn-betelgeuse-entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(270px, 0.73fr);
+  align-items: center;
+  gap: 16px;
+  padding: clamp(16px, 2.6vw, 28px);
+  background: linear-gradient(110deg, #18263c, #101b2a);
+}
+
+.learn-betelgeuse-copy h2 {
+  color: #f5e8d3;
+  font: 650 clamp(21px, 2.6vw, 33px)/1.24 var(--serif);
+}
+
+.learn-betelgeuse-copy p {
+  margin: 8px 0 15px;
+  max-width: 42ch;
+  color: var(--muted);
+}
+
+.learn-orion-photo {
+  margin: 0;
+  min-width: 0;
+}
+
+.learn-orion-photo img {
+  display: block;
+  width: 100%;
+  height: clamp(105px, 10vw, 154px);
+  object-fit: cover;
+  object-position: center 43%;
+  border-radius: 8px;
+  background: var(--bg);
+}
+
+.learn-orion-photo figcaption {
+  margin-top: 5px;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.learn-orion-photo a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.learn-intro-scene {
+  grid-column: 1 / -1;
+  min-width: 0;
+  margin-top: 4px;
+  border-radius: 8px;
+}
+
+.learn-intro-scene :is(.object-canvas, .lesson-sky-stage) {
+  height: clamp(220px, 36vw, 360px);
+}
+
+.learn-intro-scene .stellar-guide-view-controls {
+  margin-top: 6px;
+}
+
+.learn-topic-directory {
+  margin: clamp(19px, 3vw, 30px) 0;
+}
+
+.learn-topic-directory > h2 {
+  margin-bottom: 10px;
+}
+
+.learn-topic-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.learn-topic-group {
+  padding: 14px;
+}
+
+.learn-topic-group h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 6px 6px;
+  color: var(--gold);
+  font-size: 15px;
+}
+
+.learn-topic-group ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3px 5px;
+}
+
+.learn-topic-group a,
+.learn-breadcrumb a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding-inline: 6px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.learn-topic-group a:hover,
+.learn-breadcrumb a:hover {
+  background: #21314a;
+  color: var(--gold);
+}
+
+.learn-lesson-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin: 14px 0 12px;
+  min-height: 44px;
+}
+
+.learn-breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.learn-breadcrumb a {
+  color: var(--gold);
+}
+
+.learn-breadcrumb h1 {
+  margin: 0;
+  border-inline-start: 1px solid var(--edge);
+  padding-inline-start: 10px;
+  font: inherit;
+  letter-spacing: normal;
+}
+
+@media (max-width: 680px) {
+  .learn-betelgeuse-entry,
+  .learn-topic-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .learn-orion-photo {
+    display: none;
+  }
+
+  .learn-topic-group {
+    padding: 10px 12px;
+  }
+}
+
+.learn-betelgeuse-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.learn-betelgeuse-actions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.stellar-guide-observe {
+  margin-top: 12px;
+  padding: 14px 16px;
+  border: 1px solid #667891;
+  border-radius: 12px;
+  background: #17253a;
+}
+
+.stellar-guide-observe h4 {
+  margin: 0;
+  color: #ffe6b6;
+  font-size: 17px;
+}
+
+.stellar-guide-observe p {
+  margin: 3px 0 0;
+  color: #d4e2f3;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.stellar-guide-observe .learn-betelgeuse-actions {
+  margin-top: 9px;
+}
+
+.stellar-guide {
+  margin: 0 0 18px;
+  padding: clamp(12px, 2.6vw, 25px);
+  border: 1px solid #556782;
+  border-radius: 12px;
+  background: #111e30;
+  scroll-margin-top: 95px;
+}
+
+.stellar-guide > h3 {
+  margin: 0 0 9px;
+  color: #f5e8d3;
+  font: 650 clamp(21px, 3vw, 32px)/1.25 var(--serif);
+}
+
+.stellar-guide-progress {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.stellar-guide-progress button,
+.stellar-guide-controls button,
+.stellar-guide-alternatives button,
+.stellar-guide-view-controls button,
+.stellar-guide-cues button,
+.stellar-object-controls button {
+  justify-content: center;
+  min-height: 44px;
+}
+
+.stellar-guide-progress [aria-current="step"],
+.stellar-guide-alternatives [aria-pressed="true"],
+.stellar-guide-cues [aria-current="true"],
+.stellar-object-controls [aria-pressed="true"] {
+  color: #fce7bc;
+  background: #292833;
+  border-color: #ba9f68;
+}
+
+.stellar-guide-caption {
+  margin-block: 12px;
+}
+
+.stellar-guide-caption h4 {
+  margin: 0;
+  color: var(--text);
+  font-size: clamp(17px, 2vw, 22px);
+}
+
+.stellar-guide-caption p,
+.stellar-guide-object-notes p,
+.stellar-guide-transcript p {
+  max-width: 70ch;
+  margin: 5px 0;
+  line-height: 1.65;
+}
+
+.stellar-guide-caption .fine {
+  color: var(--muted);
+}
+
+.stellar-guide-controls,
+.stellar-guide-alternatives,
+.stellar-guide-cues,
+.stellar-object-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.stellar-guide-voice-status {
+  min-height: 1.55em;
+  margin: 4px 0;
+}
+
+.stellar-guide-scene,
+.stellar-object-figure,
+.stellar-object-eye-demo {
+  margin: 0;
+}
+
+.stellar-guide-scene > canvas {
+  border-radius: 8px;
+}
+
+.stellar-guide-scene canvas:focus-visible {
+  outline: 2px solid #e1c489;
+  outline-offset: -2px;
+}
+
+.stellar-guide-scene figcaption {
+  margin: 5px 0;
+}
+
+.stellar-guide-alternatives {
+  margin-bottom: 10px;
+}
+
+.stellar-guide-cue-note {
+  margin: 7px 0 9px;
+  color: #d4e2f3;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.stellar-guide-screen[data-view="compare"] {
+  display: grid;
+  grid-template-columns: minmax(0, 1.17fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 12px;
+}
+
+.stellar-guide-screen > div {
+  min-width: 0;
+}
+
+.stellar-object-view {
+  padding: 12px;
+  border: 1px solid var(--edge);
+  border-radius: 9px;
+  background: #0e1828;
+}
+
+.stellar-object-view > .stellar-object-controls {
+  display: none;
+}
+
+.stellar-object-heading {
+  margin: 0 0 8px;
+  font-size: 17px;
+}
+
+.stellar-object-frame {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--edge);
+  border-radius: 6px;
+}
+
+.stellar-object-frame > img,
+.stellar-object-cloud-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.stellar-object-pin {
+  position: absolute;
+  width: 13px;
+  height: 13px;
+  border: 1px solid #ffe1a7;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 0 1px #0d1723;
+}
+
+.stellar-object-pin-area {
+  width: min(15%, 65px);
+  height: auto;
+  aspect-ratio: 1;
+  border-style: dashed;
+}
+
+.stellar-object-pin > span,
+.stellar-object-point > span {
+  position: absolute;
+  top: 50%;
+  left: calc(100% + 4px);
+  padding: 1px 5px;
+  transform: translateY(-50%);
+  border-radius: 4px;
+  background: #111826e8;
+  color: #ffecc4;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.stellar-object-pin[data-label-side="left"] > span {
+  right: calc(100% + 4px);
+  left: auto;
+}
+
+.stellar-object-notes {
+  color: #bfcee0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.stellar-object-notes p {
+  margin: 5px 0;
+}
+
+.stellar-object-point {
+  position: absolute;
+  width: var(--stellar-point-size, 10px);
+  height: var(--stellar-point-size, 10px);
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: #ebf5ff;
+  box-shadow: 0 0 11px #a8c8fa8c;
+}
+
+.stellar-object-chart {
+  position: relative;
+  min-height: 152px;
+  overflow: hidden;
+  border: 1px solid var(--edge);
+  border-radius: 7px;
+  background: #091422;
+}
+
+.stellar-object-controls {
+  margin-bottom: 8px;
+}
+
+.stellar-object-angle-chart {
+  min-height: 0;
+  padding: 12px;
+}
+
+.stellar-object-angle-row + .stellar-object-angle-row {
+  margin-top: 12px;
+}
+
+.stellar-object-angle-row p {
+  margin: 0 0 5px;
+  font-size: 13px;
+}
+
+.stellar-object-angle-track {
+  padding-block: 5px;
+  border-inline: 1px solid #7891b5;
+}
+
+.stellar-object-angle-measure {
+  position: relative;
+  display: block;
+  height: 3px;
+  background: #b0caed;
+}
+
+.stellar-object-angle-stars {
+  background: #f4d088;
+}
+
+.stellar-object-angle-stars::before,
+.stellar-object-angle-stars::after {
+  position: absolute;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #fff4ce;
+  transform: translate(-50%, -50%);
+  content: "";
+}
+
+.stellar-object-angle-stars::after {
+  left: 100%;
+  width: 5px;
+  height: 5px;
+}
+
+.stellar-object-eye-sky {
+  display: grid;
+  min-height: 120px;
+  padding: 7px;
+  align-content: end;
+  border: 1px solid var(--edge);
+  border-radius: 6px;
+  background:
+    radial-gradient(ellipse 20% 22% at 52% 47%, #c4cad14d, transparent),
+    radial-gradient(circle 3px at 32% 38%, #eef5ff, transparent),
+    radial-gradient(circle 2px at 56% 61%, #d2dceb, transparent),
+    radial-gradient(circle 2px at 70% 40%, #eff3f9, transparent),
+    #0a1019;
+}
+
+.stellar-object-eye-sky span {
+  color: #ced8e8;
+  font-size: 12px;
+}
+
+.stellar-object-band-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 9px;
+  padding: 0;
+  list-style: none;
+  font-size: 12px;
+}
+
+.stellar-object-band-legend li::before {
+  display: inline-block;
+  vertical-align: middle;
+  width: 8px;
+  height: 8px;
+  margin-right: 5px;
+  border-radius: 50%;
+  background: var(--stellar-band-color);
+  content: "";
+}
+
+.stellar-guide-transcript {
+  margin-top: 13px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.stellar-guide-transcript summary {
+  cursor: pointer;
+}
+
+.stellar-guide-object-notes h4 {
+  margin: 10px 0 0;
+  font-size: 15px;
+}
+
+.stellar-guide-object-notes .soft-button {
+  margin-top: 8px;
+}
+
+.stellar-atlas-coverage,
+.stellar-atlas-selector,
+.stellar-atlas-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+
+.stellar-atlas-coverage {
+  padding: 0;
+  margin: 0 0 14px;
+  list-style: none;
+}
+
+.stellar-atlas-coverage li {
+  padding: 4px 9px;
+  border-radius: 6px;
+  background: #172439;
+  color: #d4e2f3;
+  font-size: 13px;
+}
+
+.stellar-atlas-selector {
+  padding-block: 14px;
+  margin-top: 15px;
+  border-top: 1px solid var(--edge);
+  scroll-margin-top: 95px;
+}
+
+.stellar-atlas-selector button,
+.stellar-atlas-links a {
+  min-height: 42px;
+}
+
+.stellar-atlas-selector [aria-pressed="true"] {
+  border-color: #aa9567;
+  background: #292833;
+  color: var(--gold);
+}
+
+.stellar-atlas-context {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(14px, 3vw, 30px);
+}
+
+.stellar-atlas-overview h3 {
+  font-size: clamp(20px, 2vw, 27px);
+}
+
+.stellar-atlas-overview p,
+.stellar-atlas-targets p {
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.stellar-atlas-overview p {
+  margin: 8px 0 13px;
+}
+
+.stellar-atlas-observe strong {
+  color: var(--text);
+  margin-right: 5px;
+}
+
+.stellar-atlas-photo {
+  min-width: 0;
+  margin: 0;
+}
+
+.stellar-atlas-photo img {
+  display: block;
+  width: 100%;
+  max-height: 400px;
+  object-fit: contain;
+  border: 1px solid var(--edge);
+  border-radius: 10px;
+  background: #0c1423;
+}
+
+.stellar-atlas-photo figcaption {
+  margin-top: 5px;
+}
+
+.stellar-atlas-stars,
+.stellar-atlas-stories {
+  margin-top: 20px;
+}
+
+.stellar-atlas-stars h4,
+.stellar-atlas-stories h4 {
+  margin: 0 0 5px;
+  color: var(--text);
+  font-size: 16px;
+}
+
+.stellar-atlas-stars > p {
+  margin: 0;
+}
+
+.stellar-atlas-targets {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+  gap: 8px;
+  padding: 0;
+  margin: 9px 0 0;
+  list-style: none;
+}
+
+.stellar-atlas-targets li {
+  border: 1px solid var(--edge);
+  border-radius: 9px;
+  background: #101b2c;
+}
+
+.stellar-atlas-target {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 7px 10px;
+  min-height: 42px;
+  color: var(--gold);
+  text-align: left;
+}
+
+.stellar-atlas-target:hover {
+  background: #1b2940;
+}
+
+.stellar-atlas-targets p {
+  margin: 0;
+  padding: 0 10px 9px;
+  font-size: 13px;
+}
+
+.star-library-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.star-library-card {
+  min-height: 60px;
+  padding: 8px 10px;
+  border: 1px solid var(--edge);
+  border-radius: 9px;
+  background: #101b2c;
+  text-align: left;
+}
+
+.star-library-card:hover {
+  border-color: #84775e;
+}
+
+.star-library-card[aria-pressed="true"] {
+  border-color: #b59c65;
+  background: #292833;
+}
+
+.star-library-card[aria-pressed="true"] strong {
+  color: var(--gold);
+}
+
+.star-library-dot {
+  flex: none;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--star-color);
+  box-shadow: 0 0 12px var(--star-color);
+}
+
+.star-library-card-text {
+  min-width: 0;
+  display: grid;
+  gap: 1px;
+}
+
+.star-library-card strong {
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.star-library-card small {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.star-library-detail {
+  min-width: 0;
+  background:
+    radial-gradient(ellipse at 0 0, #1c2b42 0, #101a2a 54%);
+}
+
+.star-library-heading {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.star-library-heading h2 {
+  color: #f5e8d3;
+  font: 600 clamp(26px, 4vw, 42px)/1.25 var(--serif);
+}
+
+.star-library-heading p {
+  color: var(--muted);
+}
+
+.star-library-heading .star-library-dot {
+  width: 12px;
+  height: 12px;
+  margin-inline: 5px;
+  box-shadow: 0 0 20px var(--star-color);
+}
+
+.star-library-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 28px;
+  margin: 20px 0;
+  padding: 13px 0;
+  border-block: 1px solid var(--edge);
+}
+
+.star-library-stats dt {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.star-library-stats dd {
+  margin: 2px 0 0;
+  color: #f5e8d3;
+  font-weight: 600;
+}
+
+.star-library-summary,
+.star-library-section p {
+  max-width: 62ch;
+  line-height: 1.8;
+}
+
+.star-library-section {
+  margin-top: 17px;
+}
+
+.star-library-section h3 {
+  margin-bottom: 4px;
+  font-size: 15px;
+}
+
+.star-library-section p {
+  color: var(--muted);
+}
+
+.star-library-actions,
+.star-library-sources {
+  margin-top: 16px;
+}
+
+.star-library-sources {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.star-library-sources ul {
+  margin: 7px 0 0;
+  padding-left: 21px;
+}
+
+.star-library-sources a {
+  color: var(--gold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.star-insight {
+  display: grid;
+  gap: 14px;
+}
+
+.star-insight-summary {
+  display: grid;
+  gap: 5px;
+}
+
+.star-insight-summary h3,
+.star-insight-summary p,
+.star-insight-content p {
+  margin: 0;
+}
+
+.star-insight-summary h3 {
+  color: var(--text);
+  font-size: 21px;
+}
+
+.star-insight-meta,
+.star-insight-origin,
+.star-insight-status {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.star-insight-description,
+.star-insight-content {
+  line-height: 1.65;
+}
+
+.star-insight-actions {
+  display: grid;
+  gap: 6px;
+}
+
+.star-insight-section {
+  min-width: 0;
+  border: 1px solid var(--edge);
+  border-radius: 9px;
+  background: #101a29;
+}
+
+.star-insight-section > summary {
+  min-height: 44px;
+  padding: 10px 13px;
+  color: var(--text);
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.star-insight-section > summary::marker {
+  color: var(--gold);
+}
+
+.star-insight-section[open] > summary,
+.star-insight-section > summary:hover,
+.star-insight-list a {
+  color: var(--gold);
+}
+
+.star-insight-content {
+  display: grid;
+  justify-items: start;
+  gap: 9px;
+  padding: 0 13px 13px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.star-insight-list {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding-left: 18px;
+}
+
+.star-insight-list a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.photo-recognition {
+  margin: 0 0 16px;
+}
+
+.photo-recognition-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.photo-recognition-actions button,
+.photo-recognition-inspect {
+  min-height: 44px;
+}
+
+.photo-recognition-examples label {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.photo-recognition-examples select {
+  min-height: 44px;
+  max-width: 100%;
+}
+
+.photo-recognition-status {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  scroll-margin-top: 98px;
+}
+
+.photo-recognition-result:not([hidden]) {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.photo-recognition-figure {
+  min-width: 0;
+  margin: 0;
+}
+
+.photo-recognition-frame {
+  position: relative;
+  width: min(100%, calc(54svh * var(--photo-ratio, 1.5)));
+  overflow: hidden;
+  border: 1px solid var(--edge);
+  border-radius: 9px;
+  background: #0b1421;
+}
+
+.photo-recognition-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  image-orientation: from-image;
+}
+
+.photo-recognition-markers {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.photo-recognition-mark {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  transform: translate(-50%, -50%);
+  border: 1px solid #f1d69f;
+  border-radius: 50%;
+  background: #10203350;
+  color: #fff2cf;
+  pointer-events: auto;
+}
+
+.photo-recognition-mark[aria-pressed="true"] {
+  z-index: 1;
+  border: 2px solid #fff2cf;
+  box-shadow: 0 0 0 3px #102033b0, 0 0 14px #eabc6e80;
+}
+
+.photo-recognition-mark span {
+  position: absolute;
+  left: calc(100% + 4px);
+  padding: 2px 5px;
+  border-radius: 4px;
+  background: #090e1bea;
+  font-size: clamp(10px, 2.7vw, 13px);
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.photo-recognition-mark[data-label-side="left"] span {
+  right: calc(100% + 4px);
+  left: auto;
+}
+
+.photo-recognition-insight:not(:empty) {
+  padding: 14px;
+  border: 1px solid var(--edge);
+  border-radius: 9px;
+  background: #131e2e;
+}
+
+.photo-recognition-credit {
+  margin: 6px 0 0;
+}
+
+.photo-recognition-context {
+  display: grid;
+  justify-items: stretch;
+  align-content: start;
+  gap: 8px;
+}
+
+.photo-recognition-context:not(:has(> :not([hidden]))) {
+  display: none;
+}
+
+.photo-recognition-retry {
+  padding: 14px;
+  border: 1px solid var(--edge);
+  border-radius: 9px;
+  background: #131e2e;
+}
+
+.photo-recognition-retry h3 {
+  margin: 0;
+}
+
+.photo-recognition-retry p,
+.photo-recognition-candidates {
+  margin: 8px 0 0;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.photo-recognition-candidates:empty {
+  display: none;
+}
+
+.photo-recognition-candidates {
+  padding-inline-start: 19px;
+}
+
+.photo-recognition-candidates li + li {
+  margin-top: 6px;
+}
+
+.photo-recognition-candidates strong {
+  color: var(--text);
+}
+
+.photo-recognition-fallback:not([hidden]) {
+  display: inline-flex;
+  min-height: 44px;
+  margin-top: 10px;
+}
+
+.photo-recognition-atlas {
+  margin-top: 10px;
+}
+
+@media (min-width: 840px) {
+  .photo-recognition-result:has(.photo-recognition-context > :not([hidden])) {
+    grid-template-columns: minmax(0, 1.35fr) minmax(300px, 1fr);
+  }
+}
+
+@media (max-width: 680px) {
+  .stellar-atlas-context {
+    grid-template-columns: 1fr;
+  }
+  .stellar-guide-progress {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .stellar-guide-screen[data-view="compare"] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .stellar-guide-screen[data-view="compare"] .stellar-guide-visual {
+    display: none;
+  }
+
+  .photo-recognition-frame {
+    width: min(100%, calc(46svh * var(--photo-ratio, 1.5)));
+  }
+
+  .star-library {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .star-library-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 5px;
+  }
+  .star-library-directory {
+    padding: 10px;
+  }
+  .star-library-directory h2 {
+    margin: 0 2px 8px;
+    font-size: 16px;
+  }
+  .star-library-card {
+    min-height: 40px;
+    padding: 5px 7px;
+    gap: 5px;
+  }
+  .star-library-card small {
+    display: none;
+  }
+}

@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#0a101b" />
+    <meta
+      name="description"
+      content="从真实地点与时间出发，认识星星、听月亮故事，安静看星空或拍照，留下自己的观察与感受。"
+    />
+    <title>星野手记 · 城市观星指南</title>
+    <link rel="icon" href="data:," />
+    <link rel="manifest" href="./calendar.webmanifest" />
+    <link rel="apple-touch-icon" href="./assets/xingye-icon-192.png" />
+    <link rel="stylesheet" href="./calendar-reminders.css" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./observatory.css" />
+    <link rel="stylesheet" href="./phone-sky.css" />
+    <link rel="stylesheet" href="./tour.css" />
+    <link rel="stylesheet" href="./tour-saturn-rings.css" />
+    <link rel="stylesheet" href="./tour-outer-planets.css" />
+    <link rel="stylesheet" href="./star-library.css?v=learn-visuals" />
+    <link rel="stylesheet" href="./room-experience.css" />
+    <link rel="stylesheet" href="./season-library.css" />
+    <link rel="stylesheet" href="./solar-library.css?v=learn-visuals" />
+    <link rel="stylesheet" href="./constellation-library.css" />
+    <link rel="stylesheet" href="./scale-lesson.css" />
+    <link rel="stylesheet" href="./scale-overview.css" />
+    <link rel="stylesheet" href="./object-explorer.css" />
+    <link rel="stylesheet" href="./site-welcome.css" />
+    <link rel="stylesheet" href="./product-overview.css" />
+    <link rel="stylesheet" href="./tonight-panel.css" />
+    <link rel="stylesheet" href="./sky-calendar.css" />
+    <link rel="stylesheet" href="./sky-calendar-preview.css" />
+    <link rel="stylesheet" href="./betelgeuse-motion-scene.css" />
+    <link rel="stylesheet" href="./betelgeuse-motion.css" />
+    <link rel="stylesheet" href="./sky-motion-compare-scene.css" />
+    <link rel="stylesheet" href="./sky-motion-orbit-scene.css" />
+    <link rel="stylesheet" href="./sky-motion-compare.css" />
+    <link rel="stylesheet" href="./geminids-rehearsal.css" />
+    <link rel="stylesheet" href="./module-voice.css" />
+    <link rel="stylesheet" href="./galaxy-library.css" />
+    <link rel="stylesheet" href="./galaxy-overview-library.css" />
+    <link rel="stylesheet" href="./north-library.css" />
+    <link rel="stylesheet" href="./story-library.css" />
+    <link rel="stylesheet" href="./orion-scorpius.css" />
+    <link rel="stylesheet" href="./qixi-story.css" />
+    <link rel="stylesheet" href="./matariki-story.css" />
+    <link rel="stylesheet" href="./emu-story.css" />
+    <link rel="stylesheet" href="./observing-red.css" />
+    <link rel="stylesheet" href="./sky-values-scene.css" />
+    <link rel="stylesheet" href="./sky-values.css" />
+    <link rel="stylesheet" href="./moon-feelings-scene.css" />
+    <link rel="stylesheet" href="./moon-feelings.css" />
+    <link rel="stylesheet" href="./libai-immersive.css" />
+    <link rel="stylesheet" href="./libai-typography.css" />
+    <script defer src="./vendor/astronomy.browser.min.js"></script>
+    <script defer src="./vendor/lucide.min.js"></script>
+    <script type="module" src="./app.js?v=field-red-mobile"></script>
+  <link rel="canonical" href="https://yydshly.github.io/20261104_codex_project/city-sky-guide/" />
+    <meta property="og:title" content="星野手记 · 认识天空，留下自己的经历" />
+    <meta property="og:description" content="从真实地点与时间出发，认识星星、听月亮故事，安静看星空或拍照，留下自己的观察与感受。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://yydshly.github.io/20261104_codex_project/city-sky-guide/assets/product/three-directions-20261130-preview.jpg" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="shell top-inner">
+        <a class="brand" href="#welcome" aria-label="星野手记首页"
+          ><span class="brandmark">✧</span>星野手记</a
+        >
+        <nav aria-label="主导航">
+          <a href="#tour"><i data-lucide="sparkles"></i>星空导览</a
+          ><a href="#sky"><i data-lucide="orbit"></i>观星台</a
+          ><a href="#learn"><i data-lucide="book-open"></i>星图学堂</a
+          ><a href="#values"><i data-lucide="heart"></i>天空与我们</a
+          ><a href="#journal"><i data-lucide="notebook-pen"></i>观测手记</a>
+        </nav>
+        <div class="top-tools">
+          <div id="module-voice" hidden></div>
+          <button
+            class="iconbtn helpbtn"
+            id="help"
+            title="如何读图与数据来源"
+            aria-label="如何读图与数据来源"
+          >
+            <i data-lucide="circle-help"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="shell">
+      <section class="page" id="site-welcome" hidden></section>
+      <section id="sky" class="page">
+        <section class="panel field-plan betelgeuse-task" id="betelgeuse-task" aria-labelledby="betelgeuse-title" hidden>
+          <div class="field-plan-copy">
+            <h2 id="betelgeuse-title"></h2>
+            <p id="betelgeuse-sky"></p>
+            <p id="betelgeuse-weather" aria-live="polite"></p>
+            <p id="betelgeuse-location" aria-live="polite"></p>
+          </div>
+          <div class="tonight-actions">
+            <button class="soft-button" id="betelgeuse-use-position" type="button">使用当前位置</button>
+            <button class="soft-button" id="betelgeuse-change-city" type="button">换城市</button>
+            <button class="soft-button" id="betelgeuse-aim" type="button">对准参宿四</button>
+            <a class="gold-button" id="betelgeuse-practice" href="#sky/practice/betelgeuse">在星图里练一遍</a>
+            <a class="soft-button" id="betelgeuse-tonight" href="#sky/tonight/betelgeuse" hidden>看我这里今晚的星空</a>
+            <button class="soft-button" id="betelgeuse-field" type="button" hidden>到现场找参宿四</button>
+            <a class="soft-button" id="betelgeuse-photo" href="#learn/photo">用照片识别</a>
+            <a class="soft-button" href="#learn/stars/motion">看参宿四一晚怎么移动</a>
+            <a class="soft-button" href="#room/betelgeuse">房间星空试听</a>
+          </div>
+        </section>
+        <div class="dashboard">
+          <article class="sky-stage" id="sky-stage" aria-label="三维观星台">
+            <div class="map-wrap panorama">
+              <canvas id="sky-backdrop" aria-hidden="true"></canvas>
+              <canvas
+                id="sky-map"
+                tabindex="0"
+                aria-label="三维星空。拖动或使用方向键环视，滚轮、双指或加减键缩放，轻点星星查看。"
+              ></canvas>
+              <div id="tour-cut" aria-hidden="true"></div>
+              <div id="tour-hud" class="tour-hud" hidden>
+                <span class="tour-location"><i data-lucide="map-pin"></i><span id="tour-place"></span></span>
+                <button id="tour-recenter" type="button" title="回到讲解视角">
+                  <i data-lucide="scan"></i><span>回到讲解视角</span>
+                </button>
+              </div>
+              <aside id="tour-comparison" class="tour-comparison" aria-labelledby="tour-compare-title" hidden>
+                <p id="tour-compare-title"></p>
+                <div id="tour-compare-first" class="tour-compare-row"><strong></strong><small></small></div>
+                <div id="tour-compare-second" class="tour-compare-row"><strong></strong><small></small></div>
+                <div id="tour-compare-third" class="tour-compare-row" hidden><strong></strong><small></small></div>
+              </aside>
+              <div class="tour-diagram" id="tour-solar" hidden>
+                <canvas id="tour-moon-canvas" role="img" aria-label="日地月相对位置与月相示意"></canvas>
+                <div><strong id="tour-moon-phase"></strong><span id="tour-moon-fraction"></span></div>
+              </div>
+              <div class="tour-diagram" id="tour-scale" hidden>
+                <canvas id="tour-scale-canvas" role="img" aria-label="从日地距离到仙女座星系的尺度示意"></canvas>
+                <div><strong id="tour-scale-label"></strong><span id="tour-scale-distance"></span></div>
+              </div>
+              <header class="sky-hud">
+                <div class="sky-place">
+                  <h1 id="sky-heading">北京的夜空</h1>
+                  <p class="hud-coords">
+                    <i data-lucide="map-pin"></i><span id="coords"></span>
+                  </p>
+                </div>
+                <div class="sky-controls">
+                  <button class="control" id="city-open" aria-label="选择城市">
+                    <i data-lucide="map-pin"></i
+                    ><span id="city-name">北京</span>
+                  </button>
+                  <label class="control date"
+                    ><input
+                      type="date"
+                      id="day"
+                      aria-label="观测日期"
+                      min="1900-01-01"
+                      max="2100-12-31"
+                  /></label>
+                  <button class="control" id="sky-weather-open" type="button" aria-haspopup="dialog">
+                    <span class="sky-weather-readout">
+                      <strong class="sky-weather-cloud">云量待定</strong>
+                      <span class="sky-weather-tonight">今晚观星</span>
+                    </span>
+                    <span class="sky-weather-cta">近四晚预报 <span aria-hidden="true">›</span></span>
+                  </button>
+                  <a class="control" id="sky-calendar-open" href="#calendar" data-calendar-preview aria-haspopup="dialog">
+                    <i data-lucide="calendar-days" aria-hidden="true"></i><span>天象日历</span>
+                  </a>
+                  <button class="control" id="find-star">
+                    <i data-lucide="search"></i><span>找星</span>
+                  </button>
+                  <details class="layers">
+                    <summary class="control">
+                      <i data-lucide="layers-3"></i><span>图层</span>
+                    </summary>
+                    <div>
+                      <label
+                        ><input
+                          type="checkbox"
+                          id="lines"
+                          checked
+                        />星群连线</label
+                      >
+                      <label
+                        ><input
+                          type="checkbox"
+                          id="names"
+                          checked
+                        />亮星名称</label
+                      >
+                      <label
+                        ><input type="checkbox" id="grids" />地平坐标网</label
+                      >
+                      <label
+                        ><input
+                          type="checkbox"
+                          id="terrain"
+                          checked
+                        />示意地景</label
+                      >
+                    </div>
+                  </details>
+                  <button class="control" id="phone-sky-open" type="button" aria-haspopup="dialog">
+                    <i data-lucide="scan-line" aria-hidden="true"></i><span>举手机识星</span>
+                  </button>
+                  <a class="control" href="#learn/photo">
+                    <i data-lucide="camera" aria-hidden="true"></i><span>拍照识星</span>
+                  </a>
+                  <a class="control" id="photo-result-return" href="#learn/photo" hidden>返回照片识别结果</a>
+                </div>
+              </header>
+              <div class="look-hint" id="look-hint">
+                <i data-lucide="hand"></i
+                ><span class="mouse-hint">拖动环视 · 滚轮缩放</span
+                ><span class="touch-hint">单指环视 · 双指缩放</span>
+              </div>
+              <div class="view-deck">
+                <div class="sky-target">
+                  <button id="target-details" class="target-details">
+                    <span id="target-name"></span><small id="target-position"></small>
+                  </button>
+                  <button id="center-target" aria-label="转向选中天体" title="转向选中天体">
+                    <i data-lucide="locate-fixed"></i>
+                  </button>
+                </div>
+                <div class="bearing">
+                  <div class="compass-scale" aria-hidden="true">
+                    <div class="compass-ticks" id="compass-ticks"></div>
+                  </div>
+                  <div class="bearing-numbers">
+                    <strong id="view-heading"></strong><span id="view-alt"></span>
+                  </div>
+                </div>
+                <div class="view-tools">
+                  <button
+                    id="zoom-out"
+                    aria-label="缩小视野中的天体"
+                    title="缩小"
+                  >
+                    <i data-lucide="minus"></i></button
+                  ><output id="view-fov" aria-label="垂直视场角"></output
+                  ><button
+                    id="zoom-in"
+                    aria-label="放大视野中的天体"
+                    title="放大"
+                  >
+                    <i data-lucide="plus"></i>
+                  </button>
+                  <span class="divider"></span
+                  ><button id="clean-sky" aria-label="纯净观星" title="纯净观星">
+                    <i data-lucide="eye"></i><span>纯净</span>
+                  </button>
+                  <button class="observing-red-toggle" id="sky-red" type="button" data-observing-red-toggle
+                    aria-label="红光模式" aria-pressed="false" title="红光模式">
+                    <i data-lucide="sun-dim" aria-hidden="true"></i><span>红光</span>
+                  </button>
+                  <button
+                    id="full-sky"
+                    aria-label="全屏观星"
+                    title="全屏观星"
+                    aria-pressed="false"
+                  >
+                    <i data-lucide="maximize"></i>
+                  </button>
+                </div>
+              </div>
+              <button id="restore-sky" hidden>
+                <i data-lucide="eye-off"></i> 显示控件
+              </button>
+            </div>
+            <section id="tour-panel" class="tour-panel" aria-label="星空导览" hidden>
+              <div class="tour-story">
+                <h1 id="tour-title" aria-live="polite" tabindex="-1"></h1>
+                <p id="tour-caption"></p>
+              </div>
+              <div class="tour-journey">
+                <div id="tour-chapters" class="tour-chapters" aria-label="导览章节"></div>
+                <div class="tour-actions">
+                  <button id="tour-speak" type="button" data-playback="ready">
+                    <i data-lucide="play" aria-hidden="true"></i>
+                    <i data-lucide="pause" aria-hidden="true"></i>
+                    <span>开始完整导览</span>
+                  </button>
+                  <a id="tour-local" href="#sky" hidden>看我所在城市的天空 <i data-lucide="arrow-right"></i></a>
+                  <a id="tour-more" class="soft-button" href="#learn/stars" hidden>查亮星</a>
+                  <a id="tour-return-solar" class="soft-button" href="#learn/solar" hidden>返回太阳系</a>
+                </div>
+                <p id="tour-audio-status" role="status"></p>
+                <div class="tour-calendar-link" id="tour-calendar-link"><a href="#calendar/geminids" data-calendar-preview aria-haspopup="dialog"><i data-lucide="sparkles" aria-hidden="true"></i>双子座流星雨预演 <span aria-hidden="true">›</span></a><small>先看当地观测条件，再决定是否进入语音导览。</small></div>
+                <audio id="tour-audio" preload="none"></audio>
+              </div>
+            </section>
+            <div id="constellation-sky-info" class="constellation-sky-info" hidden>
+              <strong id="constellation-sky-name"></strong>
+              <span id="constellation-sky-position"></span>
+              <button id="center-constellation" type="button">对准天区</button>
+              <a id="constellation-sky-back" href="#learn/constellations">读星座图鉴</a>
+              <a href="#sky">隐藏天区边界</a>
+            </div>
+            <div class="time-box">
+              <div class="time-main">
+                <button id="play-time" aria-label="播放时间" title="播放时间">
+                  <i data-lucide="play"></i>
+                </button>
+                <label for="hour">
+                  <strong id="clock"></strong><small id="time-status">北京时间</small>
+                </label>
+                <button id="now" class="subtle">回到此刻</button>
+              </div>
+              <input
+                type="range"
+                min="0"
+                max="1439"
+                step="1"
+                id="hour"
+                aria-label="调整观测时间"
+                title="高亮时段的太阳低于地平线 12°，天空较暗"
+              />
+              <div class="ticks">
+                <span>00:00</span><span>06:00</span><span>12:00</span
+                ><span>18:00</span><span>24:00</span>
+              </div>
+            </div>
+            <aside class="tonight-note" id="tonight-observation" aria-label="今晚认一颗星" hidden>
+              <div><strong id="tonight-sky-title"></strong><p id="tonight-sky-description"></p></div>
+              <div class="tonight-actions">
+                <button class="soft-button" type="button" id="tonight-jump" hidden></button>
+                <button class="soft-button" type="button" id="tonight-listen" hidden>听找星提示</button>
+                <button class="soft-button" type="button" id="tonight-save-plan" hidden>保存观星计划</button>
+                <button class="gold-button" type="button" id="tonight-field-start" hidden>现场找这颗星</button>
+              </div>
+            </aside>
+          </article>
+          <aside class="panel guide" id="observation-guide">
+            <div class="panel-head">
+              <div class="with-icon">
+                <i data-lucide="compass"></i>
+                <h2>观测指南</h2>
+                <span id="map-caption"></span>
+              </div>
+            </div>
+            <div class="guide-body">
+              <div class="obj-tag" id="obj-type"></div>
+              <h3 id="obj-name"></h3>
+              <p id="obj-en" lang="en"></p>
+              <div class="stats">
+                <div><small>朝向</small><b id="obj-dir"></b></div>
+                <div><small>仰角</small><b id="obj-alt"></b></div>
+                <div><small>视星等</small><b id="obj-mag"></b></div>
+              </div>
+              <p id="obj-tip"></p>
+              <button class="soft-button" id="object-details" type="button">查看天体介绍</button>
+              <button class="gold-button" id="save-open">
+                <i data-lucide="notebook-pen"></i>记录这次观测
+              </button>
+              <a class="soft-button" href="#learn/north">学用星星找北 →</a>
+              <a class="soft-button" href="#learn/stars/atlas">按天区认星</a>
+              <div class="list-title">也在地平线以上</div>
+              <div id="recommend"></div>
+            </div>
+          </aside>
+        </div>
+        <div class="section-head">
+          <h2>继续探索</h2>
+          <a href="#learn">进入学堂 <i data-lucide="book-open"></i></a>
+        </div>
+        <div class="explore" id="explore"></div>
+      </section>
+      <section id="learn" class="page" hidden>
+        <div id="learn-overview">
+          <div class="intro learn-heading">
+            <div>
+              <h1>星图学堂</h1>
+              <p>学会读星图，在你所在的城市找到第一颗星。</p>
+            </div>
+            <div id="learn-overview-voice"></div>
+          </div>
+          <section class="panel learn-betelgeuse-entry" id="learn-betelgeuse-entry" aria-labelledby="learn-betelgeuse-title">
+            <div class="learn-betelgeuse-copy">
+              <h2 id="learn-betelgeuse-title">第一次认星 · 参宿四</h2>
+              <p>从银河系回到猎户座，认出那颗橙红色的亮星，再看今晚该往哪边找。</p>
+              <div class="learn-betelgeuse-actions">
+                <a class="gold-button" href="#learn/stars/atlas/start"><i data-lucide="play" aria-hidden="true"></i>开始参宿四引导</a>
+                <a class="soft-button" href="#sky/practice/betelgeuse">先在星图里练习</a>
+                <a class="soft-button" href="#learn/stars/motion">拖时间看参宿四怎么移</a>
+              </div>
+            </div>
+            <figure class="learn-orion-photo" id="learn-orion-photo">
+              <img src="./assets/photo-orion.webp" alt="猎户座实拍，斜排的三颗亮星组成猎户座腰带。" width="1400" height="1400" decoding="async" loading="lazy" />
+              <figcaption>猎户座实拍 · 裁切 · <a href="https://noirlab.edu/public/images/orion/">E. Slawik/NOIRLab/NSF/AURA/M. Zamani</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
+            </figure>
+            <div class="learn-intro-scene" id="learn-intro-scene" role="region" aria-label="学堂引导画面" hidden></div>
+          </section>
+          <section class="learn-topic-directory" aria-labelledby="learn-topics-title">
+            <h2 id="learn-topics-title">按主题学习</h2>
+            <div class="learn-topic-grid">
+              <section class="panel learn-topic-group" aria-labelledby="learn-sky-topics">
+                <h3 id="learn-sky-topics"><i data-lucide="compass" aria-hidden="true"></i>看懂夜空</h3>
+                <ul>
+                  <li><a href="#learn/intro" data-learn-topic="intro">读懂星图</a></li>
+                  <li><a href="#learn/earth" data-learn-topic="earth">地球与城市</a></li>
+                  <li><a href="#learn/seasons" data-learn-topic="seasons">四季星空</a></li>
+                  <li><a href="#learn/north" data-learn-topic="north">用星星找北</a></li>
+                  <li><a href="#calendar/geminids" data-calendar-preview aria-haspopup="dialog">流星雨怎么看<span class="cal-topic-note">跟着星图认辐射点</span></a></li>
+                </ul>
+              </section>
+              <section class="panel learn-topic-group" aria-labelledby="learn-object-topics">
+                <h3 id="learn-object-topics"><i data-lucide="orbit" aria-hidden="true"></i>认识天体与尺度</h3>
+                <ul>
+                  <li><a href="#learn/constellations" data-learn-topic="constellations">星座图鉴</a></li>
+                  <li><a href="#learn/stars" data-learn-topic="stars">亮星图鉴</a></li>
+                  <li><a href="#learn/solar" data-learn-topic="solar">月球与行星</a></li>
+                  <li><a href="#learn/scale" data-learn-topic="scale">宇宙有多大</a></li>
+                  <li><a href="#learn/galaxies" data-learn-topic="galaxies">星系发现史</a></li>
+                </ul>
+              </section>
+              <section class="panel learn-topic-group" aria-labelledby="learn-story-topics">
+                <h3 id="learn-story-topics"><i data-lucide="book-open" aria-hidden="true"></i>故事与实践</h3>
+                <ul>
+                  <li><a href="#learn/stories" data-learn-topic="stories">星空故事</a></li>
+                  <li><a href="#values">天空与我们<span class="cal-topic-note">生活、情感、文化与探索</span></a></li>
+                  <li><a href="#learn/photo" data-learn-topic="photo">照片识星</a></li>
+                </ul>
+              </section>
+            </div>
+          </section>
+        </div>
+        <div class="learn-lesson-toolbar" id="learn-lesson-toolbar" hidden>
+          <div class="learn-breadcrumb" role="navigation" aria-label="学堂路径">
+            <a href="#learn"><i data-lucide="arrow-left" aria-hidden="true"></i>学堂目录</a>
+            <h1 id="learn-topic-name" aria-current="page"></h1>
+          </div>
+          <div id="learn-lesson-voice"></div>
+        </div>
+        <div id="lesson" hidden></div>
+      </section>
+      <section id="room" class="page" aria-label="房间星空" hidden></section>
+      <section id="calendar" class="page" aria-label="天象日历" hidden></section>
+      <section id="values" class="page" aria-label="天空与我们" hidden></section>
+      <section id="journal" class="page" hidden>
+        <div class="intro">
+          <div>
+            <div class="overline"><span class="gold-rule"></span>我的夜空</div>
+            <h1>观测手记</h1>
+            <p>在这台设备上，留住你亲自遇见的星空。</p>
+          </div>
+          <button id="journal-new" class="gold-button">
+            <i data-lucide="plus"></i>新建观测记录
+          </button>
+        </div>
+        <div id="entries"></div>
+      </section>
+      <footer>
+        <span>✧ 星野手记</span><button id="sources">读图说明与数据来源</button>
+      </footer>
+    </main>
+    <dialog id="calendar-preview-dialog" aria-labelledby="calendar-preview-title">
+      <header class="cal-preview-head">
+        <h2 id="calendar-preview-title">天象日历</h2>
+        <button class="cal-preview-close" type="button" autofocus><i data-lucide="x" aria-hidden="true"></i>关闭</button>
+      </header>
+      <div class="cal-preview-body"></div>
+    </dialog>
+    <dialog id="dialog">
+      <div class="dialog-head">
+        <h2 id="dialog-title"></h2>
+        <button aria-label="关闭" id="close-dialog" class="iconbtn">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <div id="dialog-body"></div>
+    </dialog>
+    <dialog id="phone-sky" class="phone-sky" aria-labelledby="phone-sky-title">
+      <header class="phone-sky-header">
+        <h2 id="phone-sky-title">举手机识星</h2>
+        <div class="observing-red-header-actions">
+          <button class="soft-button observing-red-toggle" id="phone-sky-red" type="button" data-observing-red-toggle
+            aria-label="红光模式" aria-pressed="false">红光</button>
+          <button class="iconbtn" id="phone-sky-close" type="button" aria-label="关闭识星" autofocus>
+            <i data-lucide="x" aria-hidden="true"></i>
+          </button>
+        </div>
+      </header>
+      <div class="observing-red-prompt" id="phone-sky-red-prompt" hidden>
+        <p id="phone-sky-red-tip">在暗处找星或等流星时，暗红屏能减轻亮屏对夜视的干扰。先调低手机亮度，查完方向就抬头。</p>
+        <div class="observing-red-prompt-actions">
+          <button class="soft-button" id="phone-sky-enable-red" type="button">开启红光</button>
+          <button class="soft-button" id="phone-sky-dismiss-red" type="button">暂不开</button>
+        </div>
+      </div>
+      <p class="observing-red-context" id="phone-sky-red-context" hidden>红光已开启。暗处观星时，调低手机亮度，看完方位就抬头，让眼睛继续适应黑暗。</p>
+      <div class="phone-sky-location">
+        <p id="phone-sky-place">使用当前时刻</p>
+        <button class="soft-button" id="phone-sky-position" type="button">
+          <i data-lucide="map-pin" aria-hidden="true"></i>使用当前位置
+        </button>
+      </div>
+      <div class="phone-sky-plan" id="phone-sky-plan" hidden>
+        <div class="phone-sky-plan-copy">
+          <p>现场目标 · <strong id="phone-sky-plan-name"></strong></p>
+          <p class="phone-sky-target-pointing" id="phone-sky-target-pointing" hidden>
+            <span id="phone-sky-target-bearing"></span>
+            <span id="phone-sky-target-elevation"></span>
+          </p>
+        </div>
+        <button class="gold-button" id="phone-sky-record" type="button">记录现场结果</button>
+      </div>
+      <div id="phone-sky-stage" class="phone-sky-stage" tabindex="0" role="group"
+        aria-label="识星取景，星图模式可拖动或用方向键环视">
+        <video id="phone-sky-video" autoplay muted playsinline hidden></video>
+        <canvas id="phone-sky-map" aria-hidden="true"></canvas>
+        <div class="phone-sky-reticle" aria-hidden="true"></div>
+        <div id="phone-sky-marks" role="group" aria-label="取景内的天体"></div>
+        <div class="phone-sky-readout">
+          <p id="phone-sky-mode">星图推算</p>
+          <p id="phone-sky-heading"></p>
+        </div>
+        <p id="phone-sky-cue" aria-hidden="true" hidden></p>
+      </div>
+      <div class="phone-sky-actions" role="group" aria-label="取景控制">
+        <button class="gold-button" id="phone-sky-camera" type="button">
+          <i data-lucide="camera" aria-hidden="true"></i>开启相机
+        </button>
+        <button class="soft-button" id="phone-sky-follow" type="button">
+          <i data-lucide="compass" aria-hidden="true"></i>启用朝向
+        </button>
+        <button class="soft-button" id="phone-sky-center" type="button">查看准星附近</button>
+        <button class="soft-button" id="phone-sky-calibrate" type="button" aria-expanded="false"
+          aria-controls="phone-sky-calibration">校准朝向</button>
+        <a class="soft-button" href="#learn/photo">拍照确认</a>
+      </div>
+      <section class="phone-sky-calibration" id="phone-sky-calibration" aria-label="校准朝向" hidden>
+        <label for="phone-sky-anchor">选择一颗你已经认出的天体</label>
+        <div class="phone-sky-actions">
+          <select id="phone-sky-anchor" aria-describedby="phone-sky-align-hint"></select>
+          <button class="gold-button" id="phone-sky-align" type="button" disabled>确认校准</button>
+        </div>
+        <p id="phone-sky-align-hint" role="status"></p>
+      </section>
+      <p id="phone-sky-status" role="status"></p>
+      <section class="phone-sky-results" aria-labelledby="phone-sky-results-title">
+        <h3 id="phone-sky-results-title">准星附近的天体</h3>
+        <div id="phone-sky-candidates"></div>
+      </section>
+      <section class="phone-sky-detail" id="phone-sky-detail" aria-labelledby="phone-sky-name" hidden>
+        <h3 id="phone-sky-name"></h3>
+        <p id="phone-sky-meta"></p>
+        <p id="phone-sky-intro"></p>
+        <div id="phone-sky-insight"></div>
+        <div class="phone-sky-actions">
+          <a class="soft-button" id="phone-sky-profile" hidden>查看天体介绍</a>
+          <button class="soft-button" id="phone-sky-next" type="button">语音找下一颗</button>
+        </div>
+      </section>
+      <section class="phone-sky-guide" id="phone-sky-guide" aria-label="语音引导" hidden>
+        <p id="phone-sky-instruction"></p>
+        <div class="phone-sky-actions">
+          <button class="soft-button" id="phone-sky-speak" type="button">
+            <i data-lucide="volume-2" aria-hidden="true"></i>播放引导
+          </button>
+          <button class="soft-button" id="phone-sky-stop" type="button">
+            <i data-lucide="volume-x" aria-hidden="true"></i>停止语音
+          </button>
+        </div>
+      </section>
+    </dialog>
+    <div id="toast" role="status"></div>
+    <noscript>请启用 JavaScript 以计算星位和使用观星台。</noscript>
+  </body>
+</html>
