@@ -42,7 +42,7 @@
 | 034 | [纸墨小世界 · 从纸墨小景到故事产品](projects/034-paper-relief-lab/README.md) | [Ann Nguyen 原帖](https://x.com/ann_nnng/status/2120156122133004665) · [Paper River](https://www.bubbbly.com/paper-river) | 沿原帖、录屏和后续回复取证，逐帧观察纸墨、构图和局部互动。用溪桥、煮水、采叶与有声《悯农》检验分镜、动作和音画同步，沉淀两案例制作台、六类应用及评论和试看分析方法。 | [既有研究总图](#paper-relief-guide) | [在线研究与样片](https://yydshly.github.io/20261104_codex_project/034-paper-relief-lab/) |
 | 035 | [App 数据统计与趋势观察](projects/035-app-opportunity-radar/README.md) | [Stringers讨论起点](https://x.com/stringers_cn/status/2121445525006524627) · Apple公开接口 · [google-play-scraper](https://github.com/facundoolano/google-play-scraper) | 阶段一定位为持续采集、统计和图表展示，判断交给人。覆盖iOS中美日英与安卓美日英，保留连续榜单、评分、场景能力标签和评论证据；期间上榜池包含已离榜产品，持榜与7日评分注明有效天数，多产品曲线可勾选对比。快照含14张返回榜单、8天历史、1,808条市场观测和728条有效评论；原引导图保留并说明早期设想与当前执行的边界，公开固定快照与本机每日任务独立。 | [原引导图与阶段理解](#app-opportunity-radar-guide) | [阶段说明与统计看板](https://yydshly.github.io/20261104_codex_project/035-app-opportunity-radar/) |
 | 036 | [48 条创作资源研究](projects/036-creative-resource-research/README.md) | [48 条原帖清单](docs/036-creative-resource-research/source-list.tsv) | 研究 48 条 X 原始链接，按数字人、视频制作、3D 与 WebGL、Agent 工作流、内容玩法与变现、小游戏划分为六大模块和 25 个小模块。逐条对照原作、技术做法和适用条件，把可以借用的步骤、效果验收和投入前要核对的条件沉淀为项目决策依据。 | [本轮研究引导图](#creative-resource-research-guide) | [在线总览与逐条分析](https://yydshly.github.io/20261104_codex_project/036-creative-resource-research/) |
-| 039 | [个人项目经验复用](projects/039-practice-to-skill/README.md) | 抖音自建 Skill 话题与个人实践 | 暂存。由换电脑、换 AI 后如何继续使用原来的做法引出，记录怎样提炼候选经验、用新任务验证收益与代价，再由本人确认是否写入工作 Skill。保留可直接复制的复盘提示，等真实案例出现时试用。 | [讨论引导图](#practice-to-skill-guide) | — |
+| 039 | [个人项目经验复用](projects/039-practice-to-skill/README.md) | 抖音自建 Skill 话题 | 暂存。换电脑或换 AI 后，之前试出来的做法怎么接着用？留了一段复盘提示，等同类任务出现时再试。 | [引导图](projects/039-practice-to-skill/README.md#引导图) | — |
 
 项目按收录顺序从 `001` 开始编号。新条目按编号追加，已分配的编号保持固定。索引摘要用一两句话写清研究对象和关注点。完成验证后，可补上一条主要发现。
 
@@ -276,14 +276,10 @@ Adam Chernick 个人制作、扩展和组合的网页 3D 实验，部分基于 T
 
 ### 暂存子项目
 
-暂时不推进但值得保留的想法，按总库编号规则新建 `projects/<编号>-<英文短名>/README.md`。在根 README 的[研究索引](#研究索引)中按编号追加一行，链接到子项目，并在摘要开头标明「暂存」。图片导览和 Web 演示暂缺时，对应栏填「—」。
+「暂存」表示这个想法值得留下，等遇到合适的任务再试。
 
-子项目 README 保留两项内容。
-
-- **问题缘起**写清是什么场景或问题引发了这个想法。
-- **可复用提示**留一段下次遇到类似任务时可直接使用的提示，写清适用条件、要做的事和验收方式。
-
-示例见 [039 · 个人项目经验复用](projects/039-practice-to-skill/README.md)。
+1. 按现有编号建子项目，在[研究索引](#研究索引)加一行，标明「暂存」，链接到子项目的 README。
+2. 在子项目 README 写清当时遇到什么问题，再留一段下次能直接用的提示。已有引导图也放在子项目里。
 
 ## Web 演示
 
@@ -574,13 +570,3 @@ Adam Chernick 个人制作、扩展和组合的网页 3D 实验，部分基于 T
 ![48 条创作资源研究引导图，含六大模块、25 个小模块、全部原编号及核心价值](docs/036-creative-resource-research/summaries/research-overview.png)
 
 [在线资料总览](https://yydshly.github.io/20261104_codex_project/036-creative-resource-research/#overview) · [完整研究摘要](projects/036-creative-resource-research/README.md) · [原始链接清单](docs/036-creative-resource-research/source-list.tsv)
-
-<a id="practice-to-skill-guide"></a>
-
-### 039 · 个人项目经验复用
-
-从换电脑、换 AI 后如何继续用自己的做法出发，记录一次项目里的判断怎样经过复盘、新样本验证和本人确认，成为下一次任务可以调用的规则。暂存这套办法，等有明确成品和反馈的同类任务再试一条。
-
-![个人项目经验复用引导图，说明讨论缘起、价值判断、复盘与采纳流程、存放位置及迁移场景](projects/039-practice-to-skill/assets/research-overview.png)
-
-[讨论记录与复盘提示](projects/039-practice-to-skill/README.md)
