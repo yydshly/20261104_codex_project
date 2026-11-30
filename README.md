@@ -44,6 +44,7 @@
 | 036 | [48 条创作资源研究](projects/036-creative-resource-research/README.md) | [48 条原帖清单](docs/036-creative-resource-research/source-list.tsv) | 研究 48 条 X 原始链接，按数字人、视频制作、3D 与 WebGL、Agent 工作流、内容玩法与变现、小游戏划分为六大模块和 25 个小模块。逐条对照原作、技术做法和适用条件，把可以借用的步骤、效果验收和投入前要核对的条件沉淀为项目决策依据。 | [本轮研究引导图](#creative-resource-research-guide) | [在线总览与逐条分析](https://yydshly.github.io/20261104_codex_project/036-creative-resource-research/) |
 | 039 | [个人项目经验复用](projects/039-practice-to-skill/README.md) | 抖音自建 Skill 话题 | 暂存。换电脑或换 AI 后，之前试出来的做法怎么接着用？留了一段复盘提示，等同类任务出现时再试。 | [讨论引导图](#practice-to-skill-guide) | — |
 | 041 | [rederive · 开源代码库设计决策研究](projects/041-rederive-study/README.md) | [rederive](https://github.com/EricJujianZou/rederive) | 研究开源 Skill 如何把陌生代码库的关键决策整理成可续做的推导练习，并按约束、取舍和源码出处沉淀可复用案例。收录官方 Express 示例与 AI 短片的试用设想。 | [研究引导图](#rederive-guide) | — |
+| 042 | [星野手记 · 从真实天空到自己的生活](projects/city-sky-guide/README.md) | 自主产品探索 · [天文数据与素材来源](docs/city-sky-guide/data/SOURCES.md) | 围绕认识星星、星空与情绪、放松与拍照三条主线，把真实地点与时间、可拖动3D星图、自然语音、文化故事和观测手记串成体验。保留科学依据、史实与创作标识，手机户外精度与长期使用价值继续验证。 | [产品效果与全景](#city-sky-guide) | [在线体验](https://yydshly.github.io/20261104_codex_project/city-sky-guide/) |
 
 项目按收录顺序从 `001` 开始编号。新条目按编号追加，已分配的编号保持固定。索引摘要用一两句话写清研究对象和关注点。完成验证后，可补上一条主要发现。
 
@@ -570,6 +571,18 @@ Adam Chernick 个人制作、扩展和组合的网页 3D 实验，部分基于 T
 ![rederive 研究引导图，展示仓库分析、决策地图、Express 与 AI 短片场景以及案例沉淀](projects/041-rederive-study/assets/rederive-research.png)
 
 图中使用上游 Express 对话说明中间件链的推导过程，并用短片镜头重算说明我们的试用方向。可复用的做法是按设计问题记录约束、取舍、适用条件和源码出处。[完整研究与来源](projects/041-rederive-study/README.md)
+
+<a id="city-sky-guide"></a>
+
+### 042 · 星野手记 · 从真实天空到自己的生活
+
+用户可以从所在城市的天空认识星星，跟着语音和3D画面理解天体、位置、尺度与运动；也可以按亲情、故乡、离别与祝愿听月亮故事，安静停留、拍照匹配，把观察和感受留在同一条手记里。
+
+[![星野手记精简产品图：认识星星、星空与情绪、放松与拍照，配真实产品界面](docs/city-sky-guide/assets/product/three-directions-20261130-preview.jpg)](docs/city-sky-guide/assets/product/three-directions-20261130.png)
+
+研究涵盖城市与时间、观测条件、太阳系与星系尺度、发现史证据、中外天空文化和情绪陪伴。现有入口、完整导览和两张产品图均保留，当前以做好引导与第一版体验为主。已通过43项既有自动化测试；照片匹配限五组星形，手机现场精度、长期使用和放松效果仍需验证。GitHub Pages 提供静态体验，后台推送与真实灯光控制需要额外服务；手记保存在用户浏览器中。
+
+[在线体验](https://yydshly.github.io/20261104_codex_project/city-sky-guide/) · [完整产品长图](docs/city-sky-guide/assets/product/complete-panorama-20261130.png) · [产品与研究摘要](projects/city-sky-guide/README.md) · [源码、使用与来源](docs/city-sky-guide/README.md)
 
 ## 收录新项目
 

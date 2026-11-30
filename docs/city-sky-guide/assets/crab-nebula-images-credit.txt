@@ -1,0 +1,29 @@
+crab-nebula-1999.webp and crab-nebula-2024.webp
+Crab Nebula (Messier 1), optical Hubble Space Telescope mosaics of the 1999–2000 and 2024 observations.
+Image: NASA, ESA, STScI, W. Blair (JHU). Image Processing: J. DePasquale (STScI).
+https://science.nasa.gov/missions/hubble/nasas-hubble-revisits-crab-nebula-to-track-25-years-of-expansion/
+
+NASA Science full-frame JPEG sources:
+https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2026/03/STScI-01KJR33K9RKGM84B2RK8AGPT8W.jpg
+https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2026/03/STScI-01KJQWS2TX2REXHGQ32X7EJ7V1.jpg
+
+The same two observational mosaics are also published by ESA/Hubble under CC BY 4.0:
+https://esahubble.org/images/heic2607b/
+https://esahubble.org/images/heic2607a/
+https://esahubble.org/public/copyright/
+https://creativecommons.org/licenses/by/4.0/
+
+Both NASA JPEGs were scaled from 3864×3864 to 1440×1440 and converted to WebP. The full frames, orientations and field registration were retained.
+Matched field center: 05:34:32.55, +22:00:54.81. Field size: 6.40 arcminutes square. North is 0.1° clockwise from vertical.
+Blair et al. (2026), The Crab Nebula Revisited Using HST/WFC3, The Astrophysical Journal 997, 81. Sections II.2 and III.1 describe Gaia-based registration and section IV.2.1 compares the motion of filaments.
+https://doi.org/10.3847/1538-4357/ae2adc
+https://arxiv.org/html/2512.11103v1
+
+crab-nebula-song-history.webp
+History of Song (宋史), Ming Wanli Northern Directorate edition, 1599, volume 56 (Treatise on Astronomy). National Archives of Japan, Cabinet Library, reference 281-0021, physical book 12, image 25, C100853951800.
+https://www.digital.archives.go.jp/item/en/4114728
+https://www.digital.archives.go.jp/img/en/4114728#25
+https://www.digital.archives.go.jp/api/content/item/da12/C100853951800/iiif/M2016121511474068104_0025.jp2/full/1800,/0/native.jpg
+The archives allow reuse of the digital image, with attribution and disclosure of alterations requested.
+https://www.digital.archives.go.jp/secondary-use
+Converted the full archival frame to WebP. Passage indicators are UI overlays.

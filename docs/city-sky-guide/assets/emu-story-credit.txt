@@ -1,0 +1,15 @@
+emu-story-coalsack.webp
+The Coalsack and the Southern Cross, ESO image ID b06, 3 December 2009.
+Credit: ESO/S. Brunier. License: CC BY 4.0.
+https://www.eso.org/public/images/b06/
+https://cdn.eso.org/images/large/b06.jpg
+https://www.eso.org/public/copyright/
+https://creativecommons.org/licenses/by/4.0/
+Converted to WebP at the source dimensions, retaining the full frame and original orientation. Marker positions follow the ESO plate coordinates, matched to the visible stars. The Coalsack marker points into the visually dark area of the extended cloud.
+
+emu-story-wide.webp
+Emu in the Sky. Credit: Barnaby Norris & Ray Norris. Source photographer: Barnaby Norris.
+https://commons.wikimedia.org/wiki/File:Emu_In_The_Sky.tif
+https://emudreaming.com/emu-short.htm
+https://creativecommons.org/licenses/by-sa/4.0/
+The photographers assembled a mosaic of sky exposures taken from Siding Spring Mountain. This version crops the sky portion of the published composite, scales it to 1440×1230 and converts it to WebP. The cropped asset is distributed under CC BY-SA 4.0. Its two region markers reference the photographers' companion comparison, https://www.eso.org/public/images/Emu_in_the_Sky_with_tracing_of_the_Rock_Engraving/.

@@ -1,0 +1,17 @@
+Orion
+Credit: E. Slawik/NOIRLab/NSF/AURA/M. Zamani
+Source: https://noirlab.edu/public/images/orion/
+Source file: https://storage.noirlab.edu/media/archives/images/large/orion.jpg
+Original 5000 x 5000 JPEG SHA-256: aa970d55fe201d3d86a00ad0440ad6990060422d269d94b66cd169dc82087502
+License: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Source credit, license, original dimensions and projection metadata:
+https://commons.wikimedia.org/wiki/File:Photo_of_the_constellation_Orion_produced_by_NOIRLab_in_collaboration_with_Eckhard_Slawik,_a_German_astrophotographer_(orion).jpg
+
+The local copy is resized to 1400 x 1400 and encoded as WebP without cropping.
+The project's separately rendered Chinese overlay identifies seven prominent stars.
+Identifications were checked against the publisher's companion constellation figure,
+https://noirlab.edu/public/images/orion-ann/ (IAU and Sky & Telescope overlay).
+The measured coordinates in data/photo.js are centers of the visible stars in
+the resized photograph, normalized to its full width and height. These reference
+points describe this image only. Its release timestamp is not an observation time.
