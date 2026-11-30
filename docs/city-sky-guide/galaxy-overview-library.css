@@ -1,0 +1,327 @@
+.galaxy-overview {
+  display: grid;
+  gap: clamp(24px, 4vw, 46px);
+  padding-bottom: 24px;
+}
+
+.galaxy-overview-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(14px, 3vw, 28px);
+  padding: clamp(16px, 2.5vw, 28px);
+  border: 1px solid var(--edge);
+  border-radius: 16px;
+  background: radial-gradient(ellipse at 80% 50%, #1c2d47, var(--deep) 71%);
+}
+
+.galaxy-overview-heading h2 {
+  color: #f4e9d6;
+  font: 600 clamp(26px, 3.6vw, 46px)/1.24 var(--serif);
+}
+
+.galaxy-overview-heading p {
+  max-width: 32em;
+  margin-top: 12px;
+  color: var(--muted);
+}
+
+#galaxy-journey-start {
+  min-height: 44px;
+  justify-self: start;
+  white-space: nowrap;
+}
+
+#galaxy-journey-start span {
+  font-size: .8em;
+}
+
+.galaxy-overview-photo {
+  min-width: 0;
+  margin: 0;
+}
+
+.galaxy-overview-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 240px;
+  object-fit: contain;
+  border: 1px solid var(--edge);
+  border-radius: 11px;
+  background: #070d18;
+}
+
+.galaxy-overview-photo figcaption,
+.galaxy-overview-chart figcaption {
+  margin-top: 7px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.galaxy-overview-photo figcaption a,
+.galaxy-overview-source {
+  color: #f2cd8d;
+}
+
+.galaxy-overview-photo figcaption a:hover,
+.galaxy-overview-source:hover,
+.galaxy-overview-kind a:hover {
+  text-decoration: underline;
+}
+
+.galaxy-overview-section header {
+  margin-bottom: 14px;
+}
+
+.galaxy-overview-section h3 {
+  font-size: clamp(21px, 2.5vw, 29px);
+  line-height: 1.35;
+}
+
+.galaxy-overview-section header p {
+  margin-top: 5px;
+  color: var(--muted);
+}
+
+.galaxy-overview-models {
+  margin: 0 0 14px;
+}
+
+.galaxy-overview-models canvas {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: 340px;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  background: var(--deep);
+}
+
+.galaxy-overview-models canvas:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.galaxy-overview-models figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+#galaxy-overview-types-reset {
+  min-height: 44px;
+  flex: 0 0 auto;
+}
+
+.galaxy-overview-type-notes {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 12px;
+}
+
+.galaxy-overview-kinds {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.galaxy-overview-kind {
+  padding: 13px;
+  border: 1px solid var(--edge);
+  border-radius: 10px;
+  background: var(--deep);
+}
+
+.galaxy-overview-kind h4 {
+  margin: 0 0 4px;
+  color: #f1ddbc;
+  line-height: 1.3;
+}
+
+.galaxy-overview-kind p,
+.galaxy-overview-kind small {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.galaxy-overview-kind small {
+  margin-top: 7px;
+  color: var(--cyan);
+}
+
+.galaxy-overview-source {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+.galaxy-overview-chart {
+  --distance-columns: minmax(150px, .85fr) minmax(132px, 2.7fr) minmax(121px, .65fr);
+  margin: 0;
+  padding: clamp(11px, 2vw, 20px);
+  border: 1px solid var(--edge);
+  border-radius: 11px;
+  background: var(--deep);
+}
+
+.galaxy-overview-distances {
+  display: grid;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.galaxy-overview-distance-row,
+.galaxy-overview-chart-axis {
+  display: grid;
+  grid-template-columns: var(--distance-columns);
+  align-items: center;
+  gap: 12px;
+}
+
+.galaxy-overview-distance-name {
+  display: grid;
+  justify-self: start;
+  align-content: center;
+  min-height: 44px;
+  min-width: 0;
+  font-size: 14px;
+  line-height: 1.32;
+}
+
+.galaxy-overview-distance-name:hover strong {
+  color: var(--gold);
+  text-decoration: underline;
+}
+
+.galaxy-overview-distance-name small {
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.galaxy-overview-distance-value {
+  justify-self: end;
+  color: #f2d7aa;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.galaxy-overview-distance-meter {
+  position: relative;
+  display: block;
+  min-width: 0;
+  height: 20px;
+  color: var(--gold);
+  background: repeating-linear-gradient(to right, #3e536e 0 1px, transparent 1px 25%);
+  border-right: 1px solid #3e536e;
+}
+
+.galaxy-overview-distance-meter span {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: var(--distance-position);
+  border-top: 2px solid currentColor;
+}
+
+.galaxy-overview-distance-meter span::after {
+  position: absolute;
+  top: -5px;
+  right: -4px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+  content: "";
+}
+
+.is-inside .galaxy-overview-distance-meter {
+  color: var(--cyan);
+}
+
+.is-inside .galaxy-overview-distance-meter span {
+  border-top-style: dashed;
+}
+
+.is-inside .galaxy-overview-distance-value {
+  color: var(--cyan);
+}
+
+.galaxy-overview-chart-axis > div {
+  position: relative;
+  grid-column: 2;
+  min-height: 18px;
+  color: var(--muted);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+
+.galaxy-overview-chart-axis span {
+  position: absolute;
+  left: var(--tick-position);
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+.galaxy-overview-chart-axis span:first-child {
+  transform: none;
+}
+
+.galaxy-overview-chart-axis span:last-child {
+  transform: translateX(-100%);
+}
+
+@media (max-width: 930px) {
+  .galaxy-overview-models canvas {
+    height: clamp(330px, 56vw, 440px);
+  }
+}
+
+@media (max-width: 680px) {
+  #learn:has(.galaxy-overview) > .intro {
+    margin: 13px 0 9px;
+  }
+
+  #learn:has(.galaxy-overview) > .intro :is(.overline, p) {
+    display: none;
+  }
+
+  #learn:has(.galaxy-overview) > .intro h1 {
+    font-size: 26px;
+  }
+
+  .galaxy-overview-hero,
+  .galaxy-overview-type-notes {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .galaxy-overview-chart {
+    --distance-columns: minmax(0, 1fr) auto;
+  }
+
+  .galaxy-overview-distance-row,
+  .galaxy-overview-chart-axis {
+    gap: 4px 8px;
+  }
+
+  .galaxy-overview-distance-value {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .galaxy-overview-distance-meter,
+  .galaxy-overview-chart-axis > div {
+    grid-column: 1 / -1;
+  }
+}

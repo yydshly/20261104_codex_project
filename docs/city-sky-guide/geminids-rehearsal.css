@@ -1,0 +1,82 @@
+.gem-rehearsal {
+  color: var(--text);
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+.gem-heading, .gem-reading, .gem-mode, .gem-steps {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+.gem-heading { scroll-margin-top: 12px; }
+.gem-heading .gem-mode { margin-left: auto; }
+.gem-heading h3 { font: 600 clamp(19px, 2vw, 27px) var(--serif); color: #f2e4ca; }
+.gem-mode {
+  gap: 2px;
+  padding: 3px;
+  background: #0a1422;
+  border: 1px solid #344250;
+  border-radius: 9px;
+}
+.gem-mode button, .gem-steps button, .gem-recenter {
+  min-height: 36px;
+  padding: 5px 11px;
+  border-radius: 6px;
+  font: 500 13px/1.5 var(--sans);
+  color: #bfccd8;
+}
+.gem-mode button[aria-pressed="true"] { background: #2a3d48; color: #e3f2ee; }
+.gem-view {
+  position: relative;
+  width: 100%;
+  height: clamp(300px, 49svh, 570px);
+  overflow: hidden;
+  isolation: isolate;
+  background: #0c1525;
+  border-radius: 12px;
+  border: 1px solid #344454;
+}
+.gem-view canvas {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+}
+.gem-stars { touch-action: none; cursor: grab; }
+.gem-stars.is-dragging { cursor: grabbing; }
+.gem-stars:focus-visible { outline: 2px solid var(--gold); outline-offset: -3px; }
+.gem-overlay, .gem-background, .gem-view-label, .gem-view-footer { pointer-events: none; }
+.gem-view-label, .gem-view-footer { position: absolute; left: 14px; right: 14px; }
+.gem-view-label {
+  top: 10px;
+  display: grid;
+  justify-content: start;
+  text-shadow: 0 1px 7px #000;
+  font-size: 13px;
+}
+.gem-view-label strong { color: #f9edd9; font-weight: 550; }
+.gem-view-label span { color: #b6c9d8; font-size: 11px; }
+.gem-view-footer { bottom: 10px; display: flex; align-items: center; gap: 10px; justify-content: space-between; }
+.gem-track-label { font-size: 12px; color: #a8dfdd; padding: 3px 8px; border-radius: 4px; background: #0b1c2add; }
+.gem-recenter { pointer-events: auto; margin-left: auto; border: 1px solid #5a6d7d; background: #0d1926db; }
+.gem-reading { color: var(--muted); font-size: 13px; }
+.gem-reading b { color: #a8d6d6; font-weight: 550; }
+.gem-steps { gap: 5px; }
+.gem-steps button { border: 1px solid #364350; }
+.gem-steps button[aria-pressed="true"] { background: #2d302f; color: #f1d5a1; border-color: #7b6d53; }
+.gem-play { min-height: 42px; }
+.gem-caption { color: #c7d3de; font-size: 14px; line-height: 1.75; }
+.gem-status { font-size: 13px; color: var(--gold); }
+.gem-status:empty { display: none; }
+@media (max-width: 600px) {
+  .gem-view { height: clamp(270px, 47svh, 400px); }
+  .gem-steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gem-steps button { justify-content: center; }
+  .gem-steps button:last-child { grid-column: 1 / -1; }
+  .gem-heading { gap: 8px; }
+  .gem-heading h3 { width: 100%; }
+}
