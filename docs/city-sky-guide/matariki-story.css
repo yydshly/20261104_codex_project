@@ -1,0 +1,104 @@
+.matariki-story { --matariki-height: clamp(275px, 47svh, 485px); }
+.matariki-voice { align-items: center; margin-top: 0; }
+.matariki-voice progress { width: min(220px, 37vw); accent-color: #e8c991; }
+.matariki-status:empty { display: none; }
+.matariki-stage { display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; gap: 12px; }
+.matariki-story:is([data-step="cluster"], [data-step="tradition"]) .matariki-stage {
+  grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr);
+}
+.matariki-stage figure { margin: 0; min-width: 0; }
+.matariki-stage figcaption { margin-top: 5px; color: #b9cadf; font-size: 12px; }
+.matariki-field {
+  position: relative;
+  height: var(--matariki-height);
+  overflow: hidden;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  background: #0a141f;
+}
+.matariki-field canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.matariki-chart { cursor: grab; touch-action: none; }
+.matariki-chart.is-dragging { cursor: grabbing; }
+.matariki-chart:focus-visible { outline: 2px solid #ffd794; outline-offset: -4px; }
+.matariki-bearing {
+  position: absolute;
+  inset: auto auto 8px 8px;
+  padding: 3px 7px;
+  border-radius: 5px;
+  background: #0b1527e9;
+  color: #e5eef9;
+  font-size: 11px;
+  pointer-events: none;
+}
+.matariki-photo-frame {
+  position: relative;
+  width: min(100%, calc(var(--matariki-height) * 1.143));
+  aspect-ratio: 1574 / 1377;
+  overflow: hidden;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+}
+.matariki-photo-frame img { display: block; width: 100%; height: 100%; }
+.matariki-photo-mark {
+  position: absolute;
+  left: 61%;
+  top: 38%;
+  width: 21%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border: 1px solid #a6dff5;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px #19384b82;
+  pointer-events: none;
+}
+.matariki-photo-mark span {
+  position: absolute;
+  bottom: 100%;
+  left: 52%;
+  padding: 2px 5px;
+  border-radius: 4px;
+  background: #0b1527f2;
+  color: #dcf0fe;
+  font-size: 11px;
+  white-space: nowrap;
+}
+.matariki-photo figcaption a, .matariki-culture a, .matariki-sources a { color: var(--gold); }
+.matariki-culture {
+  padding: clamp(15px, 2vw, 24px);
+  border-color: #a08b6661;
+  background: linear-gradient(135deg, #292835, #131e2d);
+}
+.matariki-culture h3, .matariki-lab h3 { color: #f3dbaf; font: 650 23px/1.25 var(--serif); }
+.matariki-culture p, .matariki-culture ul { margin-block: 10px; color: #d7dce3; }
+.matariki-passages { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.matariki-passages button { padding: 5px 8px; font-size: 12px; }
+.matariki-passages [aria-current="true"] { border-color: #c9ac78; color: #ffe2b0; }
+.matariki-culture ul { padding-inline-start: 18px; }
+.matariki-culture li { margin-top: 7px; }
+.matariki-compare { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.matariki-compare h3 { margin-bottom: 6px; color: #f4e0bb; font-size: 15px; }
+.matariki-compare .matariki-field { height: clamp(210px, 34svh, 345px); }
+.matariki-compare figure p { margin-top: 4px; color: #d7e6f8; font-size: 13px; }
+.matariki-note { color: #b2c6dc; font-size: 13px; }
+.matariki-caption { color: #eff3fc; line-height: 1.65; }
+.matariki-lab { display: grid; justify-items: start; gap: 10px; padding: clamp(13px, 2vw, 20px); }
+.matariki-presets { margin-top: 0; }
+.matariki-inputs { display: grid; width: min(100%, 660px); grid-template-columns: minmax(135px, .55fr) minmax(0, 1fr); gap: 12px; }
+.matariki-inputs label { display: grid; min-width: 0; grid-template-columns: auto 1fr; align-items: center; gap: 4px 7px; font-size: 13px; }
+.matariki-inputs select { min-width: 0; width: 100%; }
+.matariki-inputs output { justify-self: end; color: #f9dcad; }
+.matariki-inputs input { grid-column: 1 / -1; width: 100%; min-height: 28px; margin: 0; accent-color: #e7c78f; }
+.matariki-result { color: #d2e4f9; font-size: 14px; }
+.matariki-sources summary { color: #f0dbad; cursor: pointer; }
+.matariki-sources p { max-width: 78ch; margin-block: 8px; color: #b8c9de; }
+.matariki-sources ul { padding-inline-start: 20px; }
+
+@media (max-width: 750px) {
+  .matariki-story { --matariki-height: clamp(230px, 43svh, 380px); }
+  .matariki-story:is([data-step="cluster"], [data-step="tradition"]) .matariki-stage { grid-template-columns: minmax(0, 1fr); }
+  .matariki-compare { grid-template-columns: minmax(0, 1fr); }
+  .matariki-compare .matariki-field { height: clamp(150px, 28svh, 230px); }
+}
+@media (max-width: 450px) {
+  .matariki-inputs { grid-template-columns: minmax(0, 1fr); }
+}

@@ -1,0 +1,129 @@
+.top-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-inline-start: auto;
+}
+.module-voice-trigger {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding-inline: 10px;
+  border: 1px solid #685535;
+  border-radius: 9px;
+  background: #292418;
+  color: #f4d69f;
+  white-space: nowrap;
+}
+.module-voice-trigger .lucide {
+  width: 16px;
+  height: 16px;
+}
+.module-voice-trigger:hover, .module-voice-trigger[aria-expanded="true"] {
+  background: #3a3020;
+}
+.module-voice-panel {
+  position: fixed;
+  right: max(16px, calc(env(safe-area-inset-right) + 12px));
+  bottom: max(16px, calc(env(safe-area-inset-bottom) + 12px));
+  z-index: 20;
+  box-sizing: border-box;
+  width: min(380px, calc(100% - 32px));
+  max-height: 44dvh;
+  overflow: auto;
+  padding: 14px;
+  border: 1px solid #685535;
+  border-radius: 14px;
+  background: #101926;
+  color: var(--text, #ecedf1);
+  box-shadow: 0 10px 36px #0008;
+}
+.module-voice-panel header, .module-voice-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.module-voice-panel header {
+  justify-content: space-between;
+}
+.module-voice-panel h2 {
+  margin: 0;
+  font-size: 16px;
+}
+.module-voice-progress {
+  margin: 0 0 3px;
+  color: #f4d69f;
+  font-size: 12px;
+}
+.module-voice-caption {
+  margin: 6px 0 0;
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.module-voice-transcript {
+  margin: 8px 0 12px;
+  font-size: 14px;
+  line-height: 1.65;
+}
+.module-voice-actions {
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+.module-voice-actions button {
+  min-height: 44px;
+}
+.module-voice-actions button:focus-visible,.module-voice-close:focus-visible,.module-voice-trigger:focus-visible {
+  outline: 2px solid #f4d69f;
+  outline-offset: 3px;
+}
+.module-voice-follow { color:#f4d69f; }
+.module-voice-transcript-toggle {
+  padding-inline: 5px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.module-voice-transcript-toggle:hover { color: var(--text); }
+.module-voice-status {
+  margin: 8px 0 0;
+  font-size: 13px;
+}
+.module-voice-status:empty {
+  display: none;
+}
+.voice-cue {
+  outline: 2px solid #f8d795;
+  outline-offset: 4px;
+}
+.voice-cue:focus-visible {
+  outline-color: white;
+}
+@media (min-width: 681px) and (max-width: 790px) {
+  .top-inner {
+    gap: 18px;
+  }
+}
+@media (max-width: 680px) {
+  .top-tools {
+    order: 1;
+    gap: 5px;
+  }
+  .module-voice-trigger {
+    font-size: 13px;
+    padding-inline: 7px;
+  }
+  .module-voice-panel {
+    right: 12px;
+    width: min(380px, calc(100% - 24px));
+    padding: 10px 12px;
+  }
+  .module-voice-actions {
+    gap: 4px 6px;
+  }
+}
+@media (max-width: 365px) {
+  .module-voice-trigger .lucide {
+    display: none;
+  }
+}

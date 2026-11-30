@@ -1,0 +1,104 @@
+.qixi-story { --qixi-height: clamp(286px, 49svh, 530px); }
+.qixi-voice { align-items: center; margin-top: 0; }
+.qixi-voice progress { width: min(220px, 37vw); accent-color: #ecd099; }
+.qixi-status:empty { display: none; }
+.qixi-stage { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; align-items: start; }
+.qixi-story[data-step="poem"] .qixi-stage { grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); }
+.qixi-stage figure { min-width: 0; margin: 0; }
+.qixi-field {
+  position: relative;
+  height: var(--qixi-height);
+  overflow: hidden;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  background: #0a1527;
+}
+.qixi-sky-viewport, .qixi-field canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.qixi-story:is([data-step="rays"], [data-step="rotate"]) .qixi-sky-viewport { pointer-events: none; }
+.qixi-field :is(.qixi-sky, .qixi-space) { cursor: grab; touch-action: none; }
+.qixi-field canvas.is-dragging { cursor: grabbing; }
+.qixi-field canvas:focus-visible { outline: 2px solid #ffd794; outline-offset: -4px; }
+.qixi-view-kind {
+  position: absolute;
+  inset: 8px auto auto 8px;
+  padding: 3px 7px;
+  border-radius: 5px;
+  background: #0b1528ec;
+  color: #e1edfc;
+  pointer-events: none;
+  font-size: 12px;
+}
+.qixi-stage figcaption { margin-top: 5px; color: #c0cde0; font-size: 12px; }
+.qixi-poem {
+  border-color: #aa8d665e;
+  background: linear-gradient(140deg, #2a2631, #151d2b);
+  padding: clamp(14px, 2vw, 23px);
+  color: #e4dfd6;
+}
+.qixi-poem h3 { color: #f7e0b8; font: 650 24px/1.25 var(--serif); }
+.qixi-poem p { margin-block: 7px; font-size: 14px; }
+.qixi-poem p.fine { font-size: 12px; }
+.qixi-folios { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.qixi-folios button { padding: 6px 9px; font-size: 12px; }
+.qixi-folios button[aria-current="true"] { border-color: #c9ac78; color: #ffe2b0; }
+.qixi-poem blockquote {
+  margin: 10px 0;
+  padding: 4px 10px;
+  border-left: 2px solid #b79766;
+  color: #f8dcac;
+  font-family: var(--serif);
+}
+.qixi-poem a, .qixi-sources a { color: var(--gold); }
+.qixi-scan { position: relative; width: 100%; }
+.qixi-scan img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.qixi-scan span {
+  position: absolute;
+  border: 1.5px solid #ffec9a;
+  box-shadow: 0 0 0 1px #251d0bc4;
+  background: #ffd9721a;
+  pointer-events: none;
+}
+
+.qixi-space-actions { align-items: center; margin-top: 0; }
+.qixi-space-actions label { display: flex; align-items: center; gap: 7px; max-width: 100%; font-size: 13px; }
+.qixi-scale { max-width: 100%; min-width: 0; }
+.qixi-rays[aria-pressed="true"] { border-color: #bca77e; background: #253242; }
+.qixi-distance-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin: 9px 0 5px;
+  padding: 0;
+  list-style: none;
+}
+.qixi-distance-cards li {
+  display: grid;
+  gap: 1px;
+  padding: 7px 9px;
+  border: 1px solid var(--edge);
+  border-left: 3px solid var(--star-color);
+  border-radius: 6px;
+  color: #c8d8ec;
+  background: #121d2d;
+  font-size: 13px;
+}
+.qixi-distance-cards li.qixi-distance-selected { background: #233246; border-color: var(--star-color); }
+.qixi-distance-cards strong { color: #f1e3ca; }
+.qixi-note { color: #b1c4db; font-size: 13px; }
+.qixi-caption { color: #eef1fb; line-height: 1.65; }
+.qixi-local { display: grid; justify-items: start; gap: 8px; padding: clamp(13px, 2vw, 20px); }
+.qixi-local h3 { color: #efd8af; font-size: 18px; }
+.qixi-local-stars { display: flex; align-items: center; flex-wrap: wrap; gap: 7px 13px; margin: 2px 0; padding: 0; list-style: none; }
+.qixi-local-stars span { color: #b9cce3; font-size: 13px; }
+.qixi-sources summary { color: #eddbab; cursor: pointer; }
+.qixi-sources p { max-width: 78ch; margin-block: 8px; color: #b8c8dd; }
+.qixi-sources ul { padding-inline-start: 20px; }
+
+@media (max-width: 770px) {
+  .qixi-story { --qixi-height: clamp(233px, 43svh, 375px); }
+  .qixi-story[data-step="poem"] .qixi-stage { grid-template-columns: minmax(0, 1fr); }
+  .qixi-archive { width: min(100%, 490px); }
+}
+@media (max-width: 370px) {
+  .qixi-distance-cards li { padding: 6px; font-size: 12px; }
+}

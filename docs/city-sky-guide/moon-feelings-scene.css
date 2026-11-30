@@ -1,0 +1,70 @@
+.moon-feelings-scene { width:100%; min-width:0; }
+.moon-feelings-scene[data-story-layout="true"] > .mf-history-card { position:static; width:100%; max-width:none; max-height:none; margin:10px 0 0; padding:11px 13px; overflow:visible; border:1px solid #5a4e6b; border-left:2px solid #d3b57e; border-radius:8px; background:#101a2b; }
+.moon-feelings-scene[data-story-layout="true"] > .mf-history-card .mf-history-relation { display:none; }
+.moon-feelings-scene[data-story-layout="true"] > .mf-history-card .mf-history-kind { font-size:10px; -webkit-line-clamp:3; }
+.moon-feelings-scene[data-story-layout="true"] > .mf-history-card .mf-history-quote { font-size:19px; margin:5px 0; }
+.mf-story-controls { padding:13px; background:#142035; border:1px solid #35445d; border-radius:0 0 10px 10px; }
+.mf-story-controls-title { color:#ead7b8; font-size:14px; margin-bottom:9px; }
+.mf-story-actions,.mf-story-tools { display:flex; gap:7px; flex-wrap:wrap; }
+.mf-story-actions button { font-size:12px; padding:8px 11px; min-height:36px; border:1px solid #54627a; }
+.mf-story-actions button[aria-pressed="true"] { border-color:#b69fda; background:#33304c; color:#f0ddba; }
+.mf-story-actions button:disabled { opacity:.65; }
+.mf-story-feedback { color:#bdc8d9; font-size:11px; line-height:1.8; margin:10px 0; }
+.mf-story-tools button { padding:6px 9px; font-size:11px; min-height:32px; }
+.mf-story-tools button:last-child { color:#e9d2a7; border-color:#8a724f; }
+.moon-feelings-scene[data-story-layout="true"] .mf-scene-hint { display:none; }
+.mf-scene-viewport { position:relative; height:clamp(340px,40vw,480px); overflow:hidden; background:#091321; border:1px solid #33445b; border-radius:12px; }
+.mf-scene-canvas { display:block; width:100%; height:100%; touch-action:none; cursor:grab; }
+.mf-scene-canvas:active { cursor:grabbing; }
+.mf-scene-tag,.mf-scene-hint { position:absolute; z-index:1; pointer-events:none; border:1px solid #8195b333; border-radius:5px; background:#0b1527df; color:#c9d8e9; font-size:11px; padding:5px 9px; }
+.mf-scene-tag { top:12px; left:12px; max-width:calc(100% - 24px); }
+.mf-scene-hint { bottom:12px; right:12px; color:#a9bbd2; }
+.mf-scene-cue { position:absolute; left:16px; right:16px; top:48px; color:#f2d6a0; pointer-events:none; font-size:13px; line-height:1.7; text-shadow:0 1px 5px #050b16; }
+.mf-scene-readout { margin:11px 1px 6px; font-size:13px; line-height:1.9; color:#e7d4b1; }
+.mf-scene-note { margin:0 1px; font-size:11px; color:#94a8c1; line-height:1.8; }
+.mf-phase-inset { position:absolute; top:88px; right:12px; width:145px; padding:7px; background:#0c1727eb; border:1px solid #7186a655; border-radius:9px; pointer-events:none; }
+.mf-phase-inset:before { content:"从地球方向看月相"; display:block; color:#aec8df; font-size:10px; text-align:center; }
+.mf-phase-inset canvas { display:block; width:100%; height:100px; }
+.mf-phase-inset-label { font-size:10px; color:#f2d6a0; text-align:center; line-height:1.7; }
+.mf-history-card { position:absolute; left:16px; bottom:16px; right:16px; width:max-content; max-width:calc(100% - 32px); padding:11px 14px; border-left:2px solid #e2bd7d; background:#0a1425e8; border-radius:4px; pointer-events:none; }
+.mf-history-card span { display:block; color:#b6c4d7; font-size:10px; }
+.mf-history-card strong { display:block; color:#f4ddb0; font-family:var(--serif,serif); font-size:20px; font-weight:500; margin:3px 0 6px; line-height:1.55; white-space:pre-line; }
+.mf-history-card p { color:#d6e0ec; font-size:12px; line-height:1.7; }
+.mf-history-card small { display:block; color:#94a8c1; font-size:10px; margin-top:6px; }
+.mf-phase-inset[hidden],.mf-history-card[hidden] { display:none; }
+.moon-feelings-scene[data-scene="history"] .mf-scene-hint { display:none; }
+@media(max-width:600px) {
+  .moon-feelings-scene[data-story-layout="true"] .mf-scene-viewport { height:370px; }
+  .moon-feelings-scene[data-story-layout="true"] > .mf-history-card { padding:9px 11px; }
+  .moon-feelings-scene[data-story-layout="true"] > .mf-history-card .mf-history-quote { font-size:17px; }
+  .mf-scene-viewport { height:350px; }
+  .mf-scene-tag { font-size:10px; left:9px; top:9px; }
+  .mf-scene-cue { top:44px; left:12px; right:12px; font-size:12px; }
+  .mf-phase-inset { width:112px; top:82px; right:9px; }
+  .mf-phase-inset canvas { height:77px; }
+  .mf-history-card { left:12px; bottom:12px; right:12px; padding:9px 11px; max-width:calc(100% - 24px); }
+  .mf-history-card strong { font-size:17px; }
+  .mf-history-card p { font-size:11px; }
+  .mf-scene-readout { font-size:12px; }
+}
+
+.moon-feelings-scene[data-scene="culture"] .mf-scene-hint { display:none; }
+.moon-feelings-scene[data-scene="culture"] .mf-history-card { width:calc(100% - 32px); max-height:43%; overflow:hidden; }
+.moon-feelings-scene[data-scene="culture"] .mf-history-quote { font-size:19px; line-height:1.6; }
+.moon-feelings-scene[data-scene="culture"] .mf-history-relation { font-size:12px; }
+@media(max-width:600px) {
+  .moon-feelings-scene[data-scene="culture"] .mf-history-card { width:calc(100% - 24px); padding:8px 10px; max-height:43%; }
+  .moon-feelings-scene[data-scene="culture"] .mf-history-quote { font-size:16px; line-height:1.65; margin:3px 0; }
+  .moon-feelings-scene[data-scene="culture"] .mf-history-relation { font-size:10px; line-height:1.6; }
+  .moon-feelings-scene[data-scene="culture"] .mf-history-context { font-size:9px; margin-top:4px; }
+}
+
+.moon-feelings-scene[data-scene="culture"] .mf-history-kind { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; line-height:1.5; }
+@media(max-width:600px) {
+  .moon-feelings-scene[data-scene="culture"] .mf-history-quote { line-height:1.5; }
+}
+
+/* Story captions sit below the stage, leaving the entire model visible. */
+.moon-feelings-scene[data-story-layout="true"][data-scene] > .mf-history-card {
+  position:static; width:100%; max-width:none; max-height:none; margin:10px 0 0; overflow:visible;
+}

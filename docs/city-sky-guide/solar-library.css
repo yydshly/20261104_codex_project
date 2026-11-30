@@ -1,0 +1,282 @@
+.solar-library {
+  display: grid;
+  gap: 18px;
+}
+
+.solar-discovery {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px clamp(14px, 2.5vw, 26px);
+  border: 1px solid #8b7957;
+  border-radius: 12px;
+  background: linear-gradient(105deg, #282b38, #111e2f);
+}
+
+.solar-discovery:hover,
+.solar-discovery:focus-visible {
+  border-color: var(--gold);
+}
+
+.solar-discovery-play {
+  display: grid;
+  place-items: center;
+  flex: 0 0 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: #152135;
+}
+
+.solar-discovery-play .lucide {
+  width: 17px;
+  height: 17px;
+}
+
+.solar-discovery-copy {
+  display: grid;
+  gap: 3px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.solar-discovery-copy strong {
+  color: #f7e9d4;
+  font: 600 clamp(17px, 2vw, 22px)/1.35 var(--serif);
+}
+
+.solar-moon,
+.solar-planets {
+  padding: clamp(14px, 2.5vw, 26px);
+}
+
+.solar-moon {
+  scroll-margin-top: 100px;
+}
+
+.solar-section-head {
+  margin-bottom: 15px;
+}
+
+.solar-section-head h2 {
+  margin: 0 0 7px;
+  color: #f7e9d4;
+  font: 600 clamp(24px, 3.4vw, 37px)/1.25 var(--serif);
+}
+
+.solar-section-head p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.solar-moon-figure {
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  background: radial-gradient(ellipse at 24% 42%, #17213a 0, #0b1424 58%, #080f1d 100%);
+}
+
+.solar-moon-canvas {
+  display: block;
+  width: 100%;
+  height: clamp(258px, 34svh, 380px);
+}
+
+.solar-moon-visuals[data-spatial] {
+  display: grid;
+  grid-template-columns: minmax(0, 55fr) minmax(0, 45fr);
+}
+
+.solar-orbit-preview {
+  border-right: 1px solid var(--edge);
+  cursor: grab;
+}
+
+.solar-orbit-preview:active {
+  cursor: grabbing;
+}
+
+.solar-orbit-preview:focus-visible {
+  outline-offset: -4px;
+}
+
+.solar-moon-caption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px clamp(12px, 2vw, 24px);
+  padding: 11px 14px;
+  border-top: 1px solid var(--edge);
+  color: var(--muted);
+  background: #0b1524;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.solar-moon-caption strong {
+  color: var(--gold);
+  font-size: 16px;
+}
+
+.solar-orbit-toggle {
+  min-height: 40px;
+  margin-inline-start: auto;
+}
+
+.solar-orbit-toggle[aria-pressed="true"] {
+  color: var(--gold);
+  border-color: #b69a65;
+  background: #292833;
+}
+
+.solar-moon-controls {
+  margin-top: 16px;
+}
+
+.solar-moon-controls label {
+  font-size: 14px;
+  font-weight: 560;
+}
+
+.solar-moon-range {
+  display: block;
+  width: 100%;
+  margin: 6px 0 10px;
+  min-height: 24px;
+  accent-color: var(--gold);
+  cursor: ew-resize;
+}
+
+.solar-moon-presets {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.solar-moon-preset {
+  display: grid;
+  justify-items: start;
+  gap: 2px;
+  min-height: 52px;
+  min-width: 0;
+  padding: 8px 10px;
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  color: var(--text);
+  background: #111e2f;
+  text-align: left;
+  cursor: pointer;
+}
+
+.solar-moon-preset:hover,
+.solar-moon-preset[aria-pressed="true"] {
+  border-color: #b69a65;
+}
+
+.solar-moon-preset[aria-pressed="true"] {
+  background: #292833;
+}
+
+.solar-moon-preset strong {
+  color: var(--gold);
+  font-size: 14px;
+}
+
+.solar-moon-preset span,
+.solar-moon-note {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.solar-moon-note {
+  margin: 10px 0 0;
+  line-height: 1.5;
+}
+
+.solar-planet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: 8px;
+}
+
+.solar-planet {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--edge);
+  border-radius: 9px;
+  background: #111c2d;
+}
+
+.solar-planet h3 {
+  margin: 0;
+  color: #f7e9d4;
+  font-size: 17px;
+}
+
+.solar-planet-loc {
+  margin: 5px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.solar-planet-loc[data-above] {
+  color: var(--gold);
+}
+
+.solar-planet-description {
+  margin: 8px 0 13px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.solar-planet-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.solar-planet-locate {
+  min-height: 40px;
+  padding: 5px 9px;
+  border: 1px solid var(--edge);
+  border-radius: 6px;
+  color: var(--text);
+  background: #17253a;
+  font-size: 13px;
+}
+
+.solar-planet-locate:hover {
+  border-color: #b69a65;
+}
+
+.solar-planet-source {
+  color: var(--gold);
+  font-size: 12px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+  .solar-moon-canvas {
+    height: clamp(172px, 53vw, 300px);
+  }
+
+  .solar-moon-presets,
+  .solar-planet-grid {
+    gap: 6px;
+  }
+
+  .solar-moon-preset {
+    padding-inline: 6px;
+  }
+}

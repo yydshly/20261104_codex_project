@@ -1,0 +1,230 @@
+.observing-red-header-actions,
+.observing-red-prompt-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.observing-red-header-actions {
+  flex: none;
+}
+
+.observing-red-toggle {
+  justify-content: center;
+  min-height: 44px;
+  white-space: nowrap;
+}
+
+.observing-red-toggle[aria-pressed="true"] {
+  border-color: #b9857c;
+  background: #42202a;
+  color: #ffb6a9;
+  font-weight: 600;
+}
+
+.view-tools .observing-red-toggle {
+  display: inline-flex;
+  gap: 4px;
+  padding-inline: 6px;
+  border: 1px solid transparent;
+  font-size: 12px;
+}
+
+.view-tools .observing-red-toggle[aria-pressed="true"] {
+  border-color: #b9857c;
+}
+
+.observing-red-prompt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 5px 12px;
+  margin: 0 0 10px;
+  padding: 7px 10px;
+  border: 1px solid #9e7d6566;
+  border-radius: 8px;
+  background: #192330;
+  color: var(--text);
+  font-size: 13px;
+}
+
+.observing-red-prompt[hidden] {
+  display: none;
+}
+
+.observing-red-prompt-actions {
+  flex-wrap: wrap;
+}
+
+.observing-red-prompt button {
+  min-height: 44px;
+}
+
+.observing-red-context {
+  margin: 3px 0 8px;
+  padding-inline-start: 8px;
+  border-inline-start: 2px solid var(--edge);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.phone-sky-plan-copy {
+  display: grid;
+  flex: 1 1 136px;
+  gap: 3px;
+  min-width: 0;
+}
+
+.phone-sky-target-pointing {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px 9px;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.45;
+}
+
+.phone-sky-target-pointing[hidden] {
+  display: none;
+}
+
+html[data-observing-red] {
+  /* Reduce luminance before applying the tint so bright controls stay red. */
+  --observing-red-filter: grayscale(1) brightness(.42) sepia(1) hue-rotate(315deg) saturate(6);
+  --observing-red-surround: #0e0505;
+}
+
+html[data-observing-red][data-observing-page],
+html[data-observing-red][data-observing-page] body {
+  background: var(--observing-red-surround);
+}
+
+html[data-observing-red][data-observing-page] :is(
+  #sky-stage, #observation-guide, #sky .field-plan, #explore,
+  .top, .shell > footer, #dialog, #calendar-preview-dialog, #toast
+) {
+  filter: var(--observing-red-filter);
+}
+
+html[data-observing-red] #phone-sky {
+  --panel: #170d0d;
+  --deep: #120809;
+  --edge: #533130;
+  --text: #dba096;
+  --muted: #bd857b;
+  --gold: #e6a393;
+  --field-chip-bg: #150a0bf5;
+  --field-chip-border: #a06059;
+  color: var(--text);
+  border-color: var(--edge);
+  scrollbar-color: var(--field-chip-border) var(--deep);
+}
+
+html[data-observing-red] #phone-sky :is(.soft-button, .gold-button, .phone-sky-candidate, .observing-red-prompt) {
+  background: #251313;
+  border: 1px solid var(--edge);
+  color: var(--text);
+}
+
+html[data-observing-red] #phone-sky :is(.soft-button, .gold-button, .phone-sky-candidate):hover,
+html[data-observing-red] #phone-sky :is(.observing-red-toggle, .phone-sky-candidate)[aria-pressed="true"],
+html[data-observing-red] #phone-sky .phone-sky-candidate[aria-current="true"] {
+  background: #371c1a;
+  border-color: var(--field-chip-border);
+  color: var(--gold);
+}
+
+html[data-observing-red] #phone-sky :is(.iconbtn:hover, #phone-sky-anchor) {
+  border-color: var(--edge);
+  color: var(--text);
+  background: var(--deep);
+}
+
+html[data-observing-red] #phone-sky .phone-sky-target-pointing {
+  color: var(--gold);
+}
+
+html[data-observing-red] #phone-sky .phone-sky-stage {
+  background: #0d0607;
+  outline-color: var(--edge);
+}
+
+html[data-observing-red] #phone-sky .phone-sky-readout p,
+html[data-observing-red] #phone-sky :is(#phone-sky-cue, .phone-sky-mark span) {
+  background: var(--field-chip-bg);
+  border-color: var(--field-chip-border);
+  color: var(--gold);
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1.45;
+}
+
+html[data-observing-red] #phone-sky #phone-sky-mode {
+  font-size: 12px;
+  font-weight: 500;
+  border-color: var(--edge);
+  color: var(--muted);
+}
+
+html[data-observing-red] #phone-sky .phone-sky-mark span {
+  padding-block: 3px;
+}
+
+html[data-observing-red] #phone-sky .phone-sky-mark:is(:hover, [aria-pressed="true"]) span {
+  border-color: var(--gold);
+}
+
+html[data-observing-red] #phone-sky .phone-sky-mark::before,
+html[data-observing-red] #phone-sky .phone-sky-reticle {
+  border-color: #e6a393c9;
+}
+
+html[data-observing-red] #phone-sky .phone-sky-reticle::before,
+html[data-observing-red] #phone-sky .phone-sky-reticle::after {
+  background: var(--gold);
+}
+
+html[data-observing-red][data-observing-page] :is(#sky, #dialog, #calendar-preview-dialog) .gold-button {
+  border: 1px solid #9f7775;
+  background: #473038;
+  color: var(--text);
+}
+
+html[data-observing-red][data-observing-page] :is(#sky, #dialog, #calendar-preview-dialog) .gold-button:hover {
+  background: #553b43;
+}
+
+html[data-observing-red] #phone-sky::backdrop,
+html[data-observing-red][data-observing-page] :is(#dialog, #calendar-preview-dialog)::backdrop {
+  background: #080203f5;
+}
+
+html[data-observing-red] #phone-sky-video {
+  /* A single dimming pass keeps faint detail in the video separate from the UI. */
+  filter: brightness(.68);
+}
+
+html[data-observing-red] #phone-sky-map {
+  filter: grayscale(1) brightness(.62) sepia(1) hue-rotate(320deg) saturate(2.6);
+}
+
+html[data-observing-red][data-observing-page] :is(#sky-backdrop, #sky-map) {
+  filter: brightness(.58);
+}
+
+@media (max-width: 380px) {
+  #phone-sky .observing-red-toggle {
+    padding-inline: 8px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 350px) {
+  .view-tools .observing-red-toggle .lucide {
+    display: none;
+  }
+}

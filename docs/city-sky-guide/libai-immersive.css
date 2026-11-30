@@ -1,0 +1,64 @@
+/* A small companion to the page, with no modal layer or scroll lock. */
+.mf-libai-entry { display:flex; align-items:center; justify-content:space-between; gap:24px; margin:0 0 27px; padding:18px 0 23px; border-bottom:1px solid #ddc19b2b; }
+.mf-libai-entry p { color:#b8a990; font-size:11px; letter-spacing:.12em; }
+.mf-libai-entry h2 { margin:6px 0; color:#eadac1; font:400 clamp(22px,2.5vw,29px)/1.5 var(--serif); }
+.mf-libai-entry span { color:#aeb7c5; font-size:12px; line-height:1.8; }
+.mf-libai-entry button { flex-shrink:0; }
+.mf-ambient-dock[hidden],.mf-ambient-dock [hidden] { display:none !important; }
+.mf-ambient-dock { --ambient-row-height:29px; position:absolute; z-index:4; bottom:9px; left:50%; transform:translateX(-50%); width:min(550px,calc(100% - 32px)); margin:0; padding:0; color:#e9ddc9; background:none; border:0; box-shadow:none; border-radius:0; backdrop-filter:none; -webkit-backdrop-filter:none; pointer-events:none; }
+.moon-feelings-scene[data-spoken-story="true"] > .mf-story-controls { display:none; }
+.mf-ambient-dock button,.mf-ambient-dock summary,.mf-ambient-dock a,.mf-immersive-source > div { pointer-events:auto; }
+.mf-ambient-dock button { color:inherit; font-size:12px; padding:6px; }
+.mf-ambient-dock button:focus-visible,.mf-ambient-dock summary:focus-visible { outline:2px solid #d6bf96; outline-offset:3px; }
+.mf-ambient-meta { display:flex; justify-content:center; align-items:center; gap:8px; min-height:17px; color:#b4ab9d; font-size:10px; opacity:.45; text-shadow:0 1px 4px #030810; }
+.mf-immersive-title { max-width:62%; overflow:hidden; text-overflow:ellipsis; margin:0; color:#cfc1aa; font-size:10px; white-space:nowrap; }
+.mf-immersive-kind { max-width:38%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-size:9px; color:#9fa5b1; }
+.mf-immersive-source { position:relative; }
+.mf-immersive-source summary { display:flex; align-items:center; gap:4px; min-height:30px; cursor:pointer; list-style:none; font-size:10px; color:#bcb8ae; }
+.mf-immersive-source summary::-webkit-details-marker { display:none; }
+.mf-immersive-source svg { width:14px; height:14px; }
+.mf-immersive-source > div { position:absolute; bottom:35px; right:0; width:min(350px,calc(100vw - 48px)); max-height:min(240px,50dvh); overflow:auto; padding:20px; border:1px solid #495164; border-radius:8px; background:#101b2cf5; color:#c4cbd5; font-size:13px; line-height:1.85; box-shadow:0 8px 30px #0005; }
+.mf-immersive-source h2 { margin:0 0 10px; font:400 18px/1.6 var(--serif); color:#ead8b7; }
+.mf-immersive-source p { margin:10px 0; }
+.mf-ambient-quote-kind { color:#ad9c80; font-size:11px; }
+.mf-ambient-excerpt { margin:8px 0 14px; padding-left:10px; border-left:1px solid #a89168; color:#e8d3ad; font:400 16px/1.8 var(--serif); white-space:pre-line; }
+.mf-immersive-source ul { margin:12px 0; padding-left:17px; }
+.mf-immersive-source a { color:#aac9da; }
+.mf-ambient-chapters { display:flex; flex-wrap:wrap; gap:8px; }
+.mf-ambient-chapters button { border:1px solid #3c4a60; border-radius:5px; padding:5px 12px; }
+.mf-ambient-chapters button[aria-pressed="true"] { color:#f0d8ad; border-color:#a18a64; }
+.mf-ambient-lines { position:relative; height:calc(3 * var(--ambient-row-height)); overflow:hidden; margin:3px 0 7px; mask-image:linear-gradient(transparent,#000 15%,#000); -webkit-mask-image:linear-gradient(transparent,#000 15%,#000); }
+.mf-ambient-line { position:absolute; left:0; right:0; bottom:0; margin:0; height:var(--ambient-row-height); line-height:var(--ambient-row-height); white-space:nowrap; color:#e6dfd0; font-family:var(--serif); font-size:17px; font-weight:400; letter-spacing:.045em; text-align:center; text-shadow:0 1px 3px #030710,0 0 9px #030710; }
+.mf-ambient-line[data-age="1"] { opacity:.46; }
+.mf-ambient-line[data-age="2"] { opacity:.14; }
+.mf-ambient-line em { font-style:normal; color:#f0cb91; text-shadow:0 0 18px #dfbc7733; }
+.mf-ambient-dock .mf-ambient-controls { display:flex; justify-content:center; gap:12px; align-items:center; min-height:30px; margin:0; padding:0; border:0; background:none; opacity:.36; transition:opacity 450ms ease; }
+.mf-ambient-dock:focus-within .mf-ambient-controls,.mf-ambient-dock .mf-ambient-controls:hover,.mf-ambient-dock[data-playback="paused"] .mf-ambient-controls,.mf-ambient-dock[data-playback="error"] .mf-ambient-controls { opacity:.85; }
+.mf-ambient-dock .mf-immersive-play { width:30px; height:30px; display:grid; place-items:center; border:0; border-radius:0; padding:0; color:#d7cbb7; background:none; }
+.mf-immersive-play svg { width:12px; height:12px; }
+.mf-ambient-dock .mf-immersive-explore,.mf-ambient-progress { display:none; }
+.mf-immersive-pause-icon { display:none; }
+.mf-ambient-dock[data-playback="playing"] .mf-immersive-play-icon,.mf-ambient-dock[data-playback="loading"] .mf-immersive-play-icon { display:none; }
+.mf-ambient-dock[data-playback="playing"] .mf-immersive-pause-icon,.mf-ambient-dock[data-playback="loading"] .mf-immersive-pause-icon { display:block; }
+.mf-ambient-progress { flex:1; color:#8795a8; font-size:10px; white-space:nowrap; }
+.mf-ambient-dock .mf-immersive-close { width:30px; height:30px; display:grid; place-items:center; padding:0; color:#a3adbb; }
+.mf-immersive-close svg { width:12px; height:12px; }
+.mf-immersive-feedback { color:#c2bfba; font-size:11px; margin:3px 0 0; text-align:center; }
+.mf-immersive-feedback:empty { display:none; }
+@media(max-width:600px) {
+ .mf-libai-entry { flex-direction:column; align-items:flex-start; gap:14px; }
+ .mf-libai-entry h2 { font-size:23px; }
+ .mf-ambient-dock { --ambient-row-height:26px; width:calc(100% - 24px); bottom:7px; padding:0; }
+ .mf-ambient-line { font-size:15px; letter-spacing:.03em; }
+ .mf-ambient-dock .mf-ambient-controls { gap:5px; }
+ .mf-ambient-controls button { font-size:11px; }
+ .mf-ambient-meta { gap:7px; }
+ .mf-immersive-source > div { right:0; }
+}
+@media(max-height:500px) {
+ .mf-ambient-dock { --ambient-row-height:24px; padding-top:8px; bottom:4px; }
+ .mf-ambient-lines { height:calc(2 * var(--ambient-row-height)); margin:0; }
+ .mf-ambient-line { font-size:15px; }
+ .mf-ambient-meta { min-height:20px; }
+}
+@media(prefers-reduced-motion:reduce) { .mf-ambient-line { transition:none !important; } }

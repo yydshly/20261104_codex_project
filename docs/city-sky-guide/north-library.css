@@ -1,0 +1,207 @@
+.north-guide {
+  display: grid;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.north-heading h2 {
+  margin: 0 0 6px;
+  font-size: clamp(24px, 3vw, 36px);
+  line-height: 1.2;
+}
+
+.north-heading p,
+.north-comparison p {
+  max-width: 60ch;
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.north-workbench {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(320px, 1fr);
+  align-items: start;
+  gap: 14px;
+}
+
+.north-workbench .panel,
+.north-sources {
+  min-width: 0;
+  padding: clamp(12px, 2.1vw, 21px);
+}
+
+.north-observation-bar,
+.north-clock {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 5px 12px;
+}
+
+.north-observation h3,
+.north-comparison h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.north-city-picks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 10px 0;
+}
+
+.north-city-picks button,
+#north-snap {
+  min-height: 44px;
+}
+
+.north-city-picks button[aria-pressed="true"] {
+  background: #292418;
+  border-color: #967748;
+  color: var(--gold);
+}
+
+.north-sky-stage {
+  position: relative;
+  isolation: isolate;
+  height: clamp(248px, 42svh, 540px);
+  overflow: hidden;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  background-color: #091523;
+}
+
+.north-sky-stage canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#north-sky {
+  cursor: grab;
+  touch-action: none;
+}
+
+#north-sky.is-dragging {
+  cursor: grabbing;
+}
+
+#north-sky:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: -3px;
+}
+
+.north-stage-reading {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  margin: 0;
+  padding: 4px 8px;
+  border: 1px solid #d5bd8a5e;
+  border-radius: 7px;
+  background: #071321ed;
+  color: #ffe0a8;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+
+.north-sky-note {
+  min-height: 3em;
+  margin: 8px 0 14px;
+}
+
+.north-clock {
+  font-size: 14px;
+}
+
+.north-clock output {
+  color: var(--gold);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.north-clock input {
+  flex-basis: 100%;
+  min-height: 28px;
+  width: 100%;
+  accent-color: var(--gold);
+}
+
+.north-method {
+  margin: 12px 0 0;
+  padding: 11px 13px;
+  border-left: 2px solid var(--gold);
+  border-radius: 0 6px 6px 0;
+  background: #172237;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.north-comparison p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.north-comparison table {
+  width: 100%;
+  margin: 12px 0;
+  border-collapse: collapse;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.45;
+  text-align: left;
+}
+
+.north-comparison caption {
+  padding: 0 4px 8px;
+  color: var(--gold);
+  font-size: 13px;
+  text-align: left;
+}
+
+.north-comparison th,
+.north-comparison td {
+  padding: 8px 5px;
+  border-bottom: 1px solid var(--edge);
+  overflow-wrap: anywhere;
+}
+
+.north-comparison thead th {
+  color: var(--muted);
+}
+
+.north-comparison tbody .is-current {
+  background: #d3ae6819;
+}
+
+.north-sources summary {
+  color: var(--gold);
+  cursor: pointer;
+}
+
+.north-sources ul {
+  margin: 12px 0 0;
+  padding-inline-start: 20px;
+  line-height: 1.9;
+}
+
+.north-sources a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+  .north-workbench {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .north-sky-stage {
+    height: clamp(226px, 35svh, 350px);
+  }
+}
