@@ -1,0 +1,29 @@
+{
+  "status": "deferred-by-user-after-submission-errors",
+  "purpose": "A poetic film layer for the interactive Li Bai reading; an original interpretation, not a reconstruction of the author's room or biography.",
+  "model": "Seedance 2.0",
+  "type": "t2v",
+  "resolution": 1080,
+  "aspectRatio": "16:9",
+  "durationSeconds": 15,
+  "count": 1,
+  "sound": false,
+  "estimatedCredits": 360,
+  "emotion": "A quiet familiar light awakens a tender memory of home; restrained longing, with room for the viewer's own feelings.",
+  "prompt": "Create one 15-second continuous cinematic shot for a Chinese poem interpretation, with no text, captions, logos, music, dialogue or voice. This is an original imagined scene inspired by Quiet Night Thought, never a claimed portrait of Li Bai or a historical room reconstruction. A single adult Chinese traveller in a plain, muted blue-grey robe sits beside a simple open wooden lattice window in a quiet room. Keep the person, window and moonlit floor within the central 60 percent of the 16:9 image so the composition can also be cropped for a phone. The feeling is a familiar light gently awakening a memory of home: restrained, tender and attentive, with no tears, theatrical grief or fantasy effects. Rich but quiet materials: worn timber floor, coarse linen, soft plaster, a thin gauze curtain. Indigo shadows, silver-blue reflected moonlight, a very small warm background accent. From 0 to 4.5 seconds, begin low beside the wooden floor: the curtain moves slightly and reveals a soft diagonal patch of moonlight from the window; the lattice casts believable shadows, with a few fine dust particles only inside the lit air. The light has a clear direction from the window and does not magically paint itself on the floor. From 4.5 to 7.5 seconds, the camera slowly rises along the light toward the seated person's back and three-quarter profile; they gently raise their chin and eyes toward the moon outside the window. The moon has a restrained apparent size and never becomes a glowing portal. From 7.5 to 12 seconds, the person gradually lowers their chin and gaze toward the same patch of light, their shoulders softening with one natural breath; hands remain resting naturally. The camera follows that gaze down, keeping the person's presence connected to the floor light rather than cutting to unrelated scenery. From 12 to 15 seconds, hold a calm over-the-shoulder composition with moonlight in the foreground and a softly moving curtain. Consistent person, clothing, room, window position, moonlight direction and furniture throughout. Natural small movements, realistic hands, stable anatomy, physical contact with the stool and floor. No newly appearing props, no historical location captions, no exaggerated moon, no magical star particles, no orbiting camera, no frantic edits, no automatic end title. Filmic soft light and tactile detail, with generous breathing space. Silent output; narration will be added separately in the website.",
+  "approvedParameters": true,
+  "attempts": [
+    {
+      "result": "signature-rejected-before-task-id",
+      "code": 10006,
+      "method": "skill-script"
+    },
+    {
+      "method": "connected-video-tool",
+      "result": "tool-error-no-task-id"
+    }
+  ],
+  "creditsBefore": 5938,
+  "creditsAfter": 5938,
+  "userDirection": "先验收3D，视频以后再补；ChatArt网页已打开，仅检查登录页面，未提交网页任务。"
+}

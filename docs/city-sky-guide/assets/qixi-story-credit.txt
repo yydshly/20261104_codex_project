@@ -1,0 +1,16 @@
+qixi-story-wenxuan.webp
+National Archives of Japan, Wen xuan (文選), Zeng bu liu chen zhu Wen xuan (増補六臣註文選), edition dated Keichō 12 (1607). Reference 別027-0003, book 16, digital image 8 (C102610945900), volume 29, opening lines of 迢迢牽牛星.
+https://www.digital.archives.go.jp/file/en/1077388.html
+https://www.digital.archives.go.jp/item/en/4206766
+https://www.digital.archives.go.jp/img/en/4206766#8
+https://www.digital.archives.go.jp/api/iiif/4206766/manifest.json
+The institution allows reuse of the digital image, with attribution and disclosure of alterations requested.
+https://www.digital.archives.go.jp/secondary-use
+The full archival scan was converted to WebP. The passage highlight is a UI overlay.
+
+qixi-story-magpie-bridge.webp
+The reunion of the Cowherd and Weaver Girl, decorative painting in the Long Corridor of the Summer Palace, Beijing. Photographer: shizhao, April 2008. Painting artist unknown.
+https://gygl.beijing.gov.cn/xxgk/xxgk_gyxx/202408/t20240809_3771111.html
+https://commons.wikimedia.org/wiki/File:Niulang_and_Zhinv_(Long_Corridor).JPG
+https://creativecommons.org/publicdomain/mark/1.0/
+The full photograph was scaled from 2864×1208 to 1600×675 and converted to WebP.
