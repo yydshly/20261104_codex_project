@@ -42,7 +42,7 @@
 | 034 | [纸墨小世界 · 从纸墨小景到故事产品](projects/034-paper-relief-lab/README.md) | [Ann Nguyen 原帖](https://x.com/ann_nnng/status/2120156122133004665) · [Paper River](https://www.bubbbly.com/paper-river) | 沿原帖、录屏和后续回复取证，逐帧观察纸墨、构图和局部互动。用溪桥、煮水、采叶与有声《悯农》检验分镜、动作和音画同步，沉淀两案例制作台、六类应用及评论和试看分析方法。 | [既有研究总图](#paper-relief-guide) | [在线研究与样片](https://yydshly.github.io/20261104_codex_project/034-paper-relief-lab/) |
 | 035 | [App 数据统计与趋势观察](projects/035-app-opportunity-radar/README.md) | [Stringers讨论起点](https://x.com/stringers_cn/status/2121445525006524627) · Apple公开接口 · [google-play-scraper](https://github.com/facundoolano/google-play-scraper) | 阶段一定位为持续采集、统计和图表展示，判断交给人。覆盖iOS中美日英与安卓美日英，保留连续榜单、评分、场景能力标签和评论证据；期间上榜池包含已离榜产品，持榜与7日评分注明有效天数，多产品曲线可勾选对比。快照含14张返回榜单、8天历史、1,808条市场观测和728条有效评论；原引导图保留并说明早期设想与当前执行的边界，公开固定快照与本机每日任务独立。 | [原引导图与阶段理解](#app-opportunity-radar-guide) | [阶段说明与统计看板](https://yydshly.github.io/20261104_codex_project/035-app-opportunity-radar/) |
 | 036 | [48 条创作资源研究](projects/036-creative-resource-research/README.md) | [48 条原帖清单](docs/036-creative-resource-research/source-list.tsv) | 研究 48 条 X 原始链接，按数字人、视频制作、3D 与 WebGL、Agent 工作流、内容玩法与变现、小游戏划分为六大模块和 25 个小模块。逐条对照原作、技术做法和适用条件，把可以借用的步骤、效果验收和投入前要核对的条件沉淀为项目决策依据。 | [本轮研究引导图](#creative-resource-research-guide) | [在线总览与逐条分析](https://yydshly.github.io/20261104_codex_project/036-creative-resource-research/) |
-| 039 | [个人项目经验复用](projects/039-practice-to-skill/README.md) | 抖音自建 Skill 话题 | 暂存。换电脑或换 AI 后，之前试出来的做法怎么接着用？留了一段复盘提示，等同类任务出现时再试。 | [引导图](projects/039-practice-to-skill/README.md#引导图) | — |
+| 039 | [个人项目经验复用](projects/039-practice-to-skill/README.md) | 抖音自建 Skill 话题 | 暂存。换电脑或换 AI 后，之前试出来的做法怎么接着用？留了一段复盘提示，等同类任务出现时再试。 | [讨论引导图](#practice-to-skill-guide) | — |
 
 项目按收录顺序从 `001` 开始编号。新条目按编号追加，已分配的编号保持固定。索引摘要用一两句话写清研究对象和关注点。完成验证后，可补上一条主要发现。
 
@@ -268,37 +268,6 @@ Adam Chernick 个人制作、扩展和组合的网页 3D 实验，部分基于 T
 
 [在线研究与我们的理解](https://yydshly.github.io/20261104_codex_project/017-creator-value-atlas/#overview) · [独立游戏样板](https://yydshly.github.io/20261104_codex_project/017-creator-value-atlas/#indie) · [案例横比与计划](https://yydshly.github.io/20261104_codex_project/017-creator-value-atlas/#publishing) · [完整摘要与来源](projects/017-creator-value-atlas/README.md)
 
-## 收录新项目
-
-1. 复制[子项目模板](projects/_template/README.md)到 `projects/<编号>-<英文短名>/README.md`，写明上游仓库、研究问题和复现记录。
-2. 把封面和截图放在子项目的 `assets/`，用相对路径引用。填写替代文字，并用一句图注说明读者应关注的细节。根索引可链接封面。
-3. 在上方索引补上对应条目，「原库」列填写上游仓库或官方入口。在索引下方添加引导图、案例范围、复用价值与扩展方向的说明。有在线演示时，再填入可访问的地址。
-
-### 暂存子项目
-
-「暂存」表示这个想法值得留下，等遇到合适的任务再试。
-
-1. 按现有编号建子项目，在[研究索引](#研究索引)加一行，标明「暂存」，链接到子项目的 README。
-2. 在子项目 README 写清当时遇到什么问题，再留一段下次能直接用的提示。已有引导图也放在子项目里。
-
-## Web 演示
-
-首个静态演示就绪后，可将 GitHub Pages 的发布源设为 `main` 分支的 `/docs`。每个演示使用自己的 `docs/<编号>-<英文短名>/index.html`，把构建产物与静态资源放在该目录内。资源使用相对路径，或将构建基路径设为 `/20261104_codex_project/<编号>-<英文短名>/`。
-
-启用后，演示地址的格式为 `https://yydshly.github.io/20261104_codex_project/<编号>-<英文短名>/`。[GitHub Pages 发布源说明](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
-
-<a id="projection-play-guide"></a>
-
-### 019 · 投影打怪玩具：效果、意义与研究判断
-
-从投影目标、实体道具和动作反馈，理解儿童可能获得的惊喜、掌控、挑战、扮演与共玩。保留产品整体、硬件交互、软件规则、内容与使用流程的分工，以及童趣和家庭活动的意义。
-
-![投影打怪玩具一图汇总，说明效果、产品意义、未知项及当前新增研究价值有限的停止判断](projects/019-projection-play-study/assets/projection-play-overview-v2.png)
-
-当前没有太多新增研究价值，归档参考，停止继续立项与演示。已有产品提供基础能力，尚未识别独特需求或改进；原机、跨日复玩和真实付费未实测。该判断针对本方向的继续投入，不全面否定游戏软件价值。城市文化扩展与11页苏州纸样作为历史讨论保留，未验证的价格、成本与转化假设不作为结果。
-
-[研究与完整讨论](https://yydshly.github.io/20261104_codex_project/019-projection-play-study/) · [一图汇总](projects/019-projection-play-study/assets/projection-play-overview-v2.png) · [本地离线版](projects/019-projection-play-study/offline.html) · [来源与范围](projects/019-projection-play-study/README.md)
-
 <a id="game-skill-product-guide"></a>
 
 ### 018 · 潮光：游戏 Skill 的能力、效果与价值研究
@@ -315,6 +284,17 @@ Adam Chernick 个人制作、扩展和组合的网页 3D 实验，部分基于 T
 
 [在线研究与一图总览](https://yydshly.github.io/20261104_codex_project/018-game-skill-product/research.html#overview) · [完整三章游戏](https://yydshly.github.io/20261104_codex_project/018-game-skill-product/) · [资源展台](https://yydshly.github.io/20261104_codex_project/018-game-skill-product/gallery.html) · [完整研究摘要](projects/018-game-skill-product/README.md) · [来源与发布范围](harbor-skill-demo/THIRD-PARTY-NOTICES.md)
 
+<a id="projection-play-guide"></a>
+
+### 019 · 投影打怪玩具：效果、意义与研究判断
+
+从投影目标、实体道具和动作反馈，理解儿童可能获得的惊喜、掌控、挑战、扮演与共玩。保留产品整体、硬件交互、软件规则、内容与使用流程的分工，以及童趣和家庭活动的意义。
+
+![投影打怪玩具一图汇总，说明效果、产品意义、未知项及当前新增研究价值有限的停止判断](projects/019-projection-play-study/assets/projection-play-overview-v2.png)
+
+当前没有太多新增研究价值，归档参考，停止继续立项与演示。已有产品提供基础能力，尚未识别独特需求或改进；原机、跨日复玩和真实付费未实测。该判断针对本方向的继续投入，不全面否定游戏软件价值。城市文化扩展与11页苏州纸样作为历史讨论保留，未验证的价格、成本与转化假设不作为结果。
+
+[研究与完整讨论](https://yydshly.github.io/20261104_codex_project/019-projection-play-study/) · [一图汇总](projects/019-projection-play-study/assets/projection-play-overview-v2.png) · [本地离线版](projects/019-projection-play-study/offline.html) · [来源与范围](projects/019-projection-play-study/README.md)
 
 <a id="knowledge-service-guide"></a>
 
@@ -345,7 +325,6 @@ Adam Chernick 个人制作、扩展和组合的网页 3D 实验，部分基于 T
 [在线研究与案例快照](https://yydshly.github.io/20261104_codex_project/021-growth-casebook/) · [研究摘要与意义](projects/021-growth-casebook/README.md) · [本地采集与源码说明](growth-casebook/README.md)
 
 公开版可阅读案例、历史报告和来源摘录；采集与更新仍在本地 8766 运行。连续收入、真实流量、渠道转化与因果归因尚未取得，公开动作不能直接证明商业成效。
-
 
 <a id="visual-business-atlas-guide"></a>
 
@@ -388,7 +367,6 @@ Adam Chernick 个人制作、扩展和组合的网页 3D 实验，部分基于 T
 研究价值在于形成个人创作语言、让返修改得有依据、积累可复用的实际素材和方法；可继续验证动态日记、氛围网页、动态插画与系列视觉。网页默认只选花朵接续、全幅水光、秋林事件与光影三个不同代表，相近版本保留在完整实验档案中。技术衔接不代表观看体验通过，目前没有用户认可的最终成片或验证成功的模型原生 GIF。
 
 引导图逐字节沿用原图，公开版保留十八轮阶段、实际动态与反馈，省去账号截图和私有执行草稿。[在线研究与效果](https://yydshly.github.io/20261104_codex_project/024-immersive-loop-research/) · [完整方向、价值与边界](projects/024-immersive-loop-research/README.md)
-
 
 <a id="cozy-emotion-guide"></a>
 
@@ -514,7 +492,6 @@ Adam Chernick 个人制作、扩展和组合的网页 3D 实验，部分基于 T
 
 [查看转场说明](projects/032-spatial-style-transition/README.md)
 
-
 <a id="environment-emotion-guide"></a>
 
 ### 033 · 栖境：环境、情绪与沉浸体验研究
@@ -570,3 +547,35 @@ Adam Chernick 个人制作、扩展和组合的网页 3D 实验，部分基于 T
 ![48 条创作资源研究引导图，含六大模块、25 个小模块、全部原编号及核心价值](docs/036-creative-resource-research/summaries/research-overview.png)
 
 [在线资料总览](https://yydshly.github.io/20261104_codex_project/036-creative-resource-research/#overview) · [完整研究摘要](projects/036-creative-resource-research/README.md) · [原始链接清单](docs/036-creative-resource-research/source-list.tsv)
+
+<a id="practice-to-skill-guide"></a>
+
+### 039 · 个人项目经验复用
+
+从换电脑、换 AI 后如何继续用自己的做法出发，记录一次项目里的判断怎样经过复盘、新样本验证和本人确认，成为下一次任务可以调用的规则。暂存这套办法，等有明确成品和反馈的同类任务再试一条。
+
+![个人项目经验复用引导图，说明讨论缘起、价值判断、复盘与采纳流程、存放位置及迁移场景](projects/039-practice-to-skill/assets/research-overview.png)
+
+保留价值在于让下次做同类任务时，自己和 AI 能沿用已经验证的判断与验收标准，减少重复试错和交代。采纳前结合实际改善、适用条件和执行代价，由本人决定是否写入工作 Skill。
+
+[完整讨论与可复用提示](projects/039-practice-to-skill/README.md)
+
+## 收录新项目
+
+1. 复制[子项目模板](projects/_template/README.md)到 `projects/<编号>-<英文短名>/README.md`，写明上游仓库、研究问题和复现记录。
+2. 把封面和截图放在子项目的 `assets/`，用相对路径引用。填写替代文字，并用一句图注说明读者应关注的细节。根索引可链接封面。
+3. 在上方索引补上对应条目，「原库」列填写上游仓库或官方入口。在索引下方添加引导图、案例范围、复用价值与扩展方向的说明。有在线演示时，再填入可访问的地址。
+
+### 暂存子项目
+
+「暂存」表示这个想法值得留下，等遇到合适的任务再试。
+
+1. 按现有编号建子项目，在[研究索引](#研究索引)加一行，标明「暂存」，链接到子项目的 README。
+2. 在子项目 README 写清当时遇到什么问题，再留一段下次能直接用的提示。已有引导图也放在子项目里。
+3. 同时在根 README 的「项目引导图」中，按编号放入该项目的简短说明和已有引导图。说明里写清问题缘起、保留价值和「暂存」状态，详细记录与可复用提示链接到子项目 README。
+
+## Web 演示
+
+首个静态演示就绪后，可将 GitHub Pages 的发布源设为 `main` 分支的 `/docs`。每个演示使用自己的 `docs/<编号>-<英文短名>/index.html`，把构建产物与静态资源放在该目录内。资源使用相对路径，或将构建基路径设为 `/20261104_codex_project/<编号>-<英文短名>/`。
+
+启用后，演示地址的格式为 `https://yydshly.github.io/20261104_codex_project/<编号>-<英文短名>/`。[GitHub Pages 发布源说明](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
