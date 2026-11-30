@@ -1,0 +1,408 @@
+{
+  "date": "2026-11-30",
+  "summary": "本轮找到了 4 条可以回查的返工线索。它们能说明有人遇到麻烦，其中几项还有相邻任务的付费迹象。每项剩余的损失、出现频率和愿为独立解法付费的人仍需核对。",
+  "impact_review": {
+    "summary": "最值得追的是完整交付。比如每月要给客户提供多地点的可信报告，表头改动只是链条中的一步。先问交付靠谁完成、延误或错报会影响什么，再看现有工具处理后还剩多大工作量。",
+    "evidence": [
+      {
+        "label": "Reddit · 多地点客户报告",
+        "url": "https://www.reddit.com/r/excel/comments/1op365c/how_would_you_approachfix_my_current_process/",
+        "summary": "发帖人须为客户每月交付各地点的环境报告，现有工作簿按月份和地点有 52 张表，新增一个地点还会加 13 张。这里有明确交付责任和重复工作，原帖没有量化延误损失。"
+      },
+      {
+        "label": "Reddit · 已经用 Power Query 自动化的月末报告",
+        "url": "https://www.reddit.com/r/excel/comments/1o2w67i/to_anyone_working_heavily_in_excel_or_google/",
+        "summary": "一位回帖者原先每月为同一格式的报告花 6–8 小时，后来用 Power Query 把刷新操作缩到约 30 秒。这条自述说明现有工具能消掉很大一段工时。格式变化后仍需返工多久要另查。"
+      }
+    ]
+  },
+  "method": "先从 12 个网站的公开目录、原帖或搜索索引查重复和耗时的任务，再从实际线索进入专业页面。首批搜索为探索性样本，各站排序、覆盖和访问条件不同。入选方向要求至少两条独立用户原文，并核对正在使用的解法和可见付费迹象。已购评价、招单挂牌、工具报价、创始人自报和支付平台核验收入各有不同证据范围。现有功能来自公开说明与评价，本轮未做统一实机比较。",
+  "sources": [
+    {
+      "name": "Product Hunt",
+      "url": "https://www.producthunt.com/products/oneschema?launch=oneschema",
+      "method": "先查新品中的手工流程、表格和导出诉求，读 AutoForm、Sheet0 的发布页，再沿表格线索查 OneSchema、Flatfile。",
+      "result": "找到现有表格导入产品和发布定位。发布页是厂商介绍与公开讨论，不能据此确认成交。",
+      "queries": [
+        "site:producthunt.com/products product \"manual\" \"spreadsheet\" \"would love\" workflow export bulk CSV duplicate",
+        "site:producthunt.com/products CSV import messy spreadsheet mapping validation data errors customer import upload Flatfile OneSchema"
+      ]
+    },
+    {
+      "name": "AppSumo",
+      "url": "https://appsumo.com/products/approval-studio/reviews/helps-streamline-our-creative-reviews-wi-364436/",
+      "method": "先筛带已验证买家标记的重复工作、绕行和差评，再打开 Superdocu、Approval Studio 买家原评与 Launch Cart 提问。",
+      "result": "核到收件、设计审核产品的已购评价。单条 Surveyed 故障未纳入方向，Launch Cart 提问保留为相邻需求。",
+      "queries": [
+        "site:appsumo.com/products reviews \"manually\" \"workaround\" \"Verified purchaser\" repetitive workflow business"
+      ]
+    },
+    {
+      "name": "Exploding Topics",
+      "url": "https://explodingtopics.com/topic",
+      "method": "读公开月榜首五项，再查账单转换、表格清理、记账软件、Shopify 和 InDesign 的同名主题。",
+      "result": "首五项有 SecOps、睫毛簇、板式网球球拍、Preply 和耳塞。续查找到行业或大类内容，未核到可用于这几个具体任务的同口径数值。",
+      "queries": [
+        "site:explodingtopics.com/topic \"bank statement\" converter",
+        "site:explodingtopics.com/topic \"data cleaning\" OR \"bookkeeping\" OR \"data entry\" search volume",
+        "site:explodingtopics.com/topic \"InDesign\" OR \"power query\""
+      ]
+    },
+    {
+      "name": "Indie Hackers",
+      "url": "https://www.indiehackers.com/product/cleanstmt",
+      "method": "先看公开产品目录的最近更新，发现重复流程后查对账、表格和转换类创始人披露。",
+      "result": "找到 CleanStmt 的创始人自报收入和产品更新。把自报与 TrustMRR 的支付平台核验记录分别看。"
+    },
+    {
+      "name": "Reddit",
+      "url": "https://www.reddit.com/r/excel/comments/1sdastj/how_do_you_handle_messy_client_data_without/",
+      "method": "以每周或每月仍手工处理任务为入口，先看首批返回的 12 条标题或摘要。再按重复流程打开 Excel、Bookkeeping、InDesign、Shopify 等原帖。",
+      "result": "找到多位不同作者描述表格格式变化、旧银行 PDF 取数、旧设计文件断链和商品导入等实际问题。",
+      "queries": [
+        "site:reddit.com (\"workaround\" OR \"manually\") (\"every week\" OR \"every month\") (\"software\" OR \"spreadsheet\") \"clients\" workflow"
+      ]
+    },
+    {
+      "name": "Adobe Community",
+      "url": "https://community.adobe.com/questions-652/how-to-batch-relink-to-files-that-have-been-renamed-when-they-all-need-to-be-in-separate-folders-1557068",
+      "method": "先定位批量重复工作，初次结果是两份无关附件。用排除 PDF 的查询重试，筛首批 12 条 HTML 结果的标题或摘要，再打开设计资产重链和跨版本审阅原帖。",
+      "result": "核到真实改名素材断链、PDF 修订意见衔接等问题，也读到官方建议和用户可行的绕法。",
+      "queries": [
+        "site:community.adobe.com (\"every week\" OR \"manually\" OR \"hours\") \"batch\" workflow request export repetitive",
+        "site:community.adobe.com \"manually\" \"batch\" (\"each file\" OR \"hundreds of files\") (acrobat OR indesign OR photoshop) -filetype:pdf"
+      ]
+    },
+    {
+      "name": "GitHub Issues",
+      "url": "https://github.com/penpot/penpot/issues/3908",
+      "method": "找上游项目中涉及批量导出和手工替代步骤的反馈，筛首批 12 条标题或摘要，排除文档与仓库介绍。",
+      "result": "打开 Penpot 批量导出反馈与 Paperless-ngx 批量分享讨论。它们支持批处理的线索，和本轮各候选的问题分别保留。",
+      "queries": [
+        "site:github.com (\"feature request\" OR \"issue\") (\"manually\" OR \"workaround\") \"bulk\" \"export\" workflow"
+      ]
+    },
+    {
+      "name": "Upwork",
+      "url": "https://www.upwork.com/freelance-jobs/",
+      "method": "先试通用招单目录，再从公开搜索索引看重复数据整理、对账和维护任务。按问题打开对应招单的索引摘录，记录金额、任务范围和可见招聘状态。",
+      "result": "目录或部分原帖直开返回 403，记录依据为原招单公开索引。查到月报自动化、旧画册维护和银行流水核对的挂牌预算。实际成交价未核定。",
+      "queries": [
+        "site:upwork.com/freelance-jobs/apply/ \"fixed-price\" \"manual\" \"reconcile\" \"2026\" spreadsheet clean review workflow",
+        "site:upwork.com/freelance-jobs/apply/ \"every week\" \"manually\" data entry automation recurring spreadsheet client 2026"
+      ]
+    },
+    {
+      "name": "G2",
+      "url": "https://www.g2.com/products/docuclipper/reviews?page=2&qs=pros-and-cons",
+      "method": "先查围绕手工、绕行和耗时的评价。通用查找缺少可直接用的原评，再按候选读 Flatfile、Filestage、Content Snare、DocuClipper 的评价。",
+      "result": "DocuClipper 买家反馈同时提到省时和漏页、余额校正等余留工作。Filestage 的跨轮未处理意见是历史评价，本轮另外复查了目前功能。",
+      "queries": [
+        "site:g2.com/products reviews \"manually\" \"workaround\" \"time-consuming\" business workflow",
+        "site:g2.com/products/filestage/reviews \"version\" \"dislike\" locked approval markup"
+      ]
+    },
+    {
+      "name": "AlternativeTo",
+      "url": "https://alternativeto.net/software/flatfile-io/",
+      "method": "先查手工工作流的替代软件目录，随后打开 Flatfile、Content Snare 和 Filestage 的公开替代页。",
+      "result": "用来找比较对象。功能与限制另在厂商帮助里确认，目录的相似关系按线索使用。",
+      "queries": [
+        "site:alternativeto.net/software \"alternatives\" \"manual\" \"workflow\" automation software repetitive"
+      ]
+    },
+    {
+      "name": "Google Trends",
+      "url": "https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=power%20query,bank%20statement%20converter,indesign%20relink",
+      "method": "先看美国过去 24 小时热榜，主要是赛事等短期事件。候选出现后在美国过去 12 个月、网页搜索、同一张图里对照三个任务词。",
+      "result": "同图平均相对指数分别是 power query 52、bank statement converter 0、indesign relink 0。词的宽窄差异很大，0 可来自热度过低或数据不足，不用于判断有没有该需求。",
+      "queries": [
+        "United States · Past 12 months · Web Search · power query, bank statement converter, indesign relink"
+      ]
+    },
+    {
+      "name": "TrustMRR",
+      "url": "https://trustmrr.com/startup/convert-bank-statement",
+      "method": "先读公开产品目录与核验说明，再查流水转换和相邻产品的资料页。",
+      "result": "两款转换工具的页面显示可核验的 MRR，分别经 Stripe 和 DodoPayments 连接。收入只对应这些产品及所连接的账户。",
+      "queries": [
+        "site:trustmrr.com/startup \"bank statements\" converter pdf csv finance revenue MRR"
+      ]
+    }
+  ],
+  "directions": [
+    {
+      "id": "monthly-reports",
+      "short": "月报合并预检",
+      "title": "月报合并前的格式预警",
+      "status": "已见重复交付",
+      "audience": "每月收集多个部门或客户报表的分析人员、运营团队及外包顾问。",
+      "impact": "完整任务是每月按期交出可核对的客户报告。已有整套报表自动化挂牌和用户返工描述，格式变化造成的持续成本与单项预算仍待核对。",
+      "hypothesis": "沿用已有 Excel 或 Power Query 流程。合并前先标记本月新增列、改名表头和多出的合计行，告诉操作者哪份源文件要补一次映射。",
+      "problems": [
+        {
+          "label": "Reddit · 客户月报格式反复变化",
+          "url": "https://www.reddit.com/r/excel/comments/1sdastj/how_do_you_handle_messy_client_data_without/",
+          "summary": "一个做客户月报的人说，文件不断换格式，合并单元格和不一致的列名让整理比分析更耗时。"
+        },
+        {
+          "label": "Reddit · 不同客户给同一字段起不同列名",
+          "url": "https://www.reddit.com/r/excel/comments/1lw73k5/filter_on_columns_and_rows_simultaneously/",
+          "summary": "另一名用户从许多客户的大型燃油结算表提取约十列，发现同一个字段会叫 unit、unit number 或 vehicle，需要先整理列名再筛记录。"
+        }
+      ],
+      "tools": [
+        {
+          "label": "Microsoft · Power Query 合并文件",
+          "url": "https://learn.microsoft.com/en-us/power-query/combine-files-overview",
+          "summary": "Power Query 可以复用成批转换，官方常规合并流程以一致的列结构为前提。"
+        },
+        {
+          "label": "Flatfile · 导入与修正",
+          "url": "https://support.flatfile.com/articles/7763163677-importing-data-with-flatfile-overview",
+          "summary": "Flatfile 已做字段映射、校验和批量修改，OneSchema 也已做用户上传校验。机会要在既有月报工作簿的低改动接入上验证。"
+        },
+        {
+          "label": "Product Hunt · OneSchema",
+          "url": "https://www.producthunt.com/products/oneschema?launch=oneschema",
+          "summary": "厂商发布页介绍了处理格式杂乱 CSV 的导入工具，支持把嵌入式导入作为对照。"
+        }
+      ],
+      "payment": [
+        {
+          "label": "Upwork · 月报自动摄取招单",
+          "url": "https://www.upwork.com/freelance-jobs/apply/Power-Power-Query-Expert-Needed-for-Automated-Folder-Ingestion-Pipeline-Star-Schema-Setup_~022088563862052847250/",
+          "summary": "2026 年 8 月 15 日工程挂牌 700 美元。要处理多级表头和合计行，也包含 Power BI 建模。依据招单公开索引，成交未核实。"
+        }
+      ],
+      "test": "拿一组脱敏月报连续跑三批，与调好后的 Power Query 比较改表头后恢复刷新要花多少分钟、能否发现漏行。再问操作者是否愿意为一次预检或配置付费。",
+      "stop": "Power Query 在同样的几类变化下已稳定完成，或客户可以轻易统一源表，就优先用现有流程。"
+    },
+    {
+      "id": "pdf-review",
+      "short": "PDF 跨版本遗留意见",
+      "title": "新版 PDF 的遗留意见清单",
+      "status": "交付损失待核",
+      "audience": "客户继续用 PDF 批注、内部要交付多轮修订的设计、运营和小型代理团队。",
+      "impact": "完整任务是让不同审核人确认最终版本。原帖证实旧意见需要转移或重新分享，漏改是否经常拖延验收、付费方是谁仍待核对。",
+      "hypothesis": "将旧版未解决的意见及作者、旧页和原文链接带入一份共享清单，标记新版本里已经处理、需要重新定位和等待客户确认的意见。",
+      "problems": [
+        {
+          "label": "Adobe Community · 重新上传后评论留在旧链接",
+          "url": "https://community.adobe.com/questions-9/shared-pdf-through-acrobat-can-we-upload-and-update-the-pdf-file-to-keep-the-comments-intact-1244880",
+          "summary": "发帖人希望在更新设计稿后保留旧意见，重复分享得到新链接。回复显示相关云端操作存在不同结果。"
+        },
+        {
+          "label": "Adobe Community · 发新版后如何保留旧意见",
+          "url": "https://community.adobe.com/questions-9/how-do-you-resend-a-pdf-for-comments-that-has-been-updated-based-on-the-reviews-1298306",
+          "summary": "另一位用户问怎样重发修订 PDF 并让审核者继续看旧评论，社区提供下载本地带批注副本再分享的办法。"
+        },
+        {
+          "label": "G2 · Filestage 历史评价",
+          "url": "https://www.g2.com/products/filestage/reviews?page=6&qs=pros-and-cons",
+          "summary": "一条 2022 年提交、2023 年更新的卖家邀请评价明确希望把上一轮未处理的意见带到本轮。它描述的是当时的体验。"
+        }
+      ],
+      "tools": [
+        {
+          "label": "Filestage · 对照版本核对意见",
+          "url": "https://help.filestage.io/en/articles/9113215-how-to-verify-that-everyone-s-feedback-has-been-met",
+          "summary": "Filestage 现有版本对照和已处理检查，可在平台内完成大部分审核。"
+        },
+        {
+          "label": "Ziflow · 导入 PDF 批注",
+          "url": "https://help.ziflow.com/hc/en-us/articles/42548119556628-Import-PDF-comments",
+          "summary": "Ziflow 已能导入 PDF 批注。导入项显示在操作者名下，悬停可查看原作者。团队继续分散在不同工具时是否有额外成本，需要实测。"
+        }
+      ],
+      "payment": [
+        {
+          "label": "AppSumo · Approval Studio 已购评价",
+          "url": "https://appsumo.com/products/approval-studio/reviews/helps-streamline-our-creative-reviews-wi-364436/",
+          "summary": "已验证买家提到客户和自由职业者参与审核更容易。这是整个审核工具的购买证据，跨版本遗留清单是否能单独收费仍待验证。"
+        }
+      ],
+      "test": "用客户授权的两轮 PDF，拿未处理意见与 Acrobat 和现有审核平台的做法对比。记录丢失的意见、错误的定位和再确认花费的时间。让一支仍沿用 PDF 的团队试一次有价交付。",
+      "stop": "客户可以统一使用现成审核平台，或者跨工具清单没有减少意见遗漏，就停止独立工具假设。"
+    },
+    {
+      "id": "asset-recovery",
+      "short": "旧设计包断链恢复",
+      "title": "旧设计包改名图片的恢复清单",
+      "status": "单次服务线索",
+      "audience": "接手历史画册、目录和印刷设计源文件的工作室、印前团队。",
+      "impact": "完整任务是接手并交付可印刷的旧画册。找图可能阻塞维护，400 美元招单覆盖整个项目，现有资料没有同一买家反复为恢复素材发单的证据。",
+      "hypothesis": "在文件名对不上时，用旧版 PDF 或页面预览和候选图片比对，给出需要人工确认的匹配清单，再有选择地恢复链接。",
+      "problems": [
+        {
+          "label": "Adobe Community · 数百个 Illustrator 图片要重新链接",
+          "url": "https://community.adobe.com/questions-652/how-to-batch-relink-to-files-that-have-been-renamed-when-they-all-need-to-be-in-separate-folders-1557068",
+          "summary": "一位 Illustrator 用户称改名素材分散在必须保留的目录里，尝试别名和脚本后仍在找批量办法。"
+        },
+        {
+          "label": "Reddit · 接手 InDesign 画册后图片名已变",
+          "url": "https://www.reddit.com/r/indesign/comments/1e5jf8z/indesign_nightmare_help_needed/",
+          "summary": "另一位用户接手文件后要找回改名素材，讨论给出的路径包括先处理同名，再借页面预览匹配剩余文件。"
+        }
+      ],
+      "tools": [
+        {
+          "label": "Adobe · 重新链接缺失素材",
+          "url": "https://helpx.adobe.com/illustrator/desktop/add-and-import-files/manage-linked-and-embedded-files/relink-replace-or-update-linked-files.html",
+          "summary": "Illustrator 可在同文件夹查找其它缺失素材。"
+        },
+        {
+          "label": "Mars Premedia · 遍历子文件夹",
+          "url": "https://www.marspremedia.com/software/indesign/links-relink-subfolders",
+          "summary": "脚本可递归重链，并报告同名冲突。适合已有可用路径或命名规则的场景。"
+        },
+        {
+          "label": "Markzware · FlightCheck",
+          "url": "https://markzware.com/products/flightcheck/",
+          "summary": "已能读取设计源文件、检查缺失资产、预览和报告。视觉匹配无规律改名文件要拿同一设计包验证。"
+        }
+      ],
+      "payment": [
+        {
+          "label": "Upwork · 旧目录维护与恢复链接",
+          "url": "https://www.upwork.com/freelance-jobs/apply/InDesign-catalog-update-Add-styles-wholesale-catalog-and-fix-crashing-file_~022126072553932709456/",
+          "summary": "2026 年 11 月 26 日招单挂牌 400 美元，含恢复图片链接、排版和打包交付。原帖直开 403，依据公开索引，恢复链接单项成交金额未见。"
+        },
+        {
+          "label": "Zevrix · InPreflight 定价",
+          "url": "https://zevrix.com/inpreflight/",
+          "summary": "厂商页面列一次性 99.95 美元，包含检查、报表与批量打包。它是现有工具的报价。"
+        }
+      ],
+      "test": "在授权的小型项目里先做一次素材恢复服务。与 Adobe 加 Mars 的常规作法比，记录手找时间、误选数和可确认的匹配数。",
+      "stop": "大部分任务靠目录和规则就能恢复，或客户只能为整包设计服务付款，就把恢复当交付步骤。"
+    },
+    {
+      "id": "bank-qa",
+      "short": "历史流水复核",
+      "title": "批量历史流水导出后的独立复核",
+      "status": "漏记影响待核",
+      "audience": "处理跨银行、不同版式的大批历史 PDF 的记账与对账团队。",
+      "impact": "完整任务是把历史流水核对清楚并交付可审查的账表。原文证实漏行、漏页和手工修正，平台收入对应转换产品。独立复核能减少多少工作或错误仍待核对。",
+      "hypothesis": "独立读取已导出的 CSV 和源文件，对高风险漏页、漏行、重复交易出一份可回到原页的差异记录。它的价值取决于复杂档案里是否比现有复核更快、更可靠。",
+      "problems": [
+        {
+          "label": "Reddit · 200 页旧流水 Excel 取数错位",
+          "url": "https://www.reddit.com/r/excel/comments/1f5mabn/how_to_parse_bank_statement_pdf_to_excel/",
+          "summary": "发帖人有约 200 页旧 PDF，提取后日期错列或并入摘要，银行只提供近两年的 CSV。"
+        },
+        {
+          "label": "Reddit · 只有 PDF 的旧流水",
+          "url": "https://www.reddit.com/r/Bookkeeping/comments/1pjdfab/pdf_bank_statements_to_csv/",
+          "summary": "另一个记账用户需把只有 PDF 的历史记录转为 CSV，想避免逐笔手工录入。回帖介绍 QuickBooks 等已有做法。"
+        },
+        {
+          "label": "G2 · DocuClipper 用户评价",
+          "url": "https://www.g2.com/products/docuclipper/reviews?page=2&qs=pros-and-cons",
+          "summary": "有 2026 年评价称转换明显省时，也分别提到漏页、余额需要修正或费用单列导致漏记。"
+        }
+      ],
+      "tools": [
+        {
+          "label": "Intuit · PDF 导入与并排检查",
+          "url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/import-transactions/manually-upload-transactions-quickbooks-online/L0rE9OXBz_US_en_US",
+          "summary": "QuickBooks 能导入英语 PDF 或图片，并排检查和手工改交易。"
+        },
+        {
+          "label": "DocuClipper · 对账和页覆盖",
+          "url": "https://www.docuclipper.com/docs/how-reconciliation-works/",
+          "summary": "DocuClipper 已检查总额、期初期末金额和页覆盖，并标记未对齐的账单。"
+        },
+        {
+          "label": "BankStmt · 本地复核",
+          "url": "https://bankstmtconverter.com/index.php/on-premise",
+          "summary": "BankStmt Desktop 已有本地转换、余额校验、低置信度字段和排除行清单。基础复核功能覆盖较多。"
+        }
+      ],
+      "payment": [
+        {
+          "label": "TrustMRR · Convert Bank Statement",
+          "url": "https://trustmrr.com/startup/convert-bank-statement",
+          "summary": "查询快照显示 Stripe 核验 31 美元 MRR、3 个活跃订阅。数字对应转换产品。"
+        },
+        {
+          "label": "TrustMRR · Bank Statement Converter",
+          "url": "https://trustmrr.com/startup/bank-statement-converter",
+          "summary": "另一转换产品快照显示 DodoPayments 核验 5 美元 MRR、1 个活跃订阅。"
+        },
+        {
+          "label": "Upwork · 财务对账工作簿",
+          "url": "https://www.upwork.com/freelance-jobs/apply/Financial-Reconciliation-Reporting-Workbook-Dashboard-Jan-Sep-2026_~022112951642683928070/",
+          "summary": "索引显示挂牌 15–25 美元/小时、已招 1 人。任务含现金余额对齐和检查页，也含报表交付。时薪是挂牌范围。"
+        }
+      ],
+      "test": "选跨银行或不同扫描版式的授权脱敏样本，对照 BankStmt 与 DocuClipper 的复核。比较遗漏、误报和找回原页的人工时间，再试一次有价复核。",
+      "stop": "现有工具与人工复核已达到买家的要求，或独立复核会增加工时，就停止这条候选。"
+    }
+  ],
+  "screened_out": [
+    {
+      "title": "审计交件预检",
+      "reason": "用户会反复追材料，已有产品在上传时检查错月、缺页、材料不合要求。在查到明确未覆盖人群前暂缓。",
+      "evidence": [
+        {
+          "label": "Reddit · 审计收件反复追问",
+          "url": "https://www.reddit.com/r/Accounting/comments/1qo4u7a/how_do_you_guys_handle_the_pbc_back_and_forth/",
+          "summary": "发帖人描述追客户资料的手工工作。"
+        },
+        {
+          "label": "Suralink 的文档预检",
+          "url": "https://www.suralink.com/document-prescreen-agent",
+          "summary": "上传即按请求核对完整性和匹配情况。"
+        },
+        {
+          "label": "Pingtail 的上传核对",
+          "url": "https://pingtail.com/product/receipts-and-documents",
+          "summary": "官方列日期、类型、缺页、错月与文件是否可读。"
+        }
+      ]
+    },
+    {
+      "title": "Shopify 供应商 CSV 上架前检查",
+      "reason": "有 SKU 错配和覆盖风险，也有相关人工任务预算。已有多种改前预览、面向供应商的库存同步和离线比较，单做通用检查优势不明。",
+      "evidence": [
+        {
+          "label": "Shopify Community · 供应商表格实务",
+          "url": "https://community.shopify.com/t/how-do-you-handle-supplier-spreadsheets-when-updating-your-store/676989/4",
+          "summary": "用户描述 SKU 与 Handle 映射、前导零和人工核对的麻烦。"
+        },
+        {
+          "label": "Ablestar 产品页",
+          "url": "https://apps.shopify.com/bulk-product-editor",
+          "summary": "已有文件导入、修改前后预览和撤销。"
+        },
+        {
+          "label": "Upwork · SKU 同步与供应商文档",
+          "url": "https://www.upwork.com/freelance-jobs/apply/Shopify-Product-SKU-Synchronisation-Supplier-Documentation_~022126097012162144192/",
+          "summary": "公开索引显示挂牌 250 美元，需要处理更广泛的目录工作。"
+        }
+      ]
+    },
+    {
+      "title": "Shopify 打款差额对账",
+      "reason": "用户确实报告过打款、费用和退款需人工核对。当前 QuickBooks 可建议匹配，A2X 已可追到订单并识别部分异常。先查清更细的例外。",
+      "evidence": [
+        {
+          "label": "Reddit · Shopify 打款对账讨论",
+          "url": "https://www.reddit.com/r/quickbooksonline/comments/1xury9p/how_are_you_handling_shopify_payout/",
+          "summary": "公开讨论里有人询问怎样处理现有打款记录。"
+        },
+        {
+          "label": "Intuit · Shopify 接入帮助",
+          "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/manage-integrations/connect-shopify-quickbooks-online/L1Xv7ZCFB_ROW_en",
+          "summary": "核对打款后可创建存款并获得银行匹配建议。"
+        },
+        {
+          "label": "A2X · Shopify 对账能力",
+          "url": "https://www.a2xaccounting.com/ecommerce-accounting-hub/how-a2x-works-with-shopify",
+          "summary": "现有产品含费用、退款、单笔回溯和部分第三方异常检查。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "date": "2026-11-30",
+  "sources": {
+    "reddit": {
+      "name": "Reddit",
+      "short": "Reddit",
+      "unit": "篇讨论",
+      "screened": 12,
+      "eligible": 8,
+      "included": 6,
+      "method": "两条检索分别限定 r/CapCut 与 r/davinciresolve，按返回顺序读每条查询前 6 个不同帖子的正文。收录包含已有字幕纠错、分行样式、时间轴、导入导出或续改的帖子，排除泛推荐、纯宣传与仅从头生成字幕。两组分别有 3 条和 5 条符合，每组最多取 3 条。回帖只用于记录进展。日期保留网页所示相对时间或标记未核定。",
+      "queries": [
+        "site:reddit.com/r/CapCut SRT import export caption timing line break template",
+        "site:reddit.com/r/davinciresolve SRT captions reimport export timecode line breaks subtitle"
+      ]
+    },
+    "official": {
+      "name": "官方反馈区",
+      "short": "官方反馈",
+      "unit": "条反馈",
+      "screened": 10,
+      "eligible": 9,
+      "included": 6,
+      "method": "Adobe Community 与 Subtitle Edit 官方 GitHub 两组分别按返回顺序检查前 5 个去重的本站页面。Adobe 5 个、Subtitle Edit 4 个页面有具体字幕返修反馈，每组最多收前 3 条。一页计一条。已回答、绕行、开放投票和发布修复按原页面状态记录。",
+      "queries": [
+        "site:community.adobe.com Premiere Pro captions SRT import export line breaks batch subtitle feedback",
+        "site:github.com/SubtitleEdit/subtitleedit/issues subtitle SRT split lines timing import export feature request"
+      ]
+    },
+    "upwork": {
+      "name": "Upwork",
+      "short": "Upwork",
+      "unit": "条招单",
+      "screened": 18,
+      "eligible": 11,
+      "included": 7,
+      "method": "四组查询按返回顺序各检查最多 5 个 Upwork 独立招单，按招单编号去重，共 5、5、5、3 条，符合者分别为 2、4、4、1 条。只收明确校对或质检现有视频字幕的招单，按查询顺序取前 7 条。7 条原页在查询环境直开均为 403，以 Upwork 原帖的公开搜索索引摘录核对。招募与成交状态未核实。近似招单的买家身份未核实。",
+      "queries": [
+        "site:upwork.com/freelance-jobs/apply/ subtitles \"SRT\" \"quality control\" existing",
+        "site:upwork.com/freelance-jobs/apply/ subtitle \"SRT\" \"proofread\" edit existing video",
+        "site:upwork.com/freelance-jobs/apply/ subtitles \"SRT\" sync correct existing captions",
+        "site:upwork.com/freelance-jobs/apply/ video \"existing subtitles\" captions timing revise"
+      ]
+    }
+  },
+  "findings": [
+    "Reddit 和官方反馈都出现了分行与时间码问题。用同一份 SRT 在两款剪辑工具里往返测试，核对字幕条数、分行和起止时间。逐词样式在剪辑项目里单独验收。",
+    "7 条 Upwork 招单中，5 条以文本纠错为主，2 条是整套返修或质检。其中 3 条还提到调整时间码。可以把校对白、校时间、校行长和交回修订 SRT 写进我们的交付检查。",
+    "6 条招单列了价格或区间，另 1 条请人报价。按小时、按项目和打包工作分别看，这些是挂牌条件。"
+  ],
+  "records": [
+    {
+      "id": "RD01",
+      "source": "reddit",
+      "product": "CapCut",
+      "date": "页面显示约 2 个月前",
+      "category": "project revision",
+      "observation": "切换时间轴后，搜索字幕能找到词，播放头却不跳转，发帖人只好关闭项目再打开。",
+      "follow_up": "回帖建议暂时导出 SRT，在文本编辑器找时间码。原帖未确认采用。",
+      "status": "用户发帖",
+      "locator": "r/CapCut · 查询第 3 条",
+      "url": "https://www.reddit.com/r/CapCut/comments/1wi8ndm/playhead_doesnt_move_to_the_selected_caption_im/"
+    },
+    {
+      "id": "RD02",
+      "source": "reddit",
+      "product": "CapCut",
+      "date": "页面显示约 3 年前",
+      "category": "style/layout",
+      "observation": "导入本地 SRT 后套文字模板，字幕有时消失，逐词高亮变成整段同色。",
+      "follow_up": "发帖人说未找到解法。回帖建议先把字幕转语音，再用自动字幕重新生成。",
+      "status": "用户发帖",
+      "locator": "r/CapCut · 查询第 5 条",
+      "url": "https://www.reddit.com/r/CapCut/comments/1bceucx/text_templates_dont_function_right_with_imported/"
+    },
+    {
+      "id": "RD03",
+      "source": "reddit",
+      "product": "CapCut",
+      "date": "页面显示约 3 年前",
+      "category": "text correction",
+      "observation": "自动字幕漏了一小段对白，用普通文字补上后，和其他字幕的样式及逐词动画不一致。",
+      "follow_up": "有人说在网页端重新识别解决了自己的问题。原帖未确认。",
+      "status": "用户发帖",
+      "locator": "r/CapCut · 查询第 6 条",
+      "url": "https://www.reddit.com/r/CapCut/comments/18u1hue/what_to_do_when_auto_caption_wont_detect_voice/"
+    },
+    {
+      "id": "RD04",
+      "source": "reddit",
+      "product": "DaVinci Resolve",
+      "date": "具体发帖日未核定",
+      "category": "export/import",
+      "observation": "导入译者交付的项目后，影片前段反复出现同一句。另打开交付用 SRT，发现文件本身也有重复。",
+      "follow_up": "发帖人在两个编辑器看到重复，考虑让对方重新导出。未见结果。",
+      "status": "用户发帖",
+      "locator": "r/davinciresolve · 查询第 2 条",
+      "url": "https://www.reddit.com/r/davinciresolve/comments/1xrwlg5/help_subtitles_issue_ive_never_come_across_before/"
+    },
+    {
+      "id": "RD05",
+      "source": "reddit",
+      "product": "DaVinci Resolve",
+      "date": "页面显示约 3 个月前",
+      "category": "style/layout",
+      "observation": "自动字幕按字数上限截断，分段和句子或片段对不上，只能手动调整。",
+      "follow_up": "有人建议改字符数和停顿阈值再手修。原帖未确认。",
+      "status": "用户发帖",
+      "locator": "r/davinciresolve · 查询第 3 条",
+      "url": "https://www.reddit.com/r/davinciresolve/comments/1vnsclw/ai_subtitles_can_you_set_it_so_it_is_per_sentence/"
+    },
+    {
+      "id": "RD06",
+      "source": "reddit",
+      "product": "DaVinci Resolve",
+      "date": "页面显示约 5 个月前",
+      "category": "timing",
+      "observation": "导演在 SRT 上标注保留或删减后，发帖人希望按原时间码回导。按时间码插入没反应，普通插入落到播放头位置，只能手工定位。",
+      "follow_up": "回复建议检查帧率和起始时间码。原帖未确认。",
+      "status": "用户发帖",
+      "locator": "r/davinciresolve · 查询第 4 条",
+      "url": "https://www.reddit.com/r/davinciresolve/comments/1u6u5rs/resolve_srt_import_to_timeline_doesnt_respect/"
+    },
+    {
+      "id": "OFF01",
+      "source": "official",
+      "product": "Premiere Pro",
+      "date": "2026-04-01",
+      "category": "style/layout",
+      "observation": "用户先在转录稿里手动分段，生成字幕时软件会依据设置重新切分，用户希望保留已经调好的分段。",
+      "follow_up": "社区专家称 Premiere 26.0.1 直接导入 SRT 可以保留文件内换行。生成字幕时保留转录分段是另一个操作，未见发布确认。",
+      "status": "开放投票",
+      "locator": "Adobe Community · 功能请求",
+      "url": "https://community.adobe.com/feature-requests-730/improvements-to-splitting-and-text-import-in-transcript-and-caption-workflows-1555969"
+    },
+    {
+      "id": "OFF02",
+      "source": "official",
+      "product": "Premiere Pro",
+      "date": "2022-06-07",
+      "category": "export/import",
+      "observation": "多个项目导入 SRT 时出现通用错误，更换文件、改名、重启均无效。",
+      "follow_up": "另一位用户说，在 Premiere 23.1.0 将文件以 UTF-8 和 LF 重新保存后可导入。这是社区提供的绕法。",
+      "status": "社区已回答",
+      "locator": "Adobe Community · 导入问题",
+      "url": "https://community.adobe.com/questions-729/captions-srt-will-not-import-the-importer-reported-a-generic-error-1391412"
+    },
+    {
+      "id": "OFF03",
+      "source": "official",
+      "product": "Premiere Pro",
+      "date": "2025-01-06",
+      "category": "export/import",
+      "observation": "字幕导出快捷键一次只输出一个文件，用户希望批量导出 SRT。",
+      "follow_up": "Adobe 员工建议在项目面板选中多条序列，再用 File > Export > Captions。社区专家补充，每个序列仍限一个外挂字幕文件。",
+      "status": "Adobe 员工给出步骤",
+      "locator": "Adobe Community · 批量导出",
+      "url": "https://community.adobe.com/questions-729/batch-export-srt-files-1416051"
+    },
+    {
+      "id": "OFF04",
+      "source": "official",
+      "product": "Subtitle Edit",
+      "date": "2026-09-26",
+      "category": "timing",
+      "observation": "合并两个 SRT 时，相近或重叠的时间段会并成一个字幕块。用户希望能保留为两个条目，例如两人同时说话。",
+      "follow_up": "未看到维护者确认已实现。",
+      "status": "问题单开放",
+      "locator": "GitHub Issues · #15357",
+      "url": "https://github.com/SubtitleEdit/subtitleedit/issues/15357"
+    },
+    {
+      "id": "OFF05",
+      "source": "official",
+      "product": "Subtitle Edit",
+      "date": "2025-12-07",
+      "category": "style/layout",
+      "observation": "按字符数拆字幕容易切断短语，需要手动重新分段。用户希望能按标点或意群边界拆分。",
+      "follow_up": "后续回复补充了按标点和内容重新分配时间的建议。未看到维护者确认发布。",
+      "status": "社区讨论",
+      "locator": "GitHub Discussions · #10115",
+      "url": "https://github.com/SubtitleEdit/subtitleedit/discussions/10115"
+    },
+    {
+      "id": "OFF06",
+      "source": "official",
+      "product": "Subtitle Edit",
+      "date": "2026-07-30",
+      "category": "style/layout",
+      "observation": "用户报告同一份 SRT 用相同设置重排长行，5.1.0 会生成额外条目并改动各段时间。他只想在原条目里换行。",
+      "follow_up": "维护者称这是拆分选项的设计行为，建议关闭该选项。是否符合用户预期仍需操作核对。",
+      "status": "开放，维护者给出设置",
+      "locator": "GitHub Issues · #12995",
+      "url": "https://github.com/SubtitleEdit/subtitleedit/issues/12995"
+    },
+    {
+      "id": "UW01",
+      "source": "upwork",
+      "product": "中性西语字幕质检",
+      "date": "2026-09-22",
+      "category": "text correction",
+      "observation": "质检已翻译的影视字幕，改不自然的表达并核对字幕与对白，要求有 SRT 经验。",
+      "follow_up": "挂牌 100 美元固定价，正文称费用逐项目商定。",
+      "status": "Upwork 公开索引摘录 · 原帖直开 403",
+      "locator": "查询 1 · 第 1 条",
+      "url": "https://www.upwork.com/freelance-jobs/apply/Neutral-Spanish-Subtitling-Specialist-for-SRT-Quality-Control-Review-Film-Video-Content_~022102382284665648415/",
+      "budget_visible": true
+    },
+    {
+      "id": "UW02",
+      "source": "upwork",
+      "product": "西语在线课程上线质检",
+      "date": "2026-11-05",
+      "category": "project revision",
+      "observation": "检查已有课程视频、SRT、屏幕文字和脚本，整理错误与不一致，交由编辑修改。",
+      "follow_up": "挂牌 201 美元固定价，覆盖整门课程的质检。",
+      "status": "Upwork 公开索引摘录 · 原帖直开 403",
+      "locator": "查询 1 · 第 2 条",
+      "url": "https://www.upwork.com/freelance-jobs/apply/Spanish-learning-course_~022118368990231644373/",
+      "budget_visible": true
+    },
+    {
+      "id": "UW03",
+      "source": "upwork",
+      "product": "法语 SRT 校对与修正",
+      "date": "索引显示约 4 周前",
+      "category": "text correction",
+      "observation": "对照视频音频逐条核对已有法语 SRT，修错字、漏词和不一致，必要时调整时间码。",
+      "follow_up": "挂牌 7–12 美元/小时。",
+      "status": "Upwork 公开索引摘录 · 原帖直开 403",
+      "locator": "查询 2 · 第 1 条",
+      "url": "https://www.upwork.com/freelance-jobs/apply/SRT-Subtitle-Proofreading-Correction-French-High-Accuracy-Required_~022117243022494104504/",
+      "budget_visible": true
+    },
+    {
+      "id": "UW04",
+      "source": "upwork",
+      "product": "8 个英语短视频 SRT 校对",
+      "date": "2026-11-15",
+      "category": "text correction",
+      "observation": "校对已有 8 份英语 SRT，每个视频约 1–4 分钟。",
+      "follow_up": "整单挂牌 20 美元固定价。",
+      "status": "Upwork 公开索引摘录 · 原帖直开 403",
+      "locator": "查询 2 · 第 2 条",
+      "url": "https://www.upwork.com/freelance-jobs/apply/Urgent-English-proofing_~022122050415035580669/",
+      "budget_visible": true
+    },
+    {
+      "id": "UW05",
+      "source": "upwork",
+      "product": "德语 SRT 校对与修正",
+      "date": "索引显示约 3 个月前",
+      "category": "text correction",
+      "observation": "用法语原片对照德语字幕，纠正错漏和绘画术语，必要时调整时间码。",
+      "follow_up": "挂牌 7–12 美元/小时。文本与法语招单相似，买家身份未核定。",
+      "status": "Upwork 公开索引摘录 · 原帖直开 403",
+      "locator": "查询 2 · 第 4 条",
+      "url": "https://www.upwork.com/freelance-jobs/apply/SRT-Subtitle-Proofreading-Correction-German-High-Accuracy-Required_~022082555091161886803/",
+      "budget_visible": true
+    },
+    {
+      "id": "UW06",
+      "source": "upwork",
+      "product": "泰米尔语视频字幕与转写校对",
+      "date": "2026-11-16",
+      "category": "text correction",
+      "observation": "校正 AI 转写草稿，校对长视频和约 25 条短视频的字幕、标题和屏幕文字。试做要求校一套字幕。",
+      "follow_up": "正文列出 25 美元试做和后续 120 美元/月的打包任务。",
+      "status": "Upwork 公开索引摘录 · 原帖直开 403",
+      "locator": "查询 2 · 第 5 条",
+      "url": "https://www.upwork.com/freelance-jobs/apply/Native-Tamil-Transcriber-Proofreader-for-Devotional-Videos-Ongoing_~022122155440050127913/",
+      "budget_visible": true
+    },
+    {
+      "id": "UW07",
+      "source": "upwork",
+      "product": "流媒体英语字幕质检",
+      "date": "索引显示约 3 周前",
+      "category": "project revision",
+      "observation": "用 Subtitle Edit 打开已有英文字幕，校对白、调时间码，检查行长、阅读速度和格式，再交回修订后的 SRT。",
+      "follow_up": "未见公开金额。正文请申请人按影片或集报价，站内标签显示按小时。",
+      "status": "Upwork 公开索引摘录 · 原帖直开 403",
+      "locator": "查询 3 · 第 1 条",
+      "url": "https://www.upwork.com/freelance-jobs/apply/Freelance-Subtitle-Quality-Check-Editor-English-Subtitles-Streaming-Platform_~022120120840709427683/",
+      "budget_visible": false
+    }
+  ]
+}

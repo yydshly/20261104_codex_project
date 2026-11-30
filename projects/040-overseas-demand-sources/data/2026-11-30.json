@@ -1,0 +1,382 @@
+{
+  "date": "2026-11-30",
+  "topic": "海外口播视频的字幕编辑与返修",
+  "finding": "两种来源都出现了字幕排版、时间对齐和跨工具交接。优先拿同一段口播复验导出、改字和回导，检查分行与时间轴。",
+  "categories": {
+    "export/import": "导入导出",
+    "timing": "时间对齐",
+    "text correction": "文本纠错",
+    "style/layout": "样式排版",
+    "project revision": "项目返修",
+    "usage limit": "用量限制",
+    "other": "其他"
+  },
+  "feedback_sources": {
+    "product-hunt": {
+      "name": "Product Hunt",
+      "rule": "固定查三款产品的第一屏发布讨论，按公开文本的页面顺序读取。排除开发者发言、泛泛赞美和重复跟帖。每页最多收 4 条具体操作、请求或疑问，总上限 8 条。两页有可见讨论，共 12 条非开发者留言，去掉一条重复跟帖后有 6 条符合条件，按页上限收录 4 条。网页搜索可读部分文本，未认证的直接 HTTP 请求三页均返回 403。",
+      "pages": [
+        {
+          "product": "Quick Sub 2",
+          "url": "https://www.producthunt.com/products/quick-sub-2-video-subtitling",
+          "visible": 7,
+          "included": 4,
+          "note": "6 条符合，按页上限取前 4。只读首屏，开发者回复附在相应样本。"
+        },
+        {
+          "product": "Subcap",
+          "url": "https://www.producthunt.com/products/subcap?launch=subcap",
+          "visible": 5,
+          "included": 0,
+          "note": "5 条首屏留言，常见话题为 Android 上架与静音观看。"
+        },
+        {
+          "product": "Vadoo AI",
+          "url": "https://www.producthunt.com/products/vadootv-2-0?launch=vadoo-ai",
+          "visible": null,
+          "included": 0,
+          "note": "页面显示 3 条产品评价，未读到发布讨论。发布讨论数量未知。"
+        }
+      ]
+    },
+    "appsumo": {
+      "name": "AppSumo",
+      "rule": "固定读四款产品公开评价首页。页面选项显示 Newest / All tacos，每页检查前 5 条。依页面顺序，每款最多收 3 条带已验证买家标记、且指向具体字幕操作或项目返修的评价。保留可用的正反例，排除泛泛赞美、只谈配音或上传、仅谈客服及厂商跟帖。共检查 20 条，符合条件 10 条，按上限收录 8 条。页面序号和总条数是查询时观察，后续可能变动。",
+      "pages": [
+        {
+          "product": "RenderCut",
+          "url": "https://appsumo.com/products/rendercut/reviews/",
+          "visible": 5,
+          "included": 3,
+          "note": "页面显示第 1–5 条，共 40 条。收录第 2、3、5 条。"
+        },
+        {
+          "product": "Vmaker AI",
+          "url": "https://appsumo.com/products/vmaker/reviews/",
+          "visible": 5,
+          "included": 1,
+          "note": "页面显示第 1–5 条，共 86 条。收录第 3 条。"
+        },
+        {
+          "product": "SubEasy.ai",
+          "url": "https://appsumo.com/products/subeasy-ai/reviews/",
+          "visible": 5,
+          "included": 1,
+          "note": "页面显示第 1–5 条，共 53 条。收录第 2 条。"
+        },
+        {
+          "product": "CaptionBolt",
+          "url": "https://appsumo.com/products/captionbolt/reviews/",
+          "visible": 5,
+          "included": 3,
+          "note": "页面显示第 1–5 条，共 17 条。5 条均符合，按上限收录第 1、2、3 条。"
+        }
+      ]
+    }
+  },
+  "feedback": [
+    {
+      "id": "PH01",
+      "source": "product-hunt",
+      "product": "Quick Sub 2",
+      "date": "页面显示约 5 个月前",
+      "category": "export/import",
+      "locator": "Leopold 的留言",
+      "observation": "希望把字幕单独导出为 SRT 或 ASS，在其他工具继续修改。也询问系列作品能否复用样式。",
+      "follow_up": "开发者随后称已加入 SRT，保存的项目可当作预设。",
+      "url": "https://www.producthunt.com/products/quick-sub-2-video-subtitling",
+      "status": "公开社区账号，购买状态未知。"
+    },
+    {
+      "id": "PH02",
+      "source": "product-hunt",
+      "product": "Quick Sub 2",
+      "date": "页面显示约 5 个月前",
+      "category": "style/layout",
+      "locator": "Qifeng Zheng 的留言",
+      "observation": "担心非直角旋转的字幕在画布预览和烧录输出中存在位置偏移。",
+      "follow_up": "开发者称测试未观察到偏移。此条作为待复现问题。",
+      "url": "https://www.producthunt.com/products/quick-sub-2-video-subtitling",
+      "status": "公开社区账号，购买状态未知。"
+    },
+    {
+      "id": "PH03",
+      "source": "product-hunt",
+      "product": "Quick Sub 2",
+      "date": "页面显示约 5 个月前",
+      "category": "style/layout",
+      "locator": "Melek 的留言",
+      "observation": "希望用方向键按像素微调画布上的字幕位置。",
+      "follow_up": "开发者称已加进 2.2.0。",
+      "url": "https://www.producthunt.com/products/quick-sub-2-video-subtitling",
+      "status": "公开社区账号，购买状态未知。"
+    },
+    {
+      "id": "PH04",
+      "source": "product-hunt",
+      "product": "Quick Sub 2",
+      "date": "页面显示约 5 个月前",
+      "category": "timing",
+      "locator": "Halil Çekin 的留言",
+      "observation": "询问时间轴是否能吸附到视频帧或音频提示点，以便精调口型同步。",
+      "follow_up": "开发者称 2.2.0 支持靠近帧起点时吸附，音频提示点未获确认。",
+      "url": "https://www.producthunt.com/products/quick-sub-2-video-subtitling",
+      "status": "公开社区账号，购买状态未知。"
+    },
+    {
+      "id": "AS01",
+      "source": "appsumo",
+      "product": "RenderCut",
+      "date": "2026-01-24",
+      "category": "style/layout",
+      "locator": "第 2 条",
+      "observation": "担心社媒按钮遮住字幕。买家称因缺安全区或边距预览而不敢导出，并表示加上这项功能就愿意升级。",
+      "url": "https://appsumo.com/products/rendercut/reviews/good-so-far-but-one-standout-negative-372490/",
+      "status": "页面标为已验证买家。"
+    },
+    {
+      "id": "AS02",
+      "source": "appsumo",
+      "product": "RenderCut",
+      "date": "2026-01-12",
+      "category": "project revision",
+      "locator": "第 3 条",
+      "observation": "一度无法打开新旧项目继续工作。",
+      "follow_up": "买家后续反馈获得快速帮助，厂商称临时问题已经修复。",
+      "url": "https://appsumo.com/products/rendercut/reviews/very-good-371714/",
+      "status": "页面标为已验证买家。"
+    },
+    {
+      "id": "AS03",
+      "source": "appsumo",
+      "product": "RenderCut",
+      "date": "2025-12-08",
+      "category": "text correction",
+      "locator": "第 5 条",
+      "observation": "没有英式英语选项，买家需要反复手工改词。",
+      "follow_up": "厂商随后称已新增英式英语选项。",
+      "url": "https://appsumo.com/products/rendercut/reviews/rendercut-369281/",
+      "status": "页面标为已验证买家。"
+    },
+    {
+      "id": "AS04",
+      "source": "appsumo",
+      "product": "Vmaker AI",
+      "date": "2024-12-08",
+      "category": "timing",
+      "locator": "第 3 条",
+      "observation": "AI 剪辑后字幕约从第 20 秒开始不同步，单独生成字幕却能对齐。买家询问怎样从某一时间点起手工平移。",
+      "follow_up": "买家后来更新称其已报告的问题均获修复，页面未单独显示正文更新日期。",
+      "url": "https://appsumo.com/products/vmaker/reviews/has-issues-but-the-team-does-their-best-331625/",
+      "status": "页面标为已验证买家。"
+    },
+    {
+      "id": "AS05",
+      "source": "appsumo",
+      "product": "SubEasy.ai",
+      "date": "2026-09-18",
+      "category": "project revision",
+      "locator": "第 2 条",
+      "observation": "团队希望在协作时分清最终字幕文件与应该弃用的旧版。",
+      "follow_up": "厂商称当时版本管理未列入路线图，并说这是首次收到这项请求。",
+      "url": "https://appsumo.com/products/subeasy-ai/reviews/getting-better-a-professional-team-app-394566/",
+      "status": "页面标为已验证买家。"
+    },
+    {
+      "id": "AS06",
+      "source": "appsumo",
+      "product": "CaptionBolt",
+      "date": "2026-11-23",
+      "category": "text correction",
+      "locator": "第 1 条",
+      "observation": "批做 22 条竖屏短片时出现人名识别错误。买家通过点开字幕行手动改字，再导出成片。",
+      "follow_up": "同一买家也提到用量上限，本条主主题保留为文本纠错。",
+      "url": "https://appsumo.com/products/captionbolt/reviews/fast-beautiful-captions-a-flawless-mcp-402835/",
+      "status": "页面标为已验证买家。"
+    },
+    {
+      "id": "AS07",
+      "source": "appsumo",
+      "product": "CaptionBolt",
+      "date": "2026-11-22",
+      "category": "export/import",
+      "locator": "第 2 条",
+      "observation": "正向案例。买家能导出透明字幕层给其他编辑器使用，也可以手工调 AI 初剪。",
+      "url": "https://appsumo.com/products/captionbolt/reviews/others-promised-caption-bolt-delivered-402735/",
+      "status": "页面标为已验证买家。"
+    },
+    {
+      "id": "AS08",
+      "source": "appsumo",
+      "product": "CaptionBolt",
+      "date": "2026-11-13",
+      "category": "usage limit",
+      "locator": "第 3 条",
+      "observation": "买家认为应先把素材剪好再上传，避免复杂重剪消耗处理配额，并购买了 Tier 2。",
+      "follow_up": "厂商回复提及编辑器会更新。",
+      "url": "https://appsumo.com/products/captionbolt/reviews/as-a-beginner-in-editing-absolutely-lov-400950/",
+      "status": "页面标为已验证买家。"
+    }
+  ],
+  "examples": [
+    {
+      "id": "AS-X01",
+      "source": "appsumo",
+      "product": "RenderCut",
+      "date": "2025-05-21",
+      "category": "export/import",
+      "locator": "历史买家原评",
+      "observation": "导出 SRT 手工纠错后再导回，原本每组几个词的短句变成长句，买家表示可读性下降。",
+      "follow_up": "厂商提供更细粒度导出的办法。买家 9 月更新称仍在外部完成剪辑，只用它做动态字幕。",
+      "url": "https://appsumo.com/products/rendercut/reviews/useful-but-needs-to-add-some-features-a-349342/",
+      "status": "页面标为已验证买家。"
+    },
+    {
+      "id": "AS-X02",
+      "source": "appsumo",
+      "product": "SubEasy.ai",
+      "date": "2025-07-04",
+      "category": "timing",
+      "locator": "历史买家原评",
+      "observation": "买家认为转写文本准确，但字幕常早于发声出现、也提前消失。",
+      "follow_up": "厂商当时表示会改善时间戳。",
+      "url": "https://appsumo.com/products/subeasy-ai/reviews/great-accuracy-354335/",
+      "status": "页面标为已验证买家。"
+    },
+    {
+      "id": "AS-X03",
+      "source": "appsumo",
+      "product": "Vmaker AI",
+      "date": "2024-10-21",
+      "category": "timing",
+      "locator": "历史买家原评",
+      "observation": "买家说字幕动画无法跟住口播措辞和节奏，新增一行字幕也麻烦，一部分操作仍使用 VEED。",
+      "url": "https://appsumo.com/products/vmaker/reviews/promising-325107/",
+      "status": "页面标为已验证买家。"
+    }
+  ],
+  "trend_method": "先固定四个英文任务词和大类对照词，检查候选主题页，并用带站点限定的精确词复查缺项。再定向补查两个邻近大类和两个品牌词。搜索量和两年变化取 2026-11-30 访问时公开主题页所示。空值表示没有核实到公开数值。大类、品牌和具体任务词覆盖不同搜索群体，不合计搜索量。",
+  "trends": [
+    {
+      "term": "subtitle generator",
+      "group": "固定查询",
+      "volume": null,
+      "growth": null,
+      "window": null,
+      "url": "https://explodingtopics.com/topic/subtitle-generator",
+      "note": "候选页返回 404，定向检索也未核到同名公开主题页。"
+    },
+    {
+      "term": "auto captions",
+      "group": "固定查询",
+      "volume": null,
+      "growth": null,
+      "window": null,
+      "url": "https://explodingtopics.com/topic/auto-captions",
+      "note": "候选页返回 404，定向检索也未核到同名公开主题页。"
+    },
+    {
+      "term": "video transcription",
+      "group": "固定查询",
+      "volume": null,
+      "growth": null,
+      "window": null,
+      "url": "https://explodingtopics.com/topic/video-transcription",
+      "note": "候选页返回 404，定向检索也未核到同名公开主题页。"
+    },
+    {
+      "term": "AI video generator",
+      "group": "固定查询",
+      "volume": 1830000,
+      "growth": 156,
+      "window": "2 years",
+      "url": "https://explodingtopics.com/topic/ai-video-generator",
+      "note": "视频生成大类。公开图表 2024-10 至 2026-09。"
+    },
+    {
+      "term": "AI transcription",
+      "group": "补充查询",
+      "volume": 14800,
+      "growth": 175,
+      "window": "2 years",
+      "url": "https://explodingtopics.com/topic/ai-transcription",
+      "note": "转写邻近大类。公开图表 2024-10 至 2026-09。"
+    },
+    {
+      "term": "AI video editor",
+      "group": "补充查询",
+      "volume": 246000,
+      "growth": 167,
+      "window": "2 years",
+      "url": "https://explodingtopics.com/topic/ai-video-editor",
+      "note": "编辑器邻近大类。公开图表 2024-10 至 2026-09。"
+    },
+    {
+      "term": "Opus Clip",
+      "group": "补充查询",
+      "volume": 673000,
+      "growth": -15,
+      "window": "2 years",
+      "url": "https://explodingtopics.com/topic/opus-clip",
+      "note": "长视频转短片的品牌词。公开图表 2024-10 至 2026-09。"
+    },
+    {
+      "term": "Zubtitle",
+      "group": "补充查询",
+      "volume": 720,
+      "growth": -65,
+      "window": "2 years",
+      "url": "https://explodingtopics.com/topic/zubtitle",
+      "note": "字幕编辑产品品牌词。公开图表 2024-12 至 2026-11。"
+    }
+  ],
+  "revenue_method": "围绕字幕、转录和剪辑定向选取五个能读到收入披露的 Indie Hackers 案例，保留披露日期和原始口径。含四个正收入与一个尚无收入的样本，均为创始人自报。月收入与月度经常性收入（MRR）分别保留，跨项目不汇总。",
+  "revenue": [
+    {
+      "product": "SubEasy",
+      "date": "2024-10-25",
+      "amount": 1500,
+      "display": "1,500 美元/月",
+      "note": "创始人自行填报，未经独立核验。业务包含字幕与转录。",
+      "url": "https://www.indiehackers.com/product/subeasy/revenue",
+      "verification": "self-reported"
+    },
+    {
+      "product": "GGLOT",
+      "date": "2021-04（页面月份）",
+      "amount": 10000,
+      "display": "10,000 美元/月",
+      "note": "产品页自报，业务包含字幕和转录。2020-09-05 曾另行自报 MRR 750 美元。",
+      "url": "https://www.indiehackers.com/product/gglot",
+      "verification": "self-reported",
+      "earlier_disclosure": "https://www.indiehackers.com/post/gglot-saas-startup-hits-750-mrr-74f753e807"
+    },
+    {
+      "product": "Zubtitle",
+      "date": "2022-07-13",
+      "amount": 105000,
+      "display": "105,000 美元/月",
+      "note": "创始人自行填报，未经独立核验。历史产品收入。",
+      "url": "https://www.indiehackers.com/product/zubtitle/revenue",
+      "verification": "self-reported"
+    },
+    {
+      "product": "VidClean",
+      "date": "2026-08-20",
+      "amount": 51,
+      "display": "51 美元 MRR",
+      "note": "创始人在帖子自报，未经独立核验。产品组合有多种剪辑工具，其中包含字幕。",
+      "url": "https://www.indiehackers.com/post/i-posted-here-at-9-mrr-a-month-ago-heres-what-actually-happened-since-qkPcaZtZzfk9g5M45XeY",
+      "verification": "self-reported"
+    },
+    {
+      "product": "Submagic.pro",
+      "date": "2023-11-11",
+      "amount": 0,
+      "display": "当时尚无收入",
+      "note": "创始人在帖子自报。当时提供免费字幕生成。产品域名为 Submagic.pro。",
+      "url": "https://www.indiehackers.com/post/there-was-no-free-product-so-i-built-one-iAjOe9EItZKfB3UBl227",
+      "verification": "self-reported"
+    }
+  ]
+}

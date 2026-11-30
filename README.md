@@ -43,6 +43,7 @@
 | 035 | [App 数据统计与趋势观察](projects/035-app-opportunity-radar/README.md) | [Stringers讨论起点](https://x.com/stringers_cn/status/2121445525006524627) · Apple公开接口 · [google-play-scraper](https://github.com/facundoolano/google-play-scraper) | 阶段一定位为持续采集、统计和图表展示，判断交给人。覆盖iOS中美日英与安卓美日英，保留连续榜单、评分、场景能力标签和评论证据；期间上榜池包含已离榜产品，持榜与7日评分注明有效天数，多产品曲线可勾选对比。快照含14张返回榜单、8天历史、1,808条市场观测和728条有效评论；原引导图保留并说明早期设想与当前执行的边界，公开固定快照与本机每日任务独立。 | [原引导图与阶段理解](#app-opportunity-radar-guide) | [阶段说明与统计看板](https://yydshly.github.io/20261104_codex_project/035-app-opportunity-radar/) |
 | 036 | [48 条创作资源研究](projects/036-creative-resource-research/README.md) | [48 条原帖清单](docs/036-creative-resource-research/source-list.tsv) | 研究 48 条 X 原始链接，按数字人、视频制作、3D 与 WebGL、Agent 工作流、内容玩法与变现、小游戏划分为六大模块和 25 个小模块。逐条对照原作、技术做法和适用条件，把可以借用的步骤、效果验收和投入前要核对的条件沉淀为项目决策依据。 | [本轮研究引导图](#creative-resource-research-guide) | [在线总览与逐条分析](https://yydshly.github.io/20261104_codex_project/036-creative-resource-research/) |
 | 039 | [个人项目经验复用](projects/039-practice-to-skill/README.md) | 抖音自建 Skill 话题 | 暂存。换电脑或换 AI 后，之前试出来的做法怎么接着用？留了一段复盘提示，等同类任务出现时再试。 | [讨论引导图](#practice-to-skill-guide) | — |
+| 040 | [海外需求研究库](projects/040-overseas-demand-sources/README.md) | [Alin A 原帖](https://x.com/Alinsees/status/2126559028302024877) · 12 个公开网站、调查与采购记录 | 从完整任务查重复问题、实际代价、现有解法与付款方，支持跨行业选题、竞品对照和付费试点。保留拨款交件、医疗退款结案和旅行代理扣款核对三个待验证方向。 | [原研究引导图](#overseas-demand-sources-guide) | [在线研究与原文](https://yydshly.github.io/20261104_codex_project/040-overseas-demand-sources/) |
 | 041 | [rederive · 开源代码库设计决策研究](projects/041-rederive-study/README.md) | [rederive](https://github.com/EricJujianZou/rederive) | 研究开源 Skill 如何把陌生代码库的关键决策整理成可续做的推导练习，并按约束、取舍和源码出处沉淀可复用案例。收录官方 Express 示例与 AI 短片的试用设想。 | [研究引导图](#rederive-guide) | — |
 | 042 | [星野手记 · 从真实天空到自己的生活](projects/city-sky-guide/README.md) | 自主产品探索 · [天文数据与素材来源](docs/city-sky-guide/data/SOURCES.md) | 围绕认识星星、星空与情绪、放松与拍照三条主线，把真实地点与时间、可拖动3D星图、自然语音、文化故事和观测手记串成体验。保留科学依据、史实与创作标识，手机户外精度与长期使用价值继续验证。 | [产品效果与全景](#city-sky-guide) | [在线体验](https://yydshly.github.io/20261104_codex_project/city-sky-guide/) |
 
@@ -561,6 +562,18 @@ Adam Chernick 个人制作、扩展和组合的网页 3D 实验，部分基于 T
 保留价值在于让下次做同类任务时，自己和 AI 能沿用已经验证的判断与验收标准，减少重复试错和交代。采纳前结合实际改善、适用条件和执行代价，由本人决定是否写入工作 Skill。
 
 [完整讨论与可复用提示](projects/039-practice-to-skill/README.md)
+
+<a id="overseas-demand-sources-guide"></a>
+
+### 040 · 海外需求研究库
+
+把用户必须完成的交付、回款或争议处理放在研究起点。库里按用途整理 12 个公开网站，用用户原帖、工具文档、官方调查和采购记录核对反复发生的问题、代价与付款方。它帮助个人开发者和小团队在跨行业选题时找到要问的人，在立项前看清现有办法的覆盖，在付费试点前写出可比较的验收指标和停止条件。
+
+[<img src="projects/040-overseas-demand-sources/assets/040-demand-research-overview.png" width="420" alt="原研究引导图，含 12 个来源、前一轮案例和筛选问题">](projects/040-overseas-demand-sources/assets/040-demand-research-overview.png)
+
+沿用之前生成的引导图，图中的四条返工线索和三项暂缓属于前一轮。最新一轮保留八项任务、34 个不同的原文链接。优先验证拨款报告与报销交件包，和授权代理一起验证医疗退款结案，旅行代理扣款核对则需要跨系统样本和付费买家。公开站点为调研快照，独立方案的成交及市场规模仍待验证。
+
+[在线研究库](https://yydshly.github.io/20261104_codex_project/040-overseas-demand-sources/) · [当前可验证方向](https://yydshly.github.io/20261104_codex_project/040-overseas-demand-sources/#outcomes) · [完整研究与重建方法](projects/040-overseas-demand-sources/README.md)
 
 <a id="rederive-guide"></a>
 

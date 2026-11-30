@@ -1,0 +1,285 @@
+{
+  "date": "2026-11-30",
+  "summary": "本轮保留 8 项跨行业任务。优先验证受资助机构的报告与报销材料，其次是医疗机构确认多收后的退款结案。旅行代理的扣款对账适合在有真实数据和付费买家的情况下做小样本对照。其余 5 项影响明确，已有办法覆盖较多，或主要要等外部决策。",
+  "method": "先用开放查询找会耽误交件、服务、回款或造成损失的任务，再定向寻找不同主体的经历、代价记录、现有工具和付款方。样本以美国公开材料为主，按任务选择可回查的案例。案例金额与工时只对应原文，重复出现指不同主体有相近经历，样本无法估计行业发生率。付款证据按公开招单、已批准采购、客户自述及报价分别注明。",
+  "passes": [
+    {
+      "title": "跨行业初筛",
+      "scope": "从开放搜索、Reddit 和 Upwork 搜逾期、手工核对、反复补件和回款。阅读服务机构、消费者和一线岗位的原始经历，记录从哪里开始、谁依赖结果和怎样算交付。",
+      "queries": [
+        "small teams work deadline recurring manual missed payments recover hours survey operational task approvals reimbursements shipping documentation business cost",
+        "site:reddit.com \"every week\" \"cost us\" \"hours\" manually waiting paperwork deadline customer operations user process",
+        "site:upwork.com/freelance-jobs/apply \"every month\" \"avoid\" \"deadline\" payments paperwork processing claims"
+      ]
+    },
+    {
+      "title": "定向回查的关键词组合",
+      "scope": "从初筛样本中的术语继续追查，在 Reddit、买家招单、客户评价、监管调查、政府采购和产品说明之间交叉核对。优先保留明确写到结果和责任方的链接，查看不同方案能做到哪一步。",
+      "queries": [
+        "grant reporting + reimbursement + participant records + deployment / contracts",
+        "hospital overpayment + refund promised + EOB + patient advocate",
+        "agency debit memo + unused ticket credit + settlement + case study"
+      ]
+    }
+  ],
+  "directions": [
+    {
+      "id": "grant-reporting",
+      "short": "拨款报告和报销",
+      "title": "按期交出资助方能审核的拨款报告和报销材料",
+      "status": "优先验证",
+      "audience": "使用者是小型受资助机构的项目和财务人员。可能采购的是机构负责人或财务主管。",
+      "impact": "项目组持续记录服务对象和成果，财务核对可报销支出，双方按资助方格式交件、答复补件并记录审核回执。原始记录对不上时，申报集中返工，个案中还出现过拨款推迟。",
+      "hypothesis": "切入口是一类重复申报、原始资料已经电子化的拨款。用现有项目和账务导出生成一个资助方指定的交件包，每个指标和金额可追到原始记录，让审核人看到缺项并在提交前纠正。",
+      "test": "从同一类资助方找三家机构，用脱敏的上期材料对照人工流程、现有工具与一次固定价代做。记录整理工时、漏项、补件次数及是否按期获受理，再看有无机构愿为下一周期续付。",
+      "stop": "如果现有工具已能按模板追溯证据，或者主要延误发生在完整提交后的资助方处理阶段，停止验证这一切入口。",
+      "problems": [
+        {
+          "label": "Reddit · 受资助方说明补件期限",
+          "url": "https://www.reddit.com/r/nonprofit/comments/1sxo1v5/what_is_a_reasonable_amount_of_impactreporting/",
+          "summary": "一名机构人员说，资助方要求一周内补发票和支出资料，又追问分摊依据。帖中 $25,000 是拨款额。"
+        },
+        {
+          "label": "Reddit · 已有数据库仍需手填",
+          "url": "https://www.reddit.com/r/nonprofit/comments/gcu81k/would_a_tool_to_make_grant_reporting_easier_be/",
+          "summary": "另一名从业者描述，已有数据库和可用报表，仍要把数据逐项填进资助方表单，最长约一小时。"
+        },
+        {
+          "label": "USDA · 特定项目的官方工时估算",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2024-05-30/html/2024-11906.htm",
+          "summary": "美国农业部估计，这一农业项目的两份半年绩效报告每份平均 20 小时，包括查指引、找数据、录入和复核。"
+        },
+        {
+          "label": "ADP · Wellspring 客户案例",
+          "url": "https://www.adp.com/resources/what-others-say/testimonials/f/finding-grant-funding-success",
+          "summary": "Wellspring 说旧系统无法正确分摊人员工时，审计未通过，拨款释放推迟。采用新工具后，机构称审计准备从约一周半降至约两小时。"
+        }
+      ],
+      "tools": [
+        {
+          "label": "Instrumentl · 支出和账务同步",
+          "url": "https://help.instrumentl.com/en/articles/14443669-instrumentl-spenddown",
+          "summary": "Instrumentl 已支持把账务数据归到拨款、查看预算与实际支出并导出，应该纳入基线。"
+        },
+        {
+          "label": "Submittable · 受资助方报销工作流",
+          "url": "https://www.submittable.com/product-tours/grantee-reimbursement-requests",
+          "summary": "Submittable 已支持报销表单、收据、审核与补件。待验证的是机构继续使用自己的系统时，准备指定模板与原始凭证还有多少工作。"
+        },
+        {
+          "label": "Weitz 基金会 · 受资助机构调查",
+          "url": "https://weitzfamilyfoundation.org/wp-content/uploads/2025/08/WFF_2025-CEP-Memo-of-Key-Findings.pdf",
+          "summary": "该基金会受资助机构报告和评估的用时中位数只有两小时。这类简单申报的改善空间有限。"
+        }
+      ],
+      "payment": [
+        {
+          "label": "Upwork · $10,000 定制门户招单",
+          "url": "https://www.upwork.com/freelance-jobs/apply/Build-participant-case-tracking-grant-reporting-portal_~022097072770435030940/",
+          "summary": "小型农业项目机构称，常在截止前重建数周活动记录，挂牌 $10,000 请人做参与者、报告及支出管理门户。核对到公开索引，原站直开受限，雇佣和实际付款未知。"
+        },
+        {
+          "label": "Upwork · 同文时薪版",
+          "url": "https://www.upwork.com/freelance-jobs/apply/Build-participant-case-tracking-grant-reporting-portal_~022097075623586835802/",
+          "summary": "同样的招单描述另有 $15–$40／小时时薪版本，按同一个需求计。$10,000 对应定价版的挂牌条件，两个金额都没有成交记录可核对。"
+        },
+        {
+          "label": "Appleton 市议会 · 已通过采购修订",
+          "url": "https://cityofappleton.legistar.com/LegislationDetail.aspx?GUID=A3E56CC5-1A96-4312-BBC8-16F69161675C&ID=7428078&Options=&Search=",
+          "summary": "市议会通过增加 $70,000，将外包拨款管理合同上限提到 $220,000。采购包含更广的管理工作，实际支出按合同执行。"
+        },
+        {
+          "label": "Columbus 市议会 · 软件与迁移采购记录",
+          "url": "https://columbus.legistar.com/LegislationDetail.aspx?FullText=1&GUID=DE02D721-569D-4250-ADED-CE5F06817E37&ID=8239411",
+          "summary": "市政府为项目管理软件批准 $26,367 订阅和 $60,906.20 迁移，后续议案记录迁移延迟和继续使用旧系统的成本。采购范围比单独做申报包更大。"
+        }
+      ]
+    },
+    {
+      "id": "medical-refunds",
+      "short": "医疗多收款退款",
+      "title": "在医疗机构确认多收后，追到退款到账、账单修正",
+      "status": "合作验证",
+      "audience": "家庭是结果受益方。前期优先验证独立的患者账单代理能否成为固定买家。",
+      "impact": "患者核对保险结算说明（EOB）、医疗账单和付款记录，取得机构书面确认，继续跟到退款到账或余额改正。来回催问占用时间，款项仍可能长期未退。涉及催收时还要核对修正后的状态。",
+      "hypothesis": "前置争议已经厘清后，把承诺、日期、退款和余额变化对到同一个案件。家庭或已获授权的代理能看出哪个承诺未兑现，何时能用书面记录证明已结案。",
+      "test": "请有授权的账单代理用一批已结案且脱敏的记录，分别按现行办法和原型复盘退款、冲销、催收状态。记录还原工时和漏跟进数，并请代理报价或购买小范围试点。",
+      "stop": "如果已有工具和代理惯例能稳定对清最终余额、退款及其证据，或余下时间主要是等待医院内部放款，停止开发。",
+      "problems": [
+        {
+          "label": "Reddit · 约 $4,800 多付款未退",
+          "url": "https://www.reddit.com/r/HealthInsurance/comments/1e3g48j/screwed_over_by_hospital_insurance_wont_do/",
+          "summary": "一名患者称医院账上有约 $4,800 的多付款，发帖时已等超过三周。后续称医院同意退款，帖子中未确认到账。"
+        },
+        {
+          "label": "Reddit · 口头同意后仍未到账",
+          "url": "https://www.reddit.com/r/HealthInsurance/comments/1kqizv1/after_6_months_my_innetwork_healthcare_provider/",
+          "summary": "另一名患者付费约半年仍未获退款，医疗机构曾口头答应退款，又重新提交理赔。该患者后续称，经保险方介入，机构一周内开出了支票。"
+        },
+        {
+          "label": "Commonwealth Fund · 医保事后拒赔调查",
+          "url": "https://www.commonwealthfund.org/publications/surveys/2026/jun/how-health-insurance-coverage-denials-affect-americans-2025-affordability-survey",
+          "summary": "有就医后理赔被拒经历的受访者中，近七成报告家庭开支增加，43% 仍在偿还由此产生的医疗债。这是事后拒赔的调研口径。"
+        }
+      ],
+      "tools": [
+        {
+          "label": "Spato Advocate · 对账、沟通记录和截止日期",
+          "url": "https://tryspato.com/",
+          "summary": "已展示逐项核对账单与 EOB、保存案件证据、沟通记录与任务的工作台。"
+        },
+        {
+          "label": "BillClear · 争议进展追踪",
+          "url": "https://getbillclear.app/",
+          "summary": "已提供争议追踪和寄送服务。应实际比较从提交后追踪进展，到核实退款或冲销凭证还需多少人工。"
+        }
+      ],
+      "payment": [
+        {
+          "label": "BBB · Goodbill 客户原评",
+          "url": "https://www.bbb.org/us/wa/seattle/profile/medical-billing/goodbill-inc-1296-1000140801/customer-reviews?page=1",
+          "summary": "一位患者称为委托谈判医院账单支付的费用值得；另一位称在委托期间账单进入催收。均为客户自述。"
+        },
+        {
+          "label": "Goodbill · 服务官方收费口径",
+          "url": "https://help.goodbill.com/en/articles/254209",
+          "summary": "账单降价谈判服务按节省额的 20% 收费，上限 $1,000。费用覆盖较广的服务，退款结案工具的单独付费仍需验证。"
+        }
+      ]
+    },
+    {
+      "id": "airline-debit-memos",
+      "short": "旅行代理扣款核对",
+      "title": "把旅行代理的旧票余额和航司扣款核对结清",
+      "status": "条件验证",
+      "audience": "使用者是出票、改签和对账人员。可能买单的是独立旅行代理的营运或财务负责人。",
+      "impact": "代理先核实未用机票额度并更新出票记录。收到航司给代理的扣款单（ADM）后，要及时取出票据、订座记录和票规，决定接受、争议或补证，再把处理结果记回账上。",
+      "hypothesis": "只考察现有工具启用后依然跨多个旧系统、要人工组证的案件。用原有导出文件重建可复核的扣款证据，并标出等待航司答复的案件。",
+      "test": "找一家有多套系统且愿意付固定价的代理，拿一批历史脱敏样本对照现行流程，测单件核对时间、截止前材料齐全率与漏匹配。记录最终责任与金额，避免把待决定金额计作节省。",
+      "stop": "如果现成票务与结算工具已接好所需数据，或者主要耗时在航司处理阶段，则停止。只有能接触样本且有买家愿付诊断费时推进。",
+      "problems": [
+        {
+          "label": "Magnatech · TravelexBiz 客户案例",
+          "url": "https://www.magnatech.com/case-study-travelexbiz-modernizes-with-ontrackplus-bookingbuilder/",
+          "summary": "TravelexBiz 曾因出票系统与实际旧票余额不同步，重复使用额度而被多次扣款。营运经理称上新工具后，每月少 $3,000–$5,000 的此类扣款，币符沿用原文。"
+        },
+        {
+          "label": "Innovate Solution · Fast Travel 客户案例",
+          "url": "https://www.innovatesolution.com/fasttravel-case-study",
+          "summary": "厂商称采用两个订座系统的 Fast Travel 自 2023 年起预防或避免了 300 多张扣款单。该案例提供事件数，未披露金额。"
+        },
+        {
+          "label": "Travel Weekly · 代理从业者来信",
+          "url": "https://www.travelweekly.com/Mark-Pestronk/Getting-help-with-debit-memos",
+          "summary": "一名从业者称，通过 ARC 系统提交一张金额接近六位数的扣款单争议，未收到航司的实质答复。金额是争议规模。"
+        }
+      ],
+      "tools": [
+        {
+          "label": "ARC · 扣款处理实践指南",
+          "url": "https://www2.arccorp.com/globalassets/support--training/working-groups/dmag/dmag-best-practices2023.pdf",
+          "summary": "ARC 的指南已说明提交争议及支持资料的做法。保留原有结算渠道，优先核对内部组证的实际工时。"
+        },
+        {
+          "label": "Flight Terminus · 清算与扣款对账",
+          "url": "https://flightterminus.com/ai-bsp-billing-reconciliation-platform",
+          "summary": "已有平台能匹配订座记录、航司清算与扣款单。原型要和这些已有能力在同一批样本上对照。"
+        }
+      ],
+      "payment": [
+        {
+          "label": "Magnatech · 代理部署组合工具",
+          "url": "https://www.magnatech.com/case-study-travelexbiz-modernizes-with-ontrackplus-bookingbuilder/",
+          "summary": "TravelexBiz 部署了旧票管理和预订提示两项工具，并投入专人实施。案例披露采用和节省，未披露成交价。"
+        },
+        {
+          "label": "Navan · 扣款单分析岗位",
+          "url": "https://jobs.alkeon.com/companies/navan/jobs/72857809-travel-operations-analyst-debit-memo-process",
+          "summary": "Navan 公开招聘负责扣款单流程的旅行运营分析员。招聘说明企业为工作安排专人，岗位结果和本切入口的采购价未知。"
+        }
+      ]
+    }
+  ],
+  "screened_out": [
+    {
+      "title": "建筑分包的月度请款",
+      "reason": "分包商先垫资，再收集签字和文件交请款。已有工具覆盖多套总包门户，要先查清延误发生在补件过程中，还是总包、业主付款时。",
+      "evidence": [
+        {
+          "label": "Billd · 2024 原始调查",
+          "url": "https://website-prod01.prod.billd.com/resources/2024-market-report/",
+          "summary": "调查的 696 名建筑专业人员所反映的请款周期中，分包商报告提交后平均 57 天收款。"
+        },
+        {
+          "label": "Siteline · 请款工具与门户覆盖",
+          "url": "https://www.siteline.com/pricing",
+          "summary": "支持制作请款材料、收集相关文件和跨请款门户工作。"
+        }
+      ]
+    },
+    {
+      "title": "零售供应商少付款追收",
+      "reason": "有真实追回案例和按追回收费的竞品。在找到两家客户都遇到、且现有服务拒收的特定扣款类型前，暂缓。",
+      "evidence": [
+        {
+          "label": "Glimpse · Miss Jones 客户案例",
+          "url": "https://www.tryglimpse.com/customer-story/miss-jones-baking-co",
+          "summary": "厂商的具名案例披露，帮一家食品品牌追回单笔 $22,943.83。"
+        },
+        {
+          "label": "G2 · SPS Revenue Recovery 用户原评",
+          "url": "https://www.g2.com/products/sps-commerce-revenue-recovery/reviews?page=5",
+          "summary": "有买家说按追回额分成并续约；也有买家称部分扣款类型不支持。评价未讲清可重复的具体缺口。"
+        }
+      ]
+    },
+    {
+      "title": "暖通经销商的保修款回收",
+      "reason": "慢款和补件会占用现金，有具名案例及行业工具。当前证据支持先对照现有服务，未定位出独立切入口。",
+      "evidence": [
+        {
+          "label": "Syncron · Master Group 客户案例",
+          "url": "https://www.syncron.com/customer-stories/master-group-cuts-warranty-payment-times-from-90-days-to-24-hours",
+          "summary": "厂商称客户部分保修款曾等到 90 天，并披露采用后缩短。"
+        },
+        {
+          "label": "WarrantyBack · 回款服务范围",
+          "url": "https://warrantyback.com/",
+          "summary": "已把保修工单对账和跟进到账做成服务，报价按追回额计算。"
+        }
+      ]
+    },
+    {
+      "title": "货车超时等待费回收",
+      "reason": "等待会吞掉运力，等待费收回率低。已有工具能记录停留、整理证据并追踪收款；合同条款、对方拒付和实际等待要分别看。",
+      "evidence": [
+        {
+          "label": "ATRI · 行业原始调查",
+          "url": "https://truckingresearch.org/2024/09/new-research-documents-substantial-financial-and-safety-impacts-from-truck-driver-detention/",
+          "summary": "ATRI 称 2023 年司机报告 39.3% 的停靠等待超过两小时，已发出等待费发票中不足一半收到付款。"
+        },
+        {
+          "label": "DetentionIQ · 等待费处理工具",
+          "url": "https://www.detentioniq.com/",
+          "summary": "已提供停留时间核对、证据、开票和付款跟进。"
+        }
+      ]
+    },
+    {
+      "title": "灾后住房理赔到位",
+      "reason": "家庭必须完成估价、报损、补件并拿到重建资金。公开证据更多指向付款、估值和保额，主要的已知支出是持牌理算服务。",
+      "evidence": [
+        {
+          "label": "United Policyholders · 受灾家庭原始调查",
+          "url": "https://uphelp.org/wp-content/uploads/2026/03/UP-2025-LA-Wildfires-12-Month-Survey-Results-Final.pdf",
+          "summary": "2025 年洛杉矶山火灾后调查收到 675 份回应；受访家庭把付款延误列为常见问题。"
+        },
+        {
+          "label": "加州保险部门 · 理赔与理算服务说明",
+          "url": "https://www.insurance.ca.gov/0400-news/0100-press-releases/2025/release006-2025.cfm",
+          "summary": "记录受灾家庭可能聘用有偿公共理算师，并说明何时会需要这种服务。"
+        }
+      ]
+    }
+  ]
+}
