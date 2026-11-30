@@ -43,6 +43,7 @@
 | 035 | [App 数据统计与趋势观察](projects/035-app-opportunity-radar/README.md) | [Stringers讨论起点](https://x.com/stringers_cn/status/2121445525006524627) · Apple公开接口 · [google-play-scraper](https://github.com/facundoolano/google-play-scraper) | 阶段一定位为持续采集、统计和图表展示，判断交给人。覆盖iOS中美日英与安卓美日英，保留连续榜单、评分、场景能力标签和评论证据；期间上榜池包含已离榜产品，持榜与7日评分注明有效天数，多产品曲线可勾选对比。快照含14张返回榜单、8天历史、1,808条市场观测和728条有效评论；原引导图保留并说明早期设想与当前执行的边界，公开固定快照与本机每日任务独立。 | [原引导图与阶段理解](#app-opportunity-radar-guide) | [阶段说明与统计看板](https://yydshly.github.io/20261104_codex_project/035-app-opportunity-radar/) |
 | 036 | [48 条创作资源研究](projects/036-creative-resource-research/README.md) | [48 条原帖清单](docs/036-creative-resource-research/source-list.tsv) | 研究 48 条 X 原始链接，按数字人、视频制作、3D 与 WebGL、Agent 工作流、内容玩法与变现、小游戏划分为六大模块和 25 个小模块。逐条对照原作、技术做法和适用条件，把可以借用的步骤、效果验收和投入前要核对的条件沉淀为项目决策依据。 | [本轮研究引导图](#creative-resource-research-guide) | [在线总览与逐条分析](https://yydshly.github.io/20261104_codex_project/036-creative-resource-research/) |
 | 039 | [个人项目经验复用](projects/039-practice-to-skill/README.md) | 抖音自建 Skill 话题 | 暂存。换电脑或换 AI 后，之前试出来的做法怎么接着用？留了一段复盘提示，等同类任务出现时再试。 | [讨论引导图](#practice-to-skill-guide) | — |
+| 041 | [rederive · 开源代码库设计决策研究](projects/041-rederive-study/README.md) | [rederive](https://github.com/EricJujianZou/rederive) | 研究开源 Skill 如何把陌生代码库的关键决策整理成可续做的推导练习，并按约束、取舍和源码出处沉淀可复用案例。收录官方 Express 示例与 AI 短片的试用设想。 | [研究引导图](#rederive-guide) | — |
 
 项目按收录顺序从 `001` 开始编号。新条目按编号追加，已分配的编号保持固定。索引摘要用一两句话写清研究对象和关注点。完成验证后，可补上一条主要发现。
 
@@ -559,6 +560,16 @@ Adam Chernick 个人制作、扩展和组合的网页 3D 实验，部分基于 T
 保留价值在于让下次做同类任务时，自己和 AI 能沿用已经验证的判断与验收标准，减少重复试错和交代。采纳前结合实际改善、适用条件和执行代价，由本人决定是否写入工作 Skill。
 
 [完整讨论与可复用提示](projects/039-practice-to-skill/README.md)
+
+<a id="rederive-guide"></a>
+
+### 041 · rederive · 开源代码库设计决策研究
+
+研究 rederive 怎样从源码和提交历史建立决策地图，再通过逐条加入约束的方式，帮助我们理解陌生库里某个方案为什么成立、换到自己的项目时能否适用。
+
+![rederive 研究引导图，展示仓库分析、决策地图、Express 与 AI 短片场景以及案例沉淀](projects/041-rederive-study/assets/rederive-research.png)
+
+图中使用上游 Express 对话说明中间件链的推导过程，并用短片镜头重算说明我们的试用方向。可复用的做法是按设计问题记录约束、取舍、适用条件和源码出处。[完整研究与来源](projects/041-rederive-study/README.md)
 
 ## 收录新项目
 
