@@ -1,0 +1,163 @@
+{
+  "provider": "MiniMax",
+  "model": "speech-2.8-hd",
+  "voice_setting": {
+    "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+    "emotion": "calm",
+    "speed": 0.94,
+    "vol": 1,
+    "pitch": 0
+  },
+  "audio_setting": {
+    "format": "mp3",
+    "sample_rate": 32000,
+    "bitrate": 128000,
+    "channel": 1
+  },
+  "clips": {
+    "value-life-seasons": {
+      "fingerprint": "edd277c8c6c71f0740c931dafc0f5b99249cd94e2114209e64df0a6b548c7cd4",
+      "bytes": 306420,
+      "durationMs": 19080,
+      "sampleRate": 32000,
+      "frames": 530,
+      "generatedAt": "2026-11-28T03:50:12.701Z"
+    },
+    "value-life-calendar": {
+      "fingerprint": "d6cb4101c1c27f8691c754a770f76406ee0f88f3107b168524ef4d0d8dbf6d79",
+      "bytes": 327156,
+      "durationMs": 20376,
+      "sampleRate": 32000,
+      "frames": 566,
+      "generatedAt": "2026-11-28T03:50:13.468Z"
+    },
+    "value-life-moon": {
+      "fingerprint": "6c4335bfd75d26692503fe0b0a910ef6c81199c5fa604fad2e641686058ae0d9",
+      "bytes": 328308,
+      "durationMs": 20448,
+      "sampleRate": 32000,
+      "frames": 568,
+      "generatedAt": "2026-11-28T03:50:14.615Z"
+    },
+    "value-feelings-moon": {
+      "fingerprint": "be7db421506e6bc31d083ffcb407befd6ecfcbee33a28661afd7757ceacf0a2a",
+      "bytes": 358836,
+      "durationMs": 22356,
+      "sampleRate": 32000,
+      "frames": 621,
+      "generatedAt": "2026-11-28T03:50:15.655Z"
+    },
+    "value-feelings-qixi": {
+      "fingerprint": "439eb8cb4497b44cdbed760a76a15700d0e408c94c8e0917a91d79e5a8a4594b",
+      "bytes": 332340,
+      "durationMs": 20700,
+      "sampleRate": 32000,
+      "frames": 575,
+      "generatedAt": "2026-11-28T03:50:16.792Z"
+    },
+    "value-feelings-matariki": {
+      "fingerprint": "1d322b3e64ddc40ab9ad305a87c41e5a2e82018970697994339c17073e6df1f1",
+      "bytes": 342708,
+      "durationMs": 21348,
+      "sampleRate": 32000,
+      "frames": 593,
+      "generatedAt": "2026-11-28T03:50:17.889Z"
+    },
+    "value-culture-chart": {
+      "fingerprint": "11d9f09c97f1ade02a994b6c3541de6f00723985681bd06feaffa6de411d45eb",
+      "bytes": 329460,
+      "durationMs": 20520,
+      "sampleRate": 32000,
+      "frames": 570,
+      "generatedAt": "2026-11-28T03:50:18.780Z"
+    },
+    "value-culture-emu": {
+      "fingerprint": "253fc724fc60817563b79699466931899ace4bf1b1d5328b749374f4e04bf57d",
+      "bytes": 347316,
+      "durationMs": 21636,
+      "sampleRate": 32000,
+      "frames": 601,
+      "generatedAt": "2026-11-28T03:50:20.171Z"
+    },
+    "value-culture-wayfinding": {
+      "fingerprint": "f1d0d7bffc1d329a3c843fed7dc24541e45ce4d376e19fbb8b45f2ff7c2db0c3",
+      "bytes": 353652,
+      "durationMs": 22032,
+      "sampleRate": 32000,
+      "frames": 612,
+      "generatedAt": "2026-11-28T03:50:21.249Z"
+    },
+    "value-exploration-galileo": {
+      "fingerprint": "94b62302aef82ac96065690fc142c2f7073de68f83dcfd7e4a59f6760a8f5364",
+      "bytes": 330036,
+      "durationMs": 20556,
+      "sampleRate": 32000,
+      "frames": 571,
+      "generatedAt": "2026-11-28T03:50:22.590Z"
+    },
+    "value-exploration-distance": {
+      "fingerprint": "d7464ff806c6dbc3dfb6e7dfe5ae12c6e6c41d6588dc91fad246daeb57ce95e3",
+      "bytes": 320820,
+      "durationMs": 19980,
+      "sampleRate": 32000,
+      "frames": 555,
+      "generatedAt": "2026-11-28T03:50:23.516Z"
+    },
+    "value-exploration-origin": {
+      "fingerprint": "25baa2083e17c956ac84f47e59f32e515bae11cc78a36a6f7390fa8e0766a492",
+      "bytes": 326580,
+      "durationMs": 20340,
+      "sampleRate": 32000,
+      "frames": 565,
+      "generatedAt": "2026-11-28T03:50:24.553Z"
+    },
+    "value-participation-record": {
+      "fingerprint": "5eb56964673c9a1557b0a5acf3082a09b4c545ce159c7983696f3ef699fff78b",
+      "bytes": 311604,
+      "durationMs": 19404,
+      "sampleRate": 32000,
+      "frames": 539,
+      "generatedAt": "2026-11-28T03:50:25.592Z"
+    },
+    "value-participation-variable": {
+      "fingerprint": "da19c287113decc7be67c147ca65ade7210cd1f6b968cb93ffd0cd43a1346bd9",
+      "bytes": 366324,
+      "durationMs": 22824,
+      "sampleRate": 32000,
+      "frames": 634,
+      "generatedAt": "2026-11-28T03:50:26.507Z"
+    },
+    "value-participation-clouds": {
+      "fingerprint": "71e24fe7afe11dfe3dbf24854a5ad85c920cb18786f691d1ad4c0488697ab46b",
+      "bytes": 332916,
+      "durationMs": 20736,
+      "sampleRate": 32000,
+      "frames": 576,
+      "generatedAt": "2026-11-28T03:50:27.694Z"
+    },
+    "value-stewardship-visibility": {
+      "fingerprint": "f517c11fff7969c5a9f7fffb94ab5e6a0ca9bcc2edc1b5f1dc313b9598bb2f0c",
+      "bytes": 341556,
+      "durationMs": 21276,
+      "sampleRate": 32000,
+      "frames": 591,
+      "generatedAt": "2026-11-28T03:50:28.771Z"
+    },
+    "value-stewardship-ecology": {
+      "fingerprint": "134923c6d82915fc807d494ee81daa31eaf0e0367fd1151deb0bb1636abaad65",
+      "bytes": 303540,
+      "durationMs": 18900,
+      "sampleRate": 32000,
+      "frames": 525,
+      "generatedAt": "2026-11-28T03:50:30.022Z"
+    },
+    "value-stewardship-action": {
+      "fingerprint": "a302b34651b8232385e84b2b99d156e562b5392b5393d865465e0c06f5d35c89",
+      "bytes": 343860,
+      "durationMs": 21420,
+      "sampleRate": 32000,
+      "frames": 595,
+      "generatedAt": "2026-11-28T03:50:30.923Z"
+    }
+  }
+}
