@@ -1,0 +1,921 @@
+{
+  "provider": "MiniMax",
+  "model": "speech-2.8-hd",
+  "voice_setting": {
+    "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+    "emotion": "calm",
+    "speed": 0.94,
+    "vol": 1,
+    "pitch": 0
+  },
+  "audio_setting": {
+    "format": "mp3",
+    "sample_rate": 32000,
+    "bitrate": 128000,
+    "channel": 1
+  },
+  "clips": {
+    "moon-feelings-tonight": {
+      "fingerprint": "c99118798d3fe93f8a6ad9bcfbc38e1f739999852fc8823506073a7616d9b6a8",
+      "bytes": 365172,
+      "durationMs": 22752,
+      "sampleRate": 32000,
+      "frames": 632,
+      "generatedAt": "2026-11-28T04:13:53.779Z"
+    },
+    "moon-feelings-position": {
+      "fingerprint": "e72c8637526f064d46673cc4db65f4fee05a338f8ea4095d51c57a2eede8a9af",
+      "bytes": 387636,
+      "durationMs": 24156,
+      "sampleRate": 32000,
+      "frames": 671,
+      "generatedAt": "2026-11-28T04:13:53.842Z"
+    },
+    "moon-feelings-sushi": {
+      "fingerprint": "e401612b2e5728c54397063cc11b393470c7ff890f8ab098cd29d3b577f0c908",
+      "bytes": 398061,
+      "durationMs": 24876,
+      "sampleRate": 32000,
+      "frames": 691,
+      "generatedAt": "2026-11-28T09:50:53.351Z",
+      "assembly": "moon-story-sentence-pcm-v1",
+      "sentenceIds": [
+        "moon-feelings-sushi-sentence-01",
+        "moon-feelings-sushi-sentence-02",
+        "moon-feelings-sushi-sentence-03",
+        "moon-feelings-sushi-sentence-04"
+      ]
+    },
+    "moon-feelings-phase": {
+      "fingerprint": "01a0c674aeaabb43c6abc2dce8450232639ba447c024259f3137a9c69ebb2204",
+      "bytes": 379572,
+      "durationMs": 23652,
+      "sampleRate": 32000,
+      "frames": 657,
+      "generatedAt": "2026-11-28T04:13:55.996Z"
+    },
+    "moon-feelings-wish": {
+      "fingerprint": "567807b219bb660090b30b00055052a059ad2e23d08e1dfca4b4220054038499",
+      "bytes": 403245,
+      "durationMs": 25200,
+      "sampleRate": 32000,
+      "frames": 700,
+      "generatedAt": "2026-11-28T09:51:07.431Z",
+      "assembly": "moon-story-sentence-pcm-v1",
+      "sentenceIds": [
+        "moon-feelings-wish-sentence-01",
+        "moon-feelings-wish-sentence-02",
+        "moon-feelings-wish-sentence-03",
+        "moon-feelings-wish-sentence-04"
+      ]
+    },
+    "moon-feelings-letter": {
+      "fingerprint": "edcf3839b169c541bcbc8bbd298c4def3bc358b3a1499749443ee0b7a111b47d",
+      "bytes": 355380,
+      "durationMs": 22140,
+      "sampleRate": 32000,
+      "frames": 615,
+      "generatedAt": "2026-11-28T04:13:58.169Z"
+    },
+    "moon-feelings-your-words": {
+      "fingerprint": "acef9e0901e8ca73894ee4e840c0bcc1090a9dc2abbb06ba532615808a59d743",
+      "bytes": 390516,
+      "durationMs": 24336,
+      "sampleRate": 32000,
+      "frames": 676,
+      "generatedAt": "2026-11-28T04:14:00.393Z"
+    },
+    "moon-feelings-dufu": {
+      "fingerprint": "524afa79162c29cfbb2d87ef8352a485f927559155e458cbf157253ffa373733",
+      "bytes": 450477,
+      "durationMs": 28152,
+      "sampleRate": 32000,
+      "frames": 782,
+      "generatedAt": "2026-11-28T09:50:42.106Z",
+      "assembly": "moon-story-sentence-pcm-v1",
+      "sentenceIds": [
+        "moon-feelings-dufu-sentence-01",
+        "moon-feelings-dufu-sentence-02",
+        "moon-feelings-dufu-sentence-03",
+        "moon-feelings-dufu-sentence-04",
+        "moon-feelings-dufu-sentence-05",
+        "moon-feelings-dufu-sentence-06"
+      ]
+    },
+    "moon-feelings-libai": {
+      "fingerprint": "a412274bb9068c622257adfa1b1b0211af90af81a41f58c3660a5c7f9f884672",
+      "bytes": 661293,
+      "durationMs": 41328,
+      "sampleRate": 32000,
+      "frames": 1148,
+      "generatedAt": "2026-11-28T08:57:44.107Z",
+      "assembly": "sentence-pcm-v1",
+      "sentenceIds": [
+        "moon-feelings-libai-line-01",
+        "moon-feelings-libai-line-02",
+        "moon-feelings-libai-line-03",
+        "moon-feelings-libai-line-04",
+        "moon-feelings-libai-line-05",
+        "moon-feelings-libai-line-06",
+        "moon-feelings-libai-line-07",
+        "moon-feelings-libai-line-08"
+      ]
+    },
+    "moon-feelings-kaguya": {
+      "fingerprint": "aa58741805e933fba0bb3961f31f3985991658565bb44d05b58a0ccb4134b636",
+      "bytes": 489069,
+      "durationMs": 30564,
+      "sampleRate": 32000,
+      "frames": 849,
+      "generatedAt": "2026-11-28T09:50:43.392Z",
+      "assembly": "moon-story-sentence-pcm-v1",
+      "sentenceIds": [
+        "moon-feelings-kaguya-sentence-01",
+        "moon-feelings-kaguya-sentence-02",
+        "moon-feelings-kaguya-sentence-03",
+        "moon-feelings-kaguya-sentence-04",
+        "moon-feelings-kaguya-sentence-05"
+      ]
+    },
+    "moon-feelings-nakamaro": {
+      "fingerprint": "2d2014b913149610b25dfcddc25867f565dc7568a7b0d6c9dc1e1408142c9187",
+      "bytes": 502317,
+      "durationMs": 31392,
+      "sampleRate": 32000,
+      "frames": 872,
+      "generatedAt": "2026-11-28T09:50:42.907Z",
+      "assembly": "moon-story-sentence-pcm-v1",
+      "sentenceIds": [
+        "moon-feelings-nakamaro-sentence-01",
+        "moon-feelings-nakamaro-sentence-02",
+        "moon-feelings-nakamaro-sentence-03",
+        "moon-feelings-nakamaro-sentence-04",
+        "moon-feelings-nakamaro-sentence-05",
+        "moon-feelings-nakamaro-sentence-06"
+      ]
+    },
+    "moon-feelings-shelley": {
+      "fingerprint": "9cac77a56eb172e063ab503788f73102b2254395423ab616d4803530d78d7ade",
+      "bytes": 421101,
+      "durationMs": 26316,
+      "sampleRate": 32000,
+      "frames": 731,
+      "generatedAt": "2026-11-28T09:50:43.894Z",
+      "assembly": "moon-story-sentence-pcm-v1",
+      "sentenceIds": [
+        "moon-feelings-shelley-sentence-01",
+        "moon-feelings-shelley-sentence-02",
+        "moon-feelings-shelley-sentence-03",
+        "moon-feelings-shelley-sentence-04",
+        "moon-feelings-shelley-sentence-05"
+      ]
+    },
+    "moon-feelings-stevenson": {
+      "fingerprint": "53632306de5c019bbdcc7d8a7b32e75406c51426647f02e5ddc919fa00c09c53",
+      "bytes": 414765,
+      "durationMs": 25920,
+      "sampleRate": 32000,
+      "frames": 720,
+      "generatedAt": "2026-11-28T09:50:42.448Z",
+      "assembly": "moon-story-sentence-pcm-v1",
+      "sentenceIds": [
+        "moon-feelings-stevenson-sentence-01",
+        "moon-feelings-stevenson-sentence-02",
+        "moon-feelings-stevenson-sentence-03",
+        "moon-feelings-stevenson-sentence-04"
+      ]
+    },
+    "moon-feelings-selene": {
+      "fingerprint": "c4c47c3fecd59de2753476ed996ffdae3153cee07119065a2ef334503545ca0e",
+      "bytes": 483309,
+      "durationMs": 30204,
+      "sampleRate": 32000,
+      "frames": 839,
+      "generatedAt": "2026-11-28T09:51:21.511Z",
+      "assembly": "moon-story-sentence-pcm-v1",
+      "sentenceIds": [
+        "moon-feelings-selene-sentence-01",
+        "moon-feelings-selene-sentence-02",
+        "moon-feelings-selene-sentence-03",
+        "moon-feelings-selene-sentence-04"
+      ]
+    },
+    "moon-feelings-family-intro": {
+      "fingerprint": "89c0e320f57a2f7b0bd0c4b851928ddc47b52d6be932f0fed80e986f498ab2e9",
+      "bytes": 258093,
+      "durationMs": 16128,
+      "sampleRate": 32000,
+      "frames": 448,
+      "generatedAt": "2026-11-28T09:51:32.210Z",
+      "assembly": "moon-story-sentence-pcm-v1",
+      "sentenceIds": [
+        "moon-feelings-family-intro-sentence-01",
+        "moon-feelings-family-intro-sentence-02",
+        "moon-feelings-family-intro-sentence-03"
+      ]
+    },
+    "moon-feelings-home-intro": {
+      "fingerprint": "f9c9edb0f8d39288b889ccaf4910f35d204b737ae6c0d1ac777f5c288dd7ac9b",
+      "bytes": 282285,
+      "durationMs": 17640,
+      "sampleRate": 32000,
+      "frames": 490,
+      "generatedAt": "2026-11-28T09:51:55.810Z",
+      "assembly": "moon-story-sentence-pcm-v1",
+      "sentenceIds": [
+        "moon-feelings-home-intro-sentence-01",
+        "moon-feelings-home-intro-sentence-02",
+        "moon-feelings-home-intro-sentence-03"
+      ]
+    },
+    "moon-feelings-family-outro": {
+      "fingerprint": "d278150e3581b0e95af0e39db7e3c1462f4a3b07cbacd51074bd1f8fce6dd090",
+      "bytes": 289773,
+      "durationMs": 18108,
+      "sampleRate": 32000,
+      "frames": 503,
+      "generatedAt": "2026-11-28T09:51:45.609Z",
+      "assembly": "moon-story-sentence-pcm-v1",
+      "sentenceIds": [
+        "moon-feelings-family-outro-sentence-01",
+        "moon-feelings-family-outro-sentence-02",
+        "moon-feelings-family-outro-sentence-03",
+        "moon-feelings-family-outro-sentence-04"
+      ]
+    },
+    "moon-feelings-home-outro": {
+      "fingerprint": "4b85c286f50b702d9c0f9dd75bf625d59b77b86d46a36a8df37451af13a7f6eb",
+      "bytes": 308205,
+      "durationMs": 19260,
+      "sampleRate": 32000,
+      "frames": 535,
+      "generatedAt": "2026-11-28T09:52:09.829Z",
+      "assembly": "moon-story-sentence-pcm-v1",
+      "sentenceIds": [
+        "moon-feelings-home-outro-sentence-01",
+        "moon-feelings-home-outro-sentence-02",
+        "moon-feelings-home-outro-sentence-03",
+        "moon-feelings-home-outro-sentence-04"
+      ]
+    },
+    "moon-feelings-parting-intro": {
+      "fingerprint": "e0320c29fa80876f5f2ec8803a2a6c516a0be92b3dc4f156171e06d0640c0a8f",
+      "bytes": 282861,
+      "durationMs": 17676,
+      "sampleRate": 32000,
+      "frames": 491,
+      "generatedAt": "2026-11-28T09:52:23.777Z",
+      "assembly": "moon-story-sentence-pcm-v1",
+      "sentenceIds": [
+        "moon-feelings-parting-intro-sentence-01",
+        "moon-feelings-parting-intro-sentence-02",
+        "moon-feelings-parting-intro-sentence-03",
+        "moon-feelings-parting-intro-sentence-04"
+      ]
+    },
+    "moon-feelings-parting-outro": {
+      "fingerprint": "f0985e175c4fd3a782d84d8f34217a5fe5325239bbc2431d6c66585edf86f7a6",
+      "bytes": 292653,
+      "durationMs": 18288,
+      "sampleRate": 32000,
+      "frames": 508,
+      "generatedAt": "2026-11-28T09:52:38.550Z",
+      "assembly": "moon-story-sentence-pcm-v1",
+      "sentenceIds": [
+        "moon-feelings-parting-outro-sentence-01",
+        "moon-feelings-parting-outro-sentence-02",
+        "moon-feelings-parting-outro-sentence-03",
+        "moon-feelings-parting-outro-sentence-04"
+      ]
+    },
+    "moon-feelings-wish-intro": {
+      "fingerprint": "dfb833120efe48343d6fc73a6a983c966093871a74ff4d41c5eecac04ad3fe7a",
+      "bytes": 299565,
+      "durationMs": 18720,
+      "sampleRate": 32000,
+      "frames": 520,
+      "generatedAt": "2026-11-28T09:52:48.863Z",
+      "assembly": "moon-story-sentence-pcm-v1",
+      "sentenceIds": [
+        "moon-feelings-wish-intro-sentence-01",
+        "moon-feelings-wish-intro-sentence-02",
+        "moon-feelings-wish-intro-sentence-03"
+      ]
+    },
+    "moon-feelings-wish-outro": {
+      "fingerprint": "6690fe1c3c53b999c90850ebaa05dc72420871b4cc83558445edd3915f808221",
+      "bytes": 307053,
+      "durationMs": 19188,
+      "sampleRate": 32000,
+      "frames": 533,
+      "generatedAt": "2026-11-28T09:53:02.866Z",
+      "assembly": "moon-story-sentence-pcm-v1",
+      "sentenceIds": [
+        "moon-feelings-wish-outro-sentence-01",
+        "moon-feelings-wish-outro-sentence-02",
+        "moon-feelings-wish-outro-sentence-03",
+        "moon-feelings-wish-outro-sentence-04"
+      ]
+    },
+    "moon-feelings-libai-line-01": {
+      "fingerprint": "5e7c4e77506536a33a5d21c284a377738c349bbe092060d974e76fb9e655250a",
+      "bytes": 84084,
+      "durationMs": 5184,
+      "sampleRate": 32000,
+      "frames": 144,
+      "generatedAt": "2026-11-28T08:57:11.721Z"
+    },
+    "moon-feelings-libai-line-02": {
+      "fingerprint": "074aa74b160e9cfbf33a8da655856ceefb8e70a472b7d8f1fd2e4c91a28967f3",
+      "bytes": 92148,
+      "durationMs": 5688,
+      "sampleRate": 32000,
+      "frames": 158,
+      "generatedAt": "2026-11-28T08:57:14.030Z"
+    },
+    "moon-feelings-libai-line-03": {
+      "fingerprint": "3bf05ea41350d49dd40460c9fa240de534bb7943f68af25e143eb79740c6d145",
+      "bytes": 76020,
+      "durationMs": 4680,
+      "sampleRate": 32000,
+      "frames": 130,
+      "generatedAt": "2026-11-28T08:57:38.365Z"
+    },
+    "moon-feelings-libai-line-04": {
+      "fingerprint": "e5d39aa89d0fff3f32e095a62d46a25f143d0692701a68a138d524eb122f5dca",
+      "bytes": 76020,
+      "durationMs": 4680,
+      "sampleRate": 32000,
+      "frames": 130,
+      "generatedAt": "2026-11-28T08:57:15.640Z"
+    },
+    "moon-feelings-libai-line-05": {
+      "fingerprint": "d0ae991b7e95b5f9b9b4215d67b2eb8699579ae1665488e9d42816a6e6b6bf74",
+      "bytes": 52404,
+      "durationMs": 3204,
+      "sampleRate": 32000,
+      "frames": 89,
+      "generatedAt": "2026-11-28T08:57:16.811Z"
+    },
+    "moon-feelings-libai-line-07": {
+      "fingerprint": "e5b54065b0f4b85bcb1c675f8ce32ce83978556e6fc1353415e42922449e2c66",
+      "bytes": 90420,
+      "durationMs": 5580,
+      "sampleRate": 32000,
+      "frames": 155,
+      "generatedAt": "2026-11-28T08:57:19.767Z"
+    },
+    "moon-feelings-libai-line-06": {
+      "fingerprint": "669aef40516112babdd6a605466662b79399dfa06fc5828273214c1dd3664099",
+      "bytes": 101940,
+      "durationMs": 6300,
+      "sampleRate": 32000,
+      "frames": 175,
+      "generatedAt": "2026-11-28T08:57:18.399Z"
+    },
+    "moon-feelings-libai-line-08": {
+      "fingerprint": "3431fdc73325896fc122f25bd220e588c7686dcd380f1d99df46fdfc1a53722b",
+      "bytes": 92148,
+      "durationMs": 5688,
+      "sampleRate": 32000,
+      "frames": 158,
+      "generatedAt": "2026-11-28T08:57:21.031Z"
+    },
+    "moon-feelings-dufu-sentence-02": {
+      "fingerprint": "d876da77239bc090e9281e0f70d60c8d9bc5d719f6460513a362524fa4a75c31",
+      "bytes": 92148,
+      "durationMs": 5688,
+      "sampleRate": 32000,
+      "frames": 158,
+      "generatedAt": "2026-11-28T09:49:38.141Z"
+    },
+    "moon-feelings-dufu-sentence-01": {
+      "fingerprint": "9a2a01aa214b6cd79ef876b2526fc5af9912e5b8627c048562d6c960563f6552",
+      "bytes": 73140,
+      "durationMs": 4500,
+      "sampleRate": 32000,
+      "frames": 125,
+      "generatedAt": "2026-11-28T09:49:38.538Z"
+    },
+    "moon-feelings-dufu-sentence-03": {
+      "fingerprint": "db1a14ebf0208ce86273b7efa7eb88e8a263b5422c2713195168e09fe7feab7a",
+      "bytes": 82356,
+      "durationMs": 5076,
+      "sampleRate": 32000,
+      "frames": 141,
+      "generatedAt": "2026-11-28T09:49:39.646Z"
+    },
+    "moon-feelings-dufu-sentence-04": {
+      "fingerprint": "2563bf80d33cb74847b8121c97e90af908c4932281482e60192e8a372bae73ef",
+      "bytes": 79476,
+      "durationMs": 4896,
+      "sampleRate": 32000,
+      "frames": 136,
+      "generatedAt": "2026-11-28T09:49:39.786Z"
+    },
+    "moon-feelings-dufu-sentence-05": {
+      "fingerprint": "e073930522385a13ac16bb10178d2e71b86138cbff7f2d79bd7f9765cac31130",
+      "bytes": 53556,
+      "durationMs": 3276,
+      "sampleRate": 32000,
+      "frames": 91,
+      "generatedAt": "2026-11-28T09:49:40.683Z"
+    },
+    "moon-feelings-dufu-sentence-06": {
+      "fingerprint": "319b3da105c9cf56e067167df84720a287a1e4bec150c48836bdd976536b8c9c",
+      "bytes": 73140,
+      "durationMs": 4500,
+      "sampleRate": 32000,
+      "frames": 125,
+      "generatedAt": "2026-11-28T09:49:41.008Z"
+    },
+    "moon-feelings-stevenson-sentence-01": {
+      "fingerprint": "7dd34bb2cadd6e5c5408d0d168f5671dc0c6ac0506b43f353baefe151b4e8a42",
+      "bytes": 87540,
+      "durationMs": 5400,
+      "sampleRate": 32000,
+      "frames": 150,
+      "generatedAt": "2026-11-28T09:49:43.064Z"
+    },
+    "moon-feelings-stevenson-sentence-02": {
+      "fingerprint": "908686d14337aff68db0727ca85d27a9735b64010009112fc07327d47afdb891",
+      "bytes": 141684,
+      "durationMs": 8784,
+      "sampleRate": 32000,
+      "frames": 244,
+      "generatedAt": "2026-11-28T09:49:43.077Z"
+    },
+    "moon-feelings-stevenson-sentence-03": {
+      "fingerprint": "7e543df7fa9d799b18925177e838a11ada763f8c623f6256ff5146f68d370c0d",
+      "bytes": 65076,
+      "durationMs": 3996,
+      "sampleRate": 32000,
+      "frames": 111,
+      "generatedAt": "2026-11-28T09:49:44.219Z"
+    },
+    "moon-feelings-stevenson-sentence-04": {
+      "fingerprint": "2cc0f0b2ee4bfaf7ecea6f10ca1a5746d2593590a3d1e42f8b4aeb29f0810560",
+      "bytes": 122676,
+      "durationMs": 7596,
+      "sampleRate": 32000,
+      "frames": 211,
+      "generatedAt": "2026-11-28T09:49:44.587Z"
+    },
+    "moon-feelings-nakamaro-sentence-01": {
+      "fingerprint": "6b234673de61e642ea3209e8e55178e930be1cc9fe4518d593b0040d382a3979",
+      "bytes": 59892,
+      "durationMs": 3672,
+      "sampleRate": 32000,
+      "frames": 102,
+      "generatedAt": "2026-11-28T09:49:46.098Z"
+    },
+    "moon-feelings-nakamaro-sentence-02": {
+      "fingerprint": "ccddf968bbb369b503fad4a9cb63e90d4d590000e0fe4d1869f86fe1360b2625",
+      "bytes": 98484,
+      "durationMs": 6084,
+      "sampleRate": 32000,
+      "frames": 169,
+      "generatedAt": "2026-11-28T09:49:46.421Z"
+    },
+    "moon-feelings-nakamaro-sentence-03": {
+      "fingerprint": "fbc1194a26e5f382ad79143d6fa6e756f44468cb388f271b590bb1b62232006f",
+      "bytes": 82356,
+      "durationMs": 5076,
+      "sampleRate": 32000,
+      "frames": 141,
+      "generatedAt": "2026-11-28T09:49:47.327Z"
+    },
+    "moon-feelings-nakamaro-sentence-04": {
+      "fingerprint": "6da0a60f2b6584275000f01ec350f8cd00758cdd9cc02cf5cf6b1feb9d20e788",
+      "bytes": 82356,
+      "durationMs": 5076,
+      "sampleRate": 32000,
+      "frames": 141,
+      "generatedAt": "2026-11-28T09:49:47.748Z"
+    },
+    "moon-feelings-nakamaro-sentence-05": {
+      "fingerprint": "89fb298e8493678f81fd7d30dd689f6c1fbef368bdc494e9664a905835f5d8b6",
+      "bytes": 88692,
+      "durationMs": 5472,
+      "sampleRate": 32000,
+      "frames": 152,
+      "generatedAt": "2026-11-28T09:49:48.603Z"
+    },
+    "moon-feelings-nakamaro-sentence-06": {
+      "fingerprint": "8f9c3f35d2eca886f8ea244aa01e7f9728675dd201b7d52e7190b57c6e29a9c6",
+      "bytes": 93876,
+      "durationMs": 5796,
+      "sampleRate": 32000,
+      "frames": 161,
+      "generatedAt": "2026-11-28T09:49:48.871Z"
+    },
+    "moon-feelings-kaguya-sentence-02": {
+      "fingerprint": "e5a9f3ff853ef4763277546a3a680edb826ae2309f155fa2656ebdbb343486fd",
+      "bytes": 57588,
+      "durationMs": 3528,
+      "sampleRate": 32000,
+      "frames": 98,
+      "generatedAt": "2026-11-28T09:49:50.521Z"
+    },
+    "moon-feelings-kaguya-sentence-01": {
+      "fingerprint": "26307055932141e302712edba5aae0d045103eddab8916f51324f0156cf28be4",
+      "bytes": 130740,
+      "durationMs": 8100,
+      "sampleRate": 32000,
+      "frames": 225,
+      "generatedAt": "2026-11-28T09:49:51.200Z"
+    },
+    "moon-feelings-kaguya-sentence-03": {
+      "fingerprint": "0441602bf2e2c4276781f3043b0593e45cd7a3a0e71d81ec6c3bf15c21d26674",
+      "bytes": 116340,
+      "durationMs": 7200,
+      "sampleRate": 32000,
+      "frames": 200,
+      "generatedAt": "2026-11-28T09:49:51.798Z"
+    },
+    "moon-feelings-kaguya-sentence-04": {
+      "fingerprint": "e4282941a78cea7aabbd53166cde9d15ed239e833d2481297c9f861e1dfce28e",
+      "bytes": 111156,
+      "durationMs": 6876,
+      "sampleRate": 32000,
+      "frames": 191,
+      "generatedAt": "2026-11-28T09:49:52.950Z"
+    },
+    "moon-feelings-kaguya-sentence-05": {
+      "fingerprint": "21fe5deaa10d2718791c3fb6fc993f309edfb7699db048d655c89f937c85a2de",
+      "bytes": 76020,
+      "durationMs": 4680,
+      "sampleRate": 32000,
+      "frames": 130,
+      "generatedAt": "2026-11-28T09:49:52.991Z"
+    },
+    "moon-feelings-shelley-sentence-01": {
+      "fingerprint": "365c2270ca9863ea71fc3a3aa7ee413df8a92b8123326e38720acf5d24ee94a8",
+      "bytes": 81204,
+      "durationMs": 5004,
+      "sampleRate": 32000,
+      "frames": 139,
+      "generatedAt": "2026-11-28T09:49:54.623Z"
+    },
+    "moon-feelings-shelley-sentence-02": {
+      "fingerprint": "6ba131447708446b1c91f64fff51e4d13fa8c299a35f6100bb22a2bd96206131",
+      "bytes": 63348,
+      "durationMs": 3888,
+      "sampleRate": 32000,
+      "frames": 108,
+      "generatedAt": "2026-11-28T09:49:54.848Z"
+    },
+    "moon-feelings-shelley-sentence-03": {
+      "fingerprint": "adc959cc40d4239f8a0a58b23d41a687b8a2cc4ded9bfcabd25bec3971a44901",
+      "bytes": 82356,
+      "durationMs": 5076,
+      "sampleRate": 32000,
+      "frames": 141,
+      "generatedAt": "2026-11-28T09:49:55.894Z"
+    },
+    "moon-feelings-shelley-sentence-04": {
+      "fingerprint": "dbde28af82f645ed806ed8ce26702b4ae8e13519149f0c136d1e0cc0f664823f",
+      "bytes": 61620,
+      "durationMs": 3780,
+      "sampleRate": 32000,
+      "frames": 105,
+      "generatedAt": "2026-11-28T09:49:56.466Z"
+    },
+    "moon-feelings-shelley-sentence-05": {
+      "fingerprint": "9f8ade32ec2685402eed6f314f9f674f64a5a4c2d75a84344844209c690105ca",
+      "bytes": 135348,
+      "durationMs": 8388,
+      "sampleRate": 32000,
+      "frames": 233,
+      "generatedAt": "2026-11-28T09:49:57.323Z"
+    },
+    "moon-feelings-sushi-sentence-01": {
+      "fingerprint": "ad7146202df226736371286493d3b695490cbbedb25d38bbc55f3c478f257d81",
+      "bytes": 53556,
+      "durationMs": 3276,
+      "sampleRate": 32000,
+      "frames": 91,
+      "generatedAt": "2026-11-28T09:49:58.859Z"
+    },
+    "moon-feelings-sushi-sentence-02": {
+      "fingerprint": "6432c5009c3276577736dd7225f70819d9347106988f4f1f5c8f85d70be6e73b",
+      "bytes": 124404,
+      "durationMs": 7704,
+      "sampleRate": 32000,
+      "frames": 214,
+      "generatedAt": "2026-11-28T09:50:47.524Z"
+    },
+    "moon-feelings-sushi-sentence-03": {
+      "fingerprint": "af74229f6a4a1b4f2b9ff07fe4da8932bb24d4379f218647cb3ffa7f18a4ef19",
+      "bytes": 53556,
+      "durationMs": 3276,
+      "sampleRate": 32000,
+      "frames": 91,
+      "generatedAt": "2026-11-28T09:50:48.924Z"
+    },
+    "moon-feelings-sushi-sentence-04": {
+      "fingerprint": "7b4f0ce055a4f853998bbd322843a44c4d35c3c3da963cdbd52b568e7f8e2b00",
+      "bytes": 168756,
+      "durationMs": 10476,
+      "sampleRate": 32000,
+      "frames": 291,
+      "generatedAt": "2026-11-28T09:50:52.998Z"
+    },
+    "moon-feelings-wish-sentence-01": {
+      "fingerprint": "bf8b06138cb90f138b63d93204d58f582f3445dd79d22ba97477323049f5196e",
+      "bytes": 50676,
+      "durationMs": 3096,
+      "sampleRate": 32000,
+      "frames": 86,
+      "generatedAt": "2026-11-28T09:50:55.575Z"
+    },
+    "moon-feelings-wish-sentence-02": {
+      "fingerprint": "733c18b3510ea690713880c54e2ed3bde725e435d052dc931a33eca4edc3282d",
+      "bytes": 76020,
+      "durationMs": 4680,
+      "sampleRate": 32000,
+      "frames": 130,
+      "generatedAt": "2026-11-28T09:50:59.194Z"
+    },
+    "moon-feelings-wish-sentence-03": {
+      "fingerprint": "2105534a5c1fde5e9b9da9b302b76b9d1d0f648c05fa2f844c6ed29153f7fb94",
+      "bytes": 154356,
+      "durationMs": 9576,
+      "sampleRate": 32000,
+      "frames": 266,
+      "generatedAt": "2026-11-28T09:51:03.761Z"
+    },
+    "moon-feelings-wish-sentence-04": {
+      "fingerprint": "eddf8117e9ab641e44468316f32a58e3dba11bc1675f6d74d25fdc77a6f59146",
+      "bytes": 124404,
+      "durationMs": 7704,
+      "sampleRate": 32000,
+      "frames": 214,
+      "generatedAt": "2026-11-28T09:51:07.110Z"
+    },
+    "moon-feelings-selene-sentence-01": {
+      "fingerprint": "9c6a8dbf1ff2a1e3ecbed9c4213aad6851e8e8be36c5cf5fd722feeaadac3f01",
+      "bytes": 71412,
+      "durationMs": 4392,
+      "sampleRate": 32000,
+      "frames": 122,
+      "generatedAt": "2026-11-28T09:51:10.948Z"
+    },
+    "moon-feelings-selene-sentence-02": {
+      "fingerprint": "3410dcbaf69a241bd3eab3cc8161512b548a4f7f9c066495b4a669340d6ebe23",
+      "bytes": 141684,
+      "durationMs": 8784,
+      "sampleRate": 32000,
+      "frames": 244,
+      "generatedAt": "2026-11-28T09:51:13.726Z"
+    },
+    "moon-feelings-selene-sentence-03": {
+      "fingerprint": "8e603119354f527dba772a5862a10bf04b3d5a1b3e46c458a0aeb1341ee99e12",
+      "bytes": 52404,
+      "durationMs": 3204,
+      "sampleRate": 32000,
+      "frames": 89,
+      "generatedAt": "2026-11-28T09:51:16.754Z"
+    },
+    "moon-feelings-selene-sentence-04": {
+      "fingerprint": "6b4d62c4c7aa712cb4f811c6d7ddcfe22f396fc08a3ffe3820aba2e4cc351e1c",
+      "bytes": 220020,
+      "durationMs": 13680,
+      "sampleRate": 32000,
+      "frames": 380,
+      "generatedAt": "2026-11-28T09:51:21.112Z"
+    },
+    "moon-feelings-family-intro-sentence-01": {
+      "fingerprint": "587b77d2d99800c03202fa4033d75c9fa22ef84b613554b8ff2171c5765c681b",
+      "bytes": 44340,
+      "durationMs": 2700,
+      "sampleRate": 32000,
+      "frames": 75,
+      "generatedAt": "2026-11-28T09:51:24.133Z"
+    },
+    "moon-feelings-family-intro-sentence-02": {
+      "fingerprint": "3386a3ad0197111fb080390dbd4955ea65e3fb37ccd3556b76ce81878398de7f",
+      "bytes": 112884,
+      "durationMs": 6984,
+      "sampleRate": 32000,
+      "frames": 194,
+      "generatedAt": "2026-11-28T09:51:27.535Z"
+    },
+    "moon-feelings-family-intro-sentence-03": {
+      "fingerprint": "d99558b807ccfe8de0373e33cd20c260f50c3f8cc27562e6727107f9f856d5a4",
+      "bytes": 103092,
+      "durationMs": 6372,
+      "sampleRate": 32000,
+      "frames": 177,
+      "generatedAt": "2026-11-28T09:51:31.921Z"
+    },
+    "moon-feelings-family-outro-sentence-01": {
+      "fingerprint": "17a4d573f60839881f9eb02fadea5fbba0e399117444e38eccf328bb9891e53e",
+      "bytes": 69684,
+      "durationMs": 4284,
+      "sampleRate": 32000,
+      "frames": 119,
+      "generatedAt": "2026-11-28T09:51:34.320Z"
+    },
+    "moon-feelings-family-outro-sentence-02": {
+      "fingerprint": "f16b2de13dc6206e2a148bbfe189bf0f2c2e296617148ed7bd514e7413bd7e08",
+      "bytes": 67956,
+      "durationMs": 4176,
+      "sampleRate": 32000,
+      "frames": 116,
+      "generatedAt": "2026-11-28T09:51:37.838Z"
+    },
+    "moon-feelings-family-outro-sentence-03": {
+      "fingerprint": "3ec3e66ddc1cebcfb67217c43bbc53fe8da95dbe432e3a67c4135f87ac884fab",
+      "bytes": 58740,
+      "durationMs": 3600,
+      "sampleRate": 32000,
+      "frames": 100,
+      "generatedAt": "2026-11-28T09:51:41.298Z"
+    },
+    "moon-feelings-family-outro-sentence-04": {
+      "fingerprint": "eba0c7c9706b35ef926abd3fe5a32f1b93e6cfd119632b66df2cb6e3019e5574",
+      "bytes": 95604,
+      "durationMs": 5904,
+      "sampleRate": 32000,
+      "frames": 164,
+      "generatedAt": "2026-11-28T09:51:45.032Z"
+    },
+    "moon-feelings-home-intro-sentence-01": {
+      "fingerprint": "1b228b10871ca361d41a47f9986cf44535b5613ef790f8dc6d7663da5f47c3b9",
+      "bytes": 44340,
+      "durationMs": 2700,
+      "sampleRate": 32000,
+      "frames": 75,
+      "generatedAt": "2026-11-28T09:51:48.490Z"
+    },
+    "moon-feelings-home-intro-sentence-02": {
+      "fingerprint": "5e59a449e9919880db34e8276c415fc0f108b6e636fab04000697b34867b134d",
+      "bytes": 146292,
+      "durationMs": 9072,
+      "sampleRate": 32000,
+      "frames": 252,
+      "generatedAt": "2026-11-28T09:51:52.713Z"
+    },
+    "moon-feelings-home-intro-sentence-03": {
+      "fingerprint": "eddb336360696c273361ed913d63e02b638af74db476c831f67a58a83ca97acf",
+      "bytes": 93876,
+      "durationMs": 5796,
+      "sampleRate": 32000,
+      "frames": 161,
+      "generatedAt": "2026-11-28T09:51:55.542Z"
+    },
+    "moon-feelings-home-outro-sentence-01": {
+      "fingerprint": "953ac3fa1e08db7eebc3db33372f69f0b7b0e6eb8b59deb5b262d3052fd4ce7a",
+      "bytes": 67956,
+      "durationMs": 4176,
+      "sampleRate": 32000,
+      "frames": 116,
+      "generatedAt": "2026-11-28T09:51:59.326Z"
+    },
+    "moon-feelings-home-outro-sentence-02": {
+      "fingerprint": "b28c91d13472b56ff2ffa061137006cbf6e6066caee1c1379214334b117d5f7c",
+      "bytes": 59892,
+      "durationMs": 3672,
+      "sampleRate": 32000,
+      "frames": 102,
+      "generatedAt": "2026-11-28T09:52:02.366Z"
+    },
+    "moon-feelings-home-outro-sentence-03": {
+      "fingerprint": "424895a4114423de0f9563514f9353b66ba7927a5651c47540cfb2dd90ed3978",
+      "bytes": 82356,
+      "durationMs": 5076,
+      "sampleRate": 32000,
+      "frames": 141,
+      "generatedAt": "2026-11-28T09:52:05.965Z"
+    },
+    "moon-feelings-home-outro-sentence-04": {
+      "fingerprint": "d2c30623ac571dd78a9a5333dd897169646673bcd26bc5ddc7cd3bf761eff3fb",
+      "bytes": 100212,
+      "durationMs": 6192,
+      "sampleRate": 32000,
+      "frames": 172,
+      "generatedAt": "2026-11-28T09:52:09.524Z"
+    },
+    "moon-feelings-parting-intro-sentence-01": {
+      "fingerprint": "a056c8ae377416abb4523a84ea2c50e7031c4181f424859132a5ffb98451d036",
+      "bytes": 50676,
+      "durationMs": 3096,
+      "sampleRate": 32000,
+      "frames": 86,
+      "generatedAt": "2026-11-28T09:52:12.847Z"
+    },
+    "moon-feelings-parting-intro-sentence-02": {
+      "fingerprint": "ca5a6a1569bca4fadf09186d275126e7645dc63b0c40b7d41358644c3546c687",
+      "bytes": 111156,
+      "durationMs": 6876,
+      "sampleRate": 32000,
+      "frames": 191,
+      "generatedAt": "2026-11-28T09:52:16.640Z"
+    },
+    "moon-feelings-parting-intro-sentence-03": {
+      "fingerprint": "85a1940bf79f47e9affab358875c84906b23fc147c91b7cc17569953e92b1b90",
+      "bytes": 40884,
+      "durationMs": 2484,
+      "sampleRate": 32000,
+      "frames": 69,
+      "generatedAt": "2026-11-28T09:52:20.267Z"
+    },
+    "moon-feelings-parting-intro-sentence-04": {
+      "fingerprint": "73b6ed10b1d2a40ec44e44994ae174f666f2dd2a6d751afb9066d24925cc59c7",
+      "bytes": 82356,
+      "durationMs": 5076,
+      "sampleRate": 32000,
+      "frames": 141,
+      "generatedAt": "2026-11-28T09:52:23.455Z"
+    },
+    "moon-feelings-parting-outro-sentence-01": {
+      "fingerprint": "a64bed7ddcd59e902f9fba043b21735ff3d6711c3588937c2862ec15b5b4afb2",
+      "bytes": 58740,
+      "durationMs": 3600,
+      "sampleRate": 32000,
+      "frames": 100,
+      "generatedAt": "2026-11-28T09:52:27.356Z"
+    },
+    "moon-feelings-parting-outro-sentence-02": {
+      "fingerprint": "b970cdf07349a62744dcc66c33b8d13281d01794174ab122752a8caa74cb9d96",
+      "bytes": 61620,
+      "durationMs": 3780,
+      "sampleRate": 32000,
+      "frames": 105,
+      "generatedAt": "2026-11-28T09:52:30.912Z"
+    },
+    "moon-feelings-parting-outro-sentence-03": {
+      "fingerprint": "3768ddf34d57e589796d62e3a745cf3042f2f9b981e5666df0e5a3e77271b7b9",
+      "bytes": 92148,
+      "durationMs": 5688,
+      "sampleRate": 32000,
+      "frames": 158,
+      "generatedAt": "2026-11-28T09:52:35.477Z"
+    },
+    "moon-feelings-parting-outro-sentence-04": {
+      "fingerprint": "c3e095d5dd5d7b2ca168769bada7d80eefb350413299ad0e5e9cfb8290c71864",
+      "bytes": 82356,
+      "durationMs": 5076,
+      "sampleRate": 32000,
+      "frames": 141,
+      "generatedAt": "2026-11-28T09:52:38.261Z"
+    },
+    "moon-feelings-wish-intro-sentence-01": {
+      "fingerprint": "625c51035a35528770c84a60d8e372a4d6a3ed8448ca73db0069f8aaf80287ba",
+      "bytes": 55284,
+      "durationMs": 3384,
+      "sampleRate": 32000,
+      "frames": 94,
+      "generatedAt": "2026-11-28T09:52:41.366Z"
+    },
+    "moon-feelings-wish-intro-sentence-02": {
+      "fingerprint": "882299af7787b18337f5c393123f9daea9b2641e357dd816208fa0f43a05d77b",
+      "bytes": 129012,
+      "durationMs": 7992,
+      "sampleRate": 32000,
+      "frames": 222,
+      "generatedAt": "2026-11-28T09:52:45.431Z"
+    },
+    "moon-feelings-wish-intro-sentence-03": {
+      "fingerprint": "9ee6f1cdf34687101053b3fc557cffea7d9838b22df3780eaade22ee6dd34bab",
+      "bytes": 117492,
+      "durationMs": 7272,
+      "sampleRate": 32000,
+      "frames": 202,
+      "generatedAt": "2026-11-28T09:52:48.585Z"
+    },
+    "moon-feelings-wish-outro-sentence-01": {
+      "fingerprint": "64183afdfa1d17d11db3db211dcc8e90320f19e40f6cc28af7902d375cc9af1d",
+      "bytes": 59892,
+      "durationMs": 3672,
+      "sampleRate": 32000,
+      "frames": 102,
+      "generatedAt": "2026-11-28T09:52:51.573Z"
+    },
+    "moon-feelings-wish-outro-sentence-02": {
+      "fingerprint": "adcbd363f6f1941d71b08cb1a3a467fad4eed0c1b73674d99afb35efc4439a1a",
+      "bytes": 66804,
+      "durationMs": 4104,
+      "sampleRate": 32000,
+      "frames": 114,
+      "generatedAt": "2026-11-28T09:52:55.140Z"
+    },
+    "moon-feelings-wish-outro-sentence-03": {
+      "fingerprint": "b2c9e99bda8f0011373d14b885f143f7eff4d63ae0ef2d84613a892d771504ab",
+      "bytes": 131892,
+      "durationMs": 8172,
+      "sampleRate": 32000,
+      "frames": 227,
+      "generatedAt": "2026-11-28T09:52:59.944Z"
+    },
+    "moon-feelings-wish-outro-sentence-04": {
+      "fingerprint": "9df9e0b374d4c802e0154f88e9c1a921f19607939d1b2630f20d91fcb9e0d9e7",
+      "bytes": 50676,
+      "durationMs": 3096,
+      "sampleRate": 32000,
+      "frames": 86,
+      "generatedAt": "2026-11-28T09:53:02.507Z"
+    }
+  }
+}
