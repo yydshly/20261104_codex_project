@@ -41,18 +41,18 @@
     },
     {
       "path": "index.html",
-      "bytes": 15175,
-      "sha256": "2a7e1a3a8ae15e0a701d8c7eabc3eb4a7540b9be253b7abff9aa2d29591df538"
+      "bytes": 17479,
+      "sha256": "39bd97a878ba3093992410eed958ee437296ac7ffd8bbad8b7a8b997f195113d"
     },
     {
       "path": "README.md",
-      "bytes": 15886,
-      "sha256": "1433d7b5962f0d441f1fa52f30581d0de7364bfde1865d94591f06afc0c00708"
+      "bytes": 18091,
+      "sha256": "05d03eb9c7ae96b5fa3067c2ccd9a2e7cc6770b0e3358be35a9f57b9ebb09124"
     },
     {
       "path": "PHASE-1.md",
-      "bytes": 5379,
-      "sha256": "37d8cdc11477ed29b45f88a329e5c462a415b6626cb4cbf28521e01423ff6b0c"
+      "bytes": 7563,
+      "sha256": "fdc0792ea1d6c7340060e98f2e0f37d43dbeac1a2982784b38865d30b65155dd"
     },
     {
       "path": "media/app-growth-radar-overview-20261122-research-v2.png",
