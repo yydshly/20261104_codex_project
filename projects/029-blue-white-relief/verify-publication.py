@@ -50,6 +50,13 @@ def main():
     assert next(x for x in data['curation']['capabilities'] if x['id']=='business')['state'] == 'unknown'
     assert next(x for x in data['curation']['capabilities'] if x['id']=='native-constraints')['state'] == 'failed'
     assert len(data['deliveries']) == 2
+    films = [x for x in data['resources'] if x['category'] == 'film']
+    assert {x['id'] for x in films if x['kind']=='video'} == {'feature36', 'portrait20'}
+    assert data['meta']['sourcePost'] == META['source']
+    assert data['understanding']['summary'] == META['summary']
+    for item in films:
+        assert hashlib.sha256((SITE / item['href']).read_bytes()).hexdigest() == item['sha256']
+        if 'poster' in item: check(item['poster'], SITE)
     assert not any(x['href'].startswith('file:') or 'path' in x for x in data['resources'])
     for resource in data['resources']:
         check(resource['href'], SITE); count += 1
@@ -75,8 +82,9 @@ def main():
         assert META['slug'] in text and '028' in text
         assert META['summary'] in text
     result={'status':'passed','publicResources':len(data['resources']),'nativeTrials':5,'roundCounts':[2,2,1],'currentDeliveries':2,'knownVideoCredits':375,'guideUnchanged':True,'linksChecked':count,'machinePathsRemoved':True,'sourceMedia':'author-post links; no source images/video copied','businessValidation':'not claimed','newGenerationCredits':0}
+    result.update(derivedFilms=2, filmRecords=len(films), douyinPublication=False)
     (PROJECT/'verification').mkdir(exist_ok=True)
-    (PROJECT/'verification/static.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
+    (PROJECT/'verification/static.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8',newline='\n')
     print(json.dumps(result,ensure_ascii=False))
 
 

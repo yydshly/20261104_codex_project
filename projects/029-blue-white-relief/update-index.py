@@ -1,49 +1,46 @@
-"""Add only this study to repository and Pages indexes based on current files."""
+"""Replace project 029 in place, preserving the rest of the catalog."""
 from pathlib import Path
-import html
-import json
-import re
+import html, json, re
+project = Path(__file__).resolve().parent
+root = project.parent.parent
+m = json.loads((project/'publication.json').read_text(encoding='utf-8'))
+slug, summary, site = m['slug'], m['summary'], m['site']
+title = '青白造境 · 从青花山水到品牌影像'
+def replace_one(text, pattern, new):
+    result, n = re.subn(pattern, lambda match: new, text, flags=re.M)
+    if n != 1: raise RuntimeError(f'Expected one 029 entry, found {n}')
+    return result
+md = root/'README.md'
+s = md.read_text(encoding='utf-8')
+row = f'| 029 | [{title}](projects/{slug}/README.md) | [Zidan 子丹原帖]({m["source"]}) · 影像创作与网页交付 | {summary} | [研究引导图](#blue-white-relief-guide) | [36 秒开场片]({site}#film) · [竖屏样片]({site}#portrait) |'
+s = replace_one(s, r'^\| 029 \|.*$', row)
+article = f"""<a id="blue-white-relief-guide"></a>
 
-PROJECT = Path(__file__).resolve().parent
-ROOT = PROJECT.parent.parent
-meta = json.loads((PROJECT / "publication.json").read_text(encoding="utf-8"))
-slug, summary, site = meta["slug"], meta["summary"], meta["site"]
-anchor = "blue-white-relief-guide"
-readme = (ROOT / "README.md").read_text(encoding="utf-8")
-assert "| 028 |" in readme, "Use the current remote index, not an older local snapshot"
-row = f'| 029 | [青白造境：风格作品与现实应用研究](projects/{slug}/README.md) | [Zidan子丹原帖]({meta["source"]}) · 自主图像、视频与网页交付实践 | {summary} | [已有理解引导图](#{anchor}) | [在线研究、效果与模板]({site}) |'
-readme = re.sub(r'^\| 029 \|.*\n?', '', readme, flags=re.M)
-readme = re.sub(r'(^\| 028 \|.*)$', lambda match: match.group(1) + '\n' + row, readme, flags=re.M)
-readme = re.sub(r'\n<a id="' + anchor + r'"></a>[\s\S]*?(?=\n<a id="|\Z)', '', readme).rstrip()
-readme += f'''\n\n<a id="{anchor}"></a>
-
-### 029 · 青白造境：风格作品、网页交付与现实应用研究
+### 029 · {title}
 
 {summary}
 
-![已有青白造境理解总览图：实际山水与茶器效果、已做成的网页与模板、能力边界、现实扩展方向及产品价值](projects/{slug}/{meta['guide']})
+[播放《山白·青山一盏》]({site}#film) · [分镜与制作手记]({site}#making) · [竖屏样片与封面]({site}#portrait) · [研究与能力边界]({site}#capabilities) · [上新样板]({site}tea/) · [模板编辑器]({site}tea/studio.html) · [完整研究摘要](projects/{slug}/README.md)
 
-**研究方向：** {meta['direction']}
+![青白造境研究引导图，含山水与茶器效果、网页交付、现实扩展与价值](projects/{slug}/{m['guide']})
 
-**实际效果：** {meta['implementation']}
+**研究方向**　{m['direction']}
 
-**对我们的价值：** {meta['value']}
+**现有成果**　{m['implementation']}
 
-**与现实世界结合：** {meta['extension']}
+**复用价值**　{m['value']}
 
-引导图原样复用本轮已生成的2800×2366图，图内146条为此前本地快照，公开索引以网页为准。历史AI视频实际累计375积分，网页、模板和本次发布未新增生成任务；静帧未提供积分记录。原帖媒体保留本地归档，公开页保留出处与文字观察。
+**现实应用**　{m['extension']}
 
-[研究与一图理解]({site}#guide-image) · [当前成品]({site}#results) · [能力与边界]({site}#capabilities) · [概念展示页]({site}tea/) · [本地模板]({site}tea/studio.html) · [完整摘要](projects/{slug}/README.md)
-'''
-(ROOT / "README.md").write_text(readme, encoding="utf-8", newline="\n")
-page = (ROOT / "docs/index.html").read_text(encoding="utf-8")
-assert '<td>028</td>' in page, "Use the current remote Pages index"
-page = re.sub(r'<tr><td>029</td>[\s\S]*?</tr>\s*', '', page)
-new_row = f'<tr><td>029</td><td><a href="{slug}/">青白造境：风格作品与现实应用</a></td><td>{html.escape(summary)}</td><td><a href="{slug}/">研究与效果 ↗</a></td></tr>\n'
-page = page.replace('</tbody>', new_row + '</tbody>', 1)
-page = re.sub(r'\s*<article id="blue-white-relief-overview">[\s\S]*?</article>', '', page)
-card = f'''<article id="blue-white-relief-overview"><a class="cover" href="{slug}/#guide-image"><img src="{slug}/{meta['guide']}" loading="lazy" width="2800" height="2366" alt="原样沿用的青白造境总览图，连接实际效果、研究理解、已验证能力、现实扩展与价值"></a><div><span class="number">029 / 青白造境：风格作品、网页交付与现实应用</span><h2>让风格作品，走向与现实有关的表达</h2><p>{html.escape(summary)}</p><p>{html.escape(meta['value'])}</p><p>{html.escape(meta['extension'])}</p><p class="links"><a href="{slug}/#guide-image">已有引导图</a><a href="{slug}/#results">实际效果</a><a href="{slug}/#capabilities">能力与边界</a><a href="{slug}/tea/">概念展示页</a><a href="{slug}/tea/studio.html">模板编辑器</a><a href="https://github.com/{meta['repository']}/tree/main/projects/{slug}">完整研究摘要</a></p></div></article>'''
-assert '</body>' in page
-page = page.replace('</body>', card + '\n</body>')
-(ROOT / "docs/index.html").write_text(page, encoding="utf-8", newline="\n")
-print('Updated only029 in the two indexes, preserving entries001–028.')
+已有五段 AI 原片累计 375 积分。横竖屏影片取材于既有画面，使用程序水面、后期剪辑与原创声音。原引导图记录的是影片制作前的研究快照。
+
+"""
+s = replace_one(s, r'^<a id="blue-white-relief-guide"></a>[\s\S]*?(?=^<a id="|\Z)', article)
+page = root/'docs/index.html'
+p = page.read_text(encoding='utf-8')
+row = f'<tr><td>029</td><td><a href="{slug}/">{title}</a></td><td>{html.escape(summary)}</td><td><a href="{slug}/#film">开场影片 ↗</a> · <a href="{slug}/#portrait">竖屏版 ↗</a></td></tr>'
+p = replace_one(p,r'<tr><td>029</td>[\s\S]*?</tr>',row)
+card = f'<article id="blue-white-relief-overview"><a class="cover" href="{slug}/#guide-image"><img src="{slug}/{m["guide"]}" loading="lazy" width="2800" height="2366" alt="青白造境研究引导图"></a><div><span class="number">029 / 青白造境 · 影像与网页交付</span><h2>从一幅青花山水，到《山白·青山一盏》</h2><p>{html.escape(summary)}</p><p>{html.escape(m["value"])}</p><p class="links"><a href="{slug}/#film">播放品牌片</a><a href="{slug}/#making">创作手记</a><a href="{slug}/#portrait">20 秒竖版</a><a href="{slug}/#guide-image">研究引导图</a><a href="{slug}/#capabilities">能力与边界</a><a href="{slug}/tea/">概念展示页</a><a href="{slug}/tea/studio.html">模板编辑器</a><a href="https://github.com/{m["repository"]}/tree/main/projects/{slug}">完整摘要</a></p></div></article>'
+p = replace_one(p,r'<article id="blue-white-relief-overview">[\s\S]*?</article>',card)
+md.write_text(s,encoding='utf-8',newline='\n')
+page.write_text(p,encoding='utf-8',newline='\n')

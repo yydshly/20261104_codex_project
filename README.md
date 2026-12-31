@@ -34,7 +34,7 @@
 | 026 | [日常情绪与 AI 短视频效果研究](projects/026-emotion-led-video/README.md) | [用户分享帖](https://x.com/billtheinvestor/status/2120217438533066946) · [TechHalla原帖](https://x.com/techhalla/status/2110686996049883550) | 从人的日常情绪出发，把渴望变成一个想亲历的瞬间。用四种情绪效果图、六个故事和两轮海洞小样，研究人物回应、创意视角与真实质感怎样承载欲望、代入和观看期待；沉淀选题、镜头与反馈方法，情绪效果仍待验证。 | [本次生成的引导图](#emotion-led-video-guide) | [在线研究与效果](https://yydshly.github.io/20261104_codex_project/026-emotion-led-video/) |
 | 027 | [奇幻影像与世界构造研究](projects/027-surreal-motion-study/README.md) | [@hi_personality原帖](https://x.com/hi_personality/status/2115567493565825244) · [巨构参考](https://x.com/EiiKwesiKay/status/2120958808789029021) | 从奇幻骑行原片提炼光色、反向规则、空间构图、主体情绪、相机、音乐节律和世界一致性七条主轴。以原创关键帧、十种效果、局部预演、一条用户通过的AI舞步和三个世界候选，沉淀关系、参数、提示词与验收方法；区分HDR与高曝光，连续3D、稳定生成与产品价值仍待验证。 | [已有研究总图](#surreal-motion-guide) | [在线研究与效果](https://yydshly.github.io/20261104_codex_project/027-surreal-motion-study/) |
 | 028 | [地球里的小世界：连续生态世界与痕迹记忆](projects/028-earth-within/README.md) | 自主实践 · [Three.js](https://github.com/mrdoob/three.js) · [MiniMax](https://www.minimax.io/) | 研究怎样以小岚为中心，把雪山、河谷、森林、河口与海底接成可自由行走的世界，让天气、水流、动物、声音和足迹共同回应人的行动。15个观察点、27幕图鉴、雨洪潮汐、游泳跃水、干湿脚印与MiniMax导览构成可操作原型；沉淀共享状态、触地事件、环境记忆和连续导览的复用方法，服务自然科普、数字展陈与探索体验。流体和生态为简化模型，动作真实度、长时性能与学习/商业收益仍需验证。 | [本轮全景引导图](#earth-within-guide) | [在线研究与自由探索](https://yydshly.github.io/20261104_codex_project/028-earth-within/) |
-| 029 | [青白造境：风格作品与现实应用研究](projects/029-blue-white-relief/README.md) | [Zidan子丹原帖](https://x.com/liluocheng13/status/2121285407824572635) · 自主图像、视频与网页交付实践 | 从青花山水参考出发，研究瓷质体积、色彩、通路与留白怎样沉淀为作品和交付方法。三题材静帧、五段AI原片、两段校正短片、概念展示页与可编辑模板，验证了样本制作、局部修正和网页复用。价值在作品资产、可追溯经验与交付工具；真实商品、地方或故事的保真和商业效果仍待验证。 | [已有理解引导图](#blue-white-relief-guide) | [在线研究、效果与模板](https://yydshly.github.io/20261104_codex_project/029-blue-white-relief/) |
+| 029 | [青白造境 · 从青花山水到品牌影像](projects/029-blue-white-relief/README.md) | [Zidan 子丹原帖](https://x.com/liluocheng13/status/2121285407824572635) · 影像创作与网页交付 | 研究青花山水的瓷质、留白与局部动态，怎样从风格试作走进品牌传播。三张静帧、三轮五段 AI 原片和两段校正短片，衍生出《山白·青山一盏》36 秒网页片、20 秒竖屏样片、概念上新页和可编辑模板。可复用的是分镜、声音设计、横竖版取景和网页交付方法。真实商品保真、平台留存与商业转化尚待验证。 | [研究引导图](#blue-white-relief-guide) | [36 秒开场片](https://yydshly.github.io/20261104_codex_project/029-blue-white-relief/#film) · [竖屏样片](https://yydshly.github.io/20261104_codex_project/029-blue-white-relief/#portrait) |
 | 030 | [从户型到可漫游空间：AI装修生成研究](projects/030-warm-home-space/README.md) | [everestchris6原帖](https://x.com/everestchris6/status/2120175941616128277) · [Three.js](https://github.com/mrdoob/three.js) · [InteriorAgent架构参考](https://interioragent.github.io/docs/) | 从原木风参考图做出可从入户走到阳台的3D小家，研究户型输入、标准素材库、空间规则、模型设计与渲染验收的组合。保留实际效果、已有引导图、8轮操作与41次昼夜切换记录，沉淀资产、代码与恢复经验；跨户型自动适配、人工省时与商业收益仍待验证。 | [已有补充版引导图](#warm-home-space-guide) | [在线研究与3D体验](https://yydshly.github.io/20261104_codex_project/030-warm-home-space/) |
 | 031 | [海景、人物与可复用场景研究](projects/031-ocean-light-atlas/README.md) | [PEBIT海面参考](https://x.com/_pebit_/status/2121174301319831916) · [Three.js](https://github.com/mrdoob/three.js) · [Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox) | 从20项海面视觉参考与80份扩展方案出发，以实拍对照理解光照、海况、观看角度与镜头处理，再用海边玻璃屋验证可进入、可停留的观海体验。海面碎光、近岸浪、水光、0597自主走动坐起与环境声已形成4.3基线，另保留成品角色、旧版换装及静态候选。价值在效果依据、场景模块、人物适配流程和可回看版本；自然度、跨角色通用性与产品需求仍待验证。 | [已有研究引导图](#ocean-light-atlas-guide) | [在线研究与四类人物效果](https://yydshly.github.io/20261104_codex_project/031-ocean-light-atlas/) |
 | 032 | [同一空间的美术风格转场](projects/032-spatial-style-transition/README.md) | [Bihe Xi 原帖](https://x.com/xbh_artist/status/2122661449554428020) | 用四帧说明如何在同一段运镜中，点击触发不同光线、色彩与材质的空间版本切换。 | [四帧引导图](#spatial-style-transition-guide) | — |
@@ -431,23 +431,23 @@ Adam Chernick 个人制作、扩展和组合的网页 3D 实验，部分基于 T
 
 <a id="blue-white-relief-guide"></a>
 
-### 029 · 青白造境：风格作品、网页交付与现实应用研究
+### 029 · 青白造境 · 从青花山水到品牌影像
 
-从青花山水参考出发，研究瓷质体积、色彩、通路与留白怎样沉淀为作品和交付方法。三题材静帧、五段AI原片、两段校正短片、概念展示页与可编辑模板，验证了样本制作、局部修正和网页复用。价值在作品资产、可追溯经验与交付工具；真实商品、地方或故事的保真和商业效果仍待验证。
+研究青花山水的瓷质、留白与局部动态，怎样从风格试作走进品牌传播。三张静帧、三轮五段 AI 原片和两段校正短片，衍生出《山白·青山一盏》36 秒网页片、20 秒竖屏样片、概念上新页和可编辑模板。可复用的是分镜、声音设计、横竖版取景和网页交付方法。真实商品保真、平台留存与商业转化尚待验证。
 
-![已有青白造境理解总览图：实际山水与茶器效果、已做成的网页与模板、能力边界、现实扩展方向及产品价值](projects/029-blue-white-relief/assets/research-understanding-20261121.png)
+[播放《山白·青山一盏》](https://yydshly.github.io/20261104_codex_project/029-blue-white-relief/#film) · [分镜与制作手记](https://yydshly.github.io/20261104_codex_project/029-blue-white-relief/#making) · [竖屏样片与封面](https://yydshly.github.io/20261104_codex_project/029-blue-white-relief/#portrait) · [研究与能力边界](https://yydshly.github.io/20261104_codex_project/029-blue-white-relief/#capabilities) · [上新样板](https://yydshly.github.io/20261104_codex_project/029-blue-white-relief/tea/) · [模板编辑器](https://yydshly.github.io/20261104_codex_project/029-blue-white-relief/tea/studio.html) · [完整研究摘要](projects/029-blue-white-relief/README.md)
 
-**研究方向：** 研究参考效果中的材质、形体、青蓝重点、白色通路、点景尺度与疏密留白，怎样随主体调整，并经过静帧、局部动态、返修、验收与网页交付，成为可回查、可改稿的创作资产。
+![青白造境研究引导图，含山水与茶器效果、网页交付、现实扩展与价值](projects/029-blue-white-relief/assets/research-understanding-20261121.png)
 
-**实际效果：** 已有山水、茶器、莲花三张静帧，三轮五段Seedance 2.0原片，两段约5秒的曝光匹配无音轨交付，以及山白概念页、本地编辑器和证据索引。原生曝光与声音约束仍未通过，交付效果来自本地校正。
+**研究方向**　从山水、莲花到茶器，研究青花的釉面、留白与景物尺度怎样保持一致。再用水流、露珠和茶烟，引导观众从远景看到器物细节。
 
-**对我们的价值：** 已落地的是可直接展示的作品、准确指令和偏差记录，以及能换内容、保存配置和导出网页的工具。它们支持内部提案、风格评审与概念演示；省时多少、是否被采用或付费、能否带来转化，尚无测量。
+**现有成果**　三张静帧、五段 AI 原片与两段曝光校正短片，支撑了九镜头的 36 秒网页片和八镜头的 20 秒竖屏样片。另有山白展示页、模板编辑器与制作记录。
 
-**与现实世界结合：** 进一步把真实茶叶与包装、地方地标、器物或文化故事作为对象，保留识别特征并使用准确信息，形成品牌视觉套件或文化专题页面。这些是候选方向，尚未完成真实商品和客户验证。
+**复用价值**　团队可以直接用影片和网页做提案，回看每次生成偏差，复用镜头表、分轨混音和页面配置。换一个真实品牌，需要重新核实商品、包装与标识。
 
-引导图原样复用本轮已生成的2800×2366图，图内146条为此前本地快照，公开索引以网页为准。历史AI视频实际累计375积分，网页、模板和本次发布未新增生成任务；静帧未提供积分记录。原帖媒体保留本地归档，公开页保留出处与文字观察。
+**现实应用**　下一步可用真实茶叶、包装和冲泡画面验证身份保真，再比较不同开场的留存、完播与有效咨询。地方器物与文化故事也可尝试同一方法。当前没有真实客户或投放结果。
 
-[研究与一图理解](https://yydshly.github.io/20261104_codex_project/029-blue-white-relief/#guide-image) · [当前成品](https://yydshly.github.io/20261104_codex_project/029-blue-white-relief/#results) · [能力与边界](https://yydshly.github.io/20261104_codex_project/029-blue-white-relief/#capabilities) · [概念展示页](https://yydshly.github.io/20261104_codex_project/029-blue-white-relief/tea/) · [本地模板](https://yydshly.github.io/20261104_codex_project/029-blue-white-relief/tea/studio.html) · [完整摘要](projects/029-blue-white-relief/README.md)
+已有五段 AI 原片累计 375 积分。横竖屏影片取材于既有画面，使用程序水面、后期剪辑与原创声音。原引导图记录的是影片制作前的研究快照。
 
 <a id="warm-home-space-guide"></a>
 

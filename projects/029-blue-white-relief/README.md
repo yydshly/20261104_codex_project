@@ -1,8 +1,14 @@
-# 029 · 青白造境：风格作品、网页交付与现实应用研究
+# 029 · 青白造境｜从青花山水到《山白·青山一盏》
 
-**从青花山水参考出发，研究一种视觉表达怎样沉淀为可展示的作品、可追溯的制作方法和可复用的网页交付，再讨论与真实产品、地方及文化故事结合的用途。** 我们关注瓷质体积、青蓝重点、白色通路、点景尺度与疏密留白的关系，而不只记录蓝白配色或一条提示词。
+研究青花山水的瓷质、留白与局部动态，怎样从风格试作走进品牌传播。三张静帧、三轮五段 AI 原片和两段校正短片，衍生出《山白·青山一盏》36 秒网页片、20 秒竖屏样片、概念上新页和可编辑模板。可复用的是分镜、声音设计、横竖版取景和网页交付方法。真实商品保真、平台留存与商业转化尚待验证。
 
-三题材静帧、三轮五段AI原片、两段约5秒的曝光校正版、概念展示页和本地模板，已经形成可看的作品与可操作交付。价值在作品资产、准确指令和失败经验，以及能换内容、改稿、保存配置并导出网页的工具；稳定复现、真实商品保真、实际客户采用、工时节省与商业收益均没有因此得到证明。
+[36 秒开场影片](https://yydshly.github.io/20261104_codex_project/029-blue-white-relief/#film) · [互动分镜](https://yydshly.github.io/20261104_codex_project/029-blue-white-relief/#making) · [竖屏推广样片与封面](https://yydshly.github.io/20261104_codex_project/029-blue-white-relief/#portrait) · [制作记录与复用清单](https://yydshly.github.io/20261104_codex_project/029-blue-white-relief/film/production.md)
+
+**创作选择**　用“山水很远。一盏，就很近。”串起两个尺度。先让一滴水落入深蓝的水面，再由飞瀑、莲叶露珠过渡到壶身山纹。茶烟上升，瓷声响起，落款出现。横版在空处留出琴音，竖版在第一帧提出“山水有多远？”两版都能在无旁白的情况下读懂。
+
+**制作与交付**　山水和茶器片段来自第二轮校正视频，水面为程序渲染，莲花与器身细节取自高清静帧。用原创器乐和山泉声分轨混音，再针对两种观看场景重做取景、字幕与声音时点。横版九镜，1920×1080、36 秒。竖版八镜，1080×1920、20 秒，另有独立封面。两版均为 24 fps、H.264 和 AAC 双声道。
+
+**可以复用的经验**　提案时用成片展示风格，用分镜回放解释镜头和声音的取舍。沿用同一批素材重构不同画幅，保留静帧、局部动态、修正和成片的证据。抖音版用于展示创作能力，尚未投放；真实商品仍需补齐实物、包装与准确卖点，另行测量留存、完播与咨询。
 
 [在线研究总览](https://yydshly.github.io/20261104_codex_project/029-blue-white-relief/) · [现有效果](https://yydshly.github.io/20261104_codex_project/029-blue-white-relief/#results) · [能力与边界](https://yydshly.github.io/20261104_codex_project/029-blue-white-relief/#capabilities) · [山白展示样板](https://yydshly.github.io/20261104_codex_project/029-blue-white-relief/tea/) · [模板编辑器](https://yydshly.github.io/20261104_codex_project/029-blue-white-relief/tea/studio.html) · [返回研究总库](https://github.com/yydshly/20261104_codex_project#研究索引)
 

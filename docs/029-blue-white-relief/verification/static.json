@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "publicResources": 147,
+  "publicResources": 152,
   "nativeTrials": 5,
   "roundCounts": [
     2,
@@ -10,9 +10,12 @@
   "currentDeliveries": 2,
   "knownVideoCredits": 375,
   "guideUnchanged": true,
-  "linksChecked": 218,
+  "linksChecked": 243,
   "machinePathsRemoved": true,
   "sourceMedia": "author-post links; no source images/video copied",
   "businessValidation": "not claimed",
-  "newGenerationCredits": 0
+  "newGenerationCredits": 0,
+  "derivedFilms": 2,
+  "filmRecords": 5,
+  "douyinPublication": false
 }

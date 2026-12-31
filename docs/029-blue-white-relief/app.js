@@ -5,7 +5,7 @@
   const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
   const records = new Map(H.resources.map(record => [record.id, record]));
   const keys = new Map(H.resources.map(record => [record.key, record]));
-  const categories = { source: '原作与来源', stills: '静帧样本', procedural: '程序微动（非AI）', native: 'AI原片与对照', delivery: '本地修正与交付', instructions: '实际指令', draft: '未执行/历史草案', web: '网页、模板与配置', verification: '验收与测量记录', capability: '能力档案', maintenance: '维护与复核文件' };
+  const categories = { film: '品牌影像与制作方法', source: '原作与来源', stills: '静帧样本', procedural: '程序微动（非AI）', native: 'AI原片与对照', delivery: '本地修正与交付', instructions: '实际指令', draft: '未执行/历史草案', web: '网页、模板与配置', verification: '验收与测量记录', capability: '能力档案', maintenance: '维护与复核文件' };
   const sizes = bytes => bytes > 1024 * 1024 ? `${(bytes / 1024 / 1024).toFixed(1)} MB` : `${Math.max(1, Math.round(bytes / 1024))} KB`;
   const viewButton = (id, text = '查看依据') => `<button type="button" class="text-link" data-record="${escape(id)}">${escape(text)} ↗</button>`;
   const originalLink = (id, text = '独立打开') => `<a class="text-link" href="${escape(records.get(id).href)}" target="_blank" rel="noopener noreferrer">${escape(text)} ↗</a>`;
@@ -109,6 +109,7 @@
   const viewerBody = $('viewer-body');
   let returnFocus;
   function posterFor(record) {
+    if (record.poster) return record.poster;
     if (record.category === 'source') return H.source.poster;
     const still = H.stills.find(item => record.key.includes(item.title === '山水' ? 'landscape' : item.title === '茶器' ? 'teapot' : 'lotus'));
     return still?.image || '';
@@ -133,7 +134,7 @@
     } else if (record.kind === 'video') {
       const video = document.createElement('video');
       video.controls = true;
-      video.muted = true;
+      video.muted = record.category !== 'film';
       video.playsInline = true;
       video.src = record.href;
       video.poster = posterFor(record);
@@ -191,4 +192,29 @@
     }, { rootMargin: '-10% 0px -65% 0px' });
     document.querySelectorAll('main>section').forEach(section => observer.observe(section));
   }
+})();
+
+(() => {
+  const feature = document.getElementById('feature');
+  const poster = document.querySelector('.premiere');
+  const problem = document.getElementById('cinema-error');
+  const start = (from, jump = false) => {
+    problem.hidden = true;
+    poster.hidden = true;
+    feature.controls = true;
+    if (jump) feature.scrollIntoView({block:'center',behavior:'instant'});
+    feature.currentTime = from;
+    feature.focus({preventScroll:true});
+    feature.play().catch(() => { if (feature.paused) problem.hidden = false; });
+  };
+  feature.controls = false;
+  poster.addEventListener('click', () => start(0));
+  document.querySelectorAll('button[data-seek]').forEach(btn => {
+    btn.addEventListener('click', () => start(Number(btn.dataset.seek), true));
+  });
+  feature.addEventListener('ended', () => { poster.hidden = false; feature.controls = false; });
+  document.addEventListener('play', event => {
+    if (event.target.tagName !== 'VIDEO') return;
+    document.querySelectorAll('video').forEach(v => { if (v !== event.target && !v.paused) v.pause(); });
+  },true);
 })();

@@ -1,20 +1,20 @@
 {
-  "date": "2026-11-21",
+  "date": "2026-12-31",
   "site": "https://yydshly.github.io/20261104_codex_project/029-blue-white-relief/",
   "guide": {
     "path": "assets/research-understanding-20261121.png",
     "sha256": "1a7d847c656621b2559d85787420c32c48cc624b10f40bdc4f8d8fa1c14c9b63",
     "originalUnchanged": true
   },
-  "evidenceResources": 147,
+  "evidenceResources": 152,
   "knownVideoCredits": 375,
   "newGenerationCredits": 0,
   "sourceMediaDistribution": "author-post links only; original post images/video remain local",
   "files": [
     {
       "path": "app.js",
-      "bytes": 16394,
-      "sha256": "4072b9db6dd879509bbf4ba6c607ffd2e45b8e761f970af3ef0d5c282a312c61"
+      "bytes": 17582,
+      "sha256": "47e8d3f45c39c339c86120b86e5e336636dccc431bf8382f45f1104ce42acd71"
     },
     {
       "path": "assets/research-understanding-20261121.png",
@@ -23,13 +23,68 @@
     },
     {
       "path": "data.js",
-      "bytes": 827781,
-      "sha256": "b3a0d2146be49f196854012445e535193c2396342c21a22ec747e100830221f7"
+      "bytes": 835721,
+      "sha256": "b654d1397739a2e9dc0ac8e50e7c78cc152e5398e37b7ca2042fce4dd5645f9f"
+    },
+    {
+      "path": "film/drop.jpg",
+      "bytes": 17977,
+      "sha256": "0ccb64d0a57c5cd34ab1300caf2fb5548f536ffd296c7818dab3f135c78e97b7"
+    },
+    {
+      "path": "film/lotus.jpg",
+      "bytes": 30103,
+      "sha256": "1a4690fb5abd5c664bba0ab3130da979c44d6873cc281c05ac9e5452a57c17de"
+    },
+    {
+      "path": "film/opening.jpg",
+      "bytes": 203804,
+      "sha256": "2ab506e2e9a8e41575f51d18c607c5eeee8d8a1ffadf083355bed20d945d0284"
+    },
+    {
+      "path": "film/production.md",
+      "bytes": 5223,
+      "sha256": "3c90390d6a44e8dfa32ccb00ea40cabe12d8c46f6535c5cd16d6ac971f6b9b46"
+    },
+    {
+      "path": "film/relief.jpg",
+      "bytes": 36845,
+      "sha256": "06c75e34c240125a1b38f142d0be33a204211d41c085a0e6c95b2f6335bea014"
+    },
+    {
+      "path": "film/shanbai-cover.jpg",
+      "bytes": 409550,
+      "sha256": "2623420fea282eb6e072644d18c81f96b096716b890cdc9024c1c505a4c071bf"
+    },
+    {
+      "path": "film/shanbai-vertical.mp4",
+      "bytes": 16695223,
+      "sha256": "f753d8daee8156162ac795ce119f5c4fc5ac13be9abb0ef26a28a419442bf20c"
+    },
+    {
+      "path": "film/shanbai.jpg",
+      "bytes": 400080,
+      "sha256": "b3a6b22e66cd6f6e105728aa061b4910255aa2ad5adc4b51c59889c9f73651b8"
+    },
+    {
+      "path": "film/shanbai.mp4",
+      "bytes": 16799276,
+      "sha256": "fdcc4665af9e84c34b2ea07d9b894a6a89abc7c8965b7a10b5cea880db1a3f8f"
+    },
+    {
+      "path": "film/tea.jpg",
+      "bytes": 21640,
+      "sha256": "6546732ac8fdf716cfb19ff30ab7a07a1e5f70d78ed842c2f47c56e2ab2dc79c"
+    },
+    {
+      "path": "film/water.jpg",
+      "bytes": 41726,
+      "sha256": "1b7db3f0258dd66a8334470ece15659c3afbf8c52679531064337de2c03e6880"
     },
     {
       "path": "index.html",
-      "bytes": 14899,
-      "sha256": "ee8da9c9566e261cb720f09a09b08767f9cf2e24f899f07f3fb53f4e65ab8315"
+      "bytes": 21073,
+      "sha256": "46eb18e88efb11b45ffe4f000bd2ba473e7a0cefa1cd5176c3d9010c81650fda"
     },
     {
       "path": "media/assets__ai-video__landscape-v2-exposure-matched.mp4",
@@ -68,23 +123,23 @@
     },
     {
       "path": "PUBLICATION.md",
-      "bytes": 2088,
-      "sha256": "99f7257d4b3a2dda4c34bcf515f0e665ccbddaad11d3d2705296025ab07ec97a"
+      "bytes": 2482,
+      "sha256": "d5e943d5b456bb7208e39172074451c5c5a2190dcd7c7742dc4b8aec2721ba04"
     },
     {
       "path": "README.md",
-      "bytes": 9410,
-      "sha256": "d0003b60b62d5054c970538f9e53128b1db814d0e9db527ab67ad6293b8732b9"
+      "bytes": 10591,
+      "sha256": "663082dc9a4df46e7376999857d2994671fd398c5d830eb4a4a5f8e2aac5d3b7"
     },
     {
       "path": "research/index.html",
-      "bytes": 18282,
-      "sha256": "13ea0fc1a0b08a01ba25e39c67ae82d159c665ed038ca47ad2a1b06054f9f7ac"
+      "bytes": 18211,
+      "sha256": "fb7dc17aa5e68be2b85d8e9c0b06bec631c19f6945e18276745e18671ed55c89"
     },
     {
       "path": "styles.css",
-      "bytes": 27080,
-      "sha256": "ae344a10b5082fbd73484011be4664c034248992c1946373675cd26653668ec8"
+      "bytes": 32710,
+      "sha256": "e8bcd70965279c36c256e5b4a1eff6a7e7e6203d60d9272827c413254e7b3e99"
     },
     {
       "path": "tea/app.js",
@@ -123,28 +178,38 @@
     },
     {
       "path": "verification/browser.json",
-      "bytes": 510,
-      "sha256": "55cd2ed1b3488ad2937ed2b0f9e93c5c1d6b44e076eb444e94bf08750fe96967"
+      "bytes": 669,
+      "sha256": "28f6880cda017cf02ca5ce688bb3e25a7329ad29895d4d1bb015bfec281d4a1f"
     },
     {
       "path": "verification/desktop.png",
-      "bytes": 225325,
-      "sha256": "05f548773af9cd5f3bcc205f0a56bbf7018563993d51cec1bcc72866bd5cea75"
+      "bytes": 702858,
+      "sha256": "6043713a43c7362ca0be004c8ad0e75dcbe3545ec81533ce734755194ff815f1"
     },
     {
       "path": "verification/guide-mobile.png",
-      "bytes": 47162,
-      "sha256": "ff63fae3903fe036a2a2aadd8dfc1b651b215044d751206c79e2c4d9eaaae98b"
+      "bytes": 84212,
+      "sha256": "dcc0109de524f121abfb39d762f007a064a967b720fb0b01883fef6a983558e5"
     },
     {
       "path": "verification/mobile.png",
-      "bytes": 47161,
-      "sha256": "fd0962fb54f0c02ff192352a8e5cb9cdc17814224c51cfe49089e592e77a6e71"
+      "bytes": 152831,
+      "sha256": "71478e54bcd3578d92211a26970a6902a91bc8ff07f7c6fc134badf3754371a1"
+    },
+    {
+      "path": "verification/portrait-mobile.png",
+      "bytes": 174753,
+      "sha256": "ed1ecc3fb10573df242d475e74f3f505ab1b506bd2557442767d20005e71be9a"
+    },
+    {
+      "path": "verification/portrait.png",
+      "bytes": 605933,
+      "sha256": "fe557d626960e477bc63bb6fe2ee4079120323c6ff6ccd9bff09c745da861be4"
     },
     {
       "path": "verification/static.json",
-      "bytes": 403,
-      "sha256": "b71045add6a0d9e4e933fa7922e6ea5e359b4f65aa48e98723bfed85e84b2cb8"
+      "bytes": 457,
+      "sha256": "4ed0f6d2053cb6df76ba0aab98cf4c43ddeef7fd268d5c89de697a9aa08143a9"
     }
   ]
 }

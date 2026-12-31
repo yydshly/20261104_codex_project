@@ -14,6 +14,7 @@ import json
 import mimetypes
 import re
 import shutil
+from cinema import incorporate
 
 PROJECT = Path(__file__).resolve().parent
 REPO = PROJECT.parent.parent
@@ -88,7 +89,7 @@ def refresh(workspace):
     def clean_text(text):
         for old, new in sorted(absolute_map.items(), key=lambda pair: -len(pair[0])):
             text = text.replace(old, new)
-        text = re.sub(r"[A-Za-z]:[\\/][^\s\"'<>)]*", "[本机路径已省略]", text)
+        text = re.sub(r"(?<![A-Za-z])[A-Za-z]:[\\/][^\s\"'<>)]*", "[本机路径已省略]", text)
         return text
 
     def clean(value):
@@ -227,6 +228,10 @@ def build():
     replacement = "if (record.kind === 'external') { const note=document.createElement('p');note.style.padding='24px';note.style.lineHeight='2';note.textContent='原帖图像与视频保留在本地归档，不随公开包分发。请使用下方来源链接查看作者原作；本研究的文字观察和自制试作可继续在本页查看。';viewerBody.append(note); } else if (record.kind === 'page') {"
     app = app.replace(marker, replacement, 1)
     css += '\n.research-brief{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:20px 0}.research-brief article{border-left:2px solid #9db3ac;padding:3px 15px}.research-brief h3{font-size:14px;font-weight:500;margin-bottom:8px}.research-brief p{font-size:12px;line-height:2;color:#637985}.guide-figure{margin:24px 0;background:#faf8f2;border:1px solid #d8e0da;padding:16px}.guide-figure>button{display:block;width:100%;padding:0}.guide-figure img{display:block;max-height:470px;object-fit:contain;width:100%}.guide-figure figcaption{font-size:10px;line-height:1.9;color:#82918e;margin-top:13px}.guide-figure a{color:#285b80}.source-reference{height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#657f8a;background:#e5ebe5;text-align:center}.source-reference>span{font-size:11px;letter-spacing:.2em}.source-reference strong{font-family:SimSun,serif;font-size:30px;font-weight:400;margin:20px 0}.source-reference p{font-size:12px;line-height:2}@media(max-width:650px){.research-brief{grid-template-columns:1fr;gap:15px}.research-brief p{font-size:12px}.guide-figure{padding:10px}.guide-figure img{max-height:none}.guide-figure figcaption{font-size:9px}}\n'
+    write(OUT / "film/production.md", (PROJECT / "FILM.md").read_bytes())
+    page, css, app = incorporate(data, page, css, app)
+    page = page.replace('本页未重绘引导图或新增生成任务。公开版提供本研究自制素材、指令、验证摘要、展示与模板；原帖媒体与私有任务日志留在本地。','山白为虚构茶品牌。两版影片由已有画面与原创声音制作。历史实测及原引导图保留，原帖媒体通过作者链接查看。')
+    page = page.replace('href="styles.css"', 'href="styles.css?v=film1"').replace('src="app.js"', 'src="app.js?v=film1"').replace('src="data.js"', 'src="data.js?v=film1"')
     write(OUT / "styles.css", css)
     write(OUT / "app.js", app)
     write(OUT / "data.js", "window.HUB=" + safe_json(data) + ";\n")
